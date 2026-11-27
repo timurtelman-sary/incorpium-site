@@ -35,6 +35,9 @@ Facts as of 20 November 2026:
 - [IFZA or DMCC](https://incorpium.com/en/compare/ifza-vs-dmcc/): first year with one visa IFZA from 22,336 AED, DMCC from 40,293 AED; renewal IFZA from 17,600 AED, DMCC from 38,590 AED; business activities in the catalogue IFZA 825, DMCC 1,006.
 - [SHAMS, SPC or Ajman Free Zone](https://incorpium.com/en/compare/shams-vs-spc-vs-ajman-free-zone/): first year with one visa SHAMS from 16,120 AED, SPC from 16,144 AED, Ajman Free Zone from 13,461 AED; renewal SHAMS from 8,805 AED, SPC from 8,805 AED, Ajman Free Zone from 13,461 AED; business activities in the catalogue SHAMS 1,879, SPC 1,964, Ajman Free Zone 1,811.
 
+## Guides
+- [Medical fitness centres in Dubai: the visa medical test](https://incorpium.com/en/medicalmap/): the medical fitness test for a UAE residence visa (everyone aged 18 and over, first visa and every renewal), where it sits among the visa steps, Dubai Health fees (standard 270, premium 700, VIP 1,020 AED; Dubai Health packages page of 3 December 2025) and the 25 Dubai Health medical fitness centres with their locations (official list, checked 2026-11-27).
+
 ## Languages
 - Russian: https://incorpium.com/
 - English: https://incorpium.com/en/
@@ -203,7 +206,7 @@ The cost depends on the business activity, number of visas and office. Incorpium
 ## Opening a company in DMCC
 URL: https://incorpium.com/en/zones/dmcc/
 
-DMCC (Dubai Multi Commodities Centre) is a free zone in Dubai, in the JLT and Uptown Dubai districts. The company name carries the DMCC suffix. Capital is paid in full; a company secretary and an annual audit are mandatory.
+DMCC (Dubai Multi Commodities Centre) is a Dubai free zone in the JLT and Uptown Dubai districts, regulated by the DMCC Authority (Dubai Law 3/2020). The company name carries the DMCC suffix. Capital is paid in full; a company secretary and an annual audit are mandatory.
 
 - Emirate: Dubai
 - Type: Free zone
@@ -258,6 +261,9 @@ In the DMCC catalogue, 469 business activities require regulator approval before
 
 - For branches and subsidiaries, a certificate of good standing of the parent company is needed at every renewal.
 - An existing company can be moved to DMCC and keep its brand.
+
+#### What is DMCC?
+DMCC (Dubai Multi Commodities Centre) is a free zone in Dubai, in the JLT (Jumeirah Lakes Towers) and Uptown Dubai districts. It is governed by Dubai Law 3/2020 and regulated by the DMCC Authority. DMCC registers service, trading and industrial companies with the DMCC suffix, and a DMCC company can sponsor UAE residence visas. The DMCC catalogue has 1,006 business activities.
 
 ### Approximate zone and government fees (AED, as of 2026-11-20, without Incorpium services)
 | | No visa | 1 visa | 2 visas |
@@ -704,7 +710,7 @@ The cost depends on the business activity, number of visas and office. Incorpium
 ## Opening a company in RAKEZ
 URL: https://incorpium.com/en/zones/rakez/
 
-RAKEZ (Ras Al Khaimah Economic Zone) is the economic zone of Ras Al Khaimah. Companies are registered as an FZ-LLC (1 to 50 shareholders) or a branch. RAKEZ also issues licences for working in Ras Al Khaimah outside the free zone. Incorpium is a RAKEZ partner.
+RAKEZ (Ras Al Khaimah Economic Zone) is the government economic zone of the emirate of Ras Al Khaimah (RAK Law 2/2017). Companies are registered as an FZ-LLC (1 to 50 shareholders) or a branch. RAKEZ also issues licences for working in Ras Al Khaimah outside the free zone. Incorpium is a RAKEZ partner.
 
 - Emirate: Ras Al Khaimah
 - Type: Free zone
@@ -765,6 +771,36 @@ In the RAKEZ catalogue, 676 business activities require regulator approval befor
 - For industry and warehouses, EPDA, civil defence, CCTV and FEWA are needed after the licence.
 - A company can be moved to RAKEZ from another jurisdiction.
 
+### Tax and financial statements in RAKEZ
+- Corporate tax rate: A RAKEZ company pays UAE corporate tax under the general rules: 0% on taxable profit up to AED 375,000 and 9% above. The UAE has no personal income tax.
+- 0% for a qualifying company: The 0% rate on qualifying income applies only to a Qualifying Free Zone Person: adequate substance in the zone, qualifying income, audited financial statements, transfer pricing compliance and a small share of non-qualifying revenue. Failing one condition means 9% from the start of that tax period. Income from mainland customers and individuals is often not qualifying.
+- Registration and return: Registration on EmaraTax is due within 3 months of the licence date, even with no profit; late registration costs AED 10,000. The return is filed within 9 months after the financial year end, a nil return too.
+- Audit and financial statements: Every RAKEZ company submits financial statements audited by a RAKEZ-approved auditor within 6 months after the financial year end. The report is not needed for the licence renewal. Late submission costs AED 2,500 with 3 months to submit, after which RAKEZ suspends all services to the company.
+- Financial year: Under the standard MOA it is the calendar year, January to December. The first financial year runs 6 to 18 months. The financial year can be changed with a RAKEZ amendment, AED 1,999.
+- VAT: VAT is 5%: registration is mandatory once taxable supplies exceed AED 375,000 in 12 months, voluntary from AED 187,500. For goods RAKEZ is a designated zone with special VAT rules; the consultant will go through them for your activity.
+Sources: rakez.com (FAQ), RAKEZ Companies Regulations 2023 (art. 75–76), RAKEZ Violation Codes (issue 04 of 28.05.2024), Federal Decree-Law 47/2022 on corporate tax and Decree-Law 8/2017 on VAT in the consolidated versions of the UAE Ministry of Finance.
+
+### An offshore company in Ras Al Khaimah is RAK ICC
+- What RAK ICC is: RAK International Corporate Centre is the Ras Al Khaimah registry of international business companies (IBC) and foundations. An IBC suits a holding, asset ownership and international trade, but it is not a licence to work in the UAE: an IBC has no visas and no office.
+- Registry fees and timing: IBC registration is 3,250 AED and renewal 3,950 AED a year under the RAK ICC fee schedule in force from 01.01.2026. Companies are formed only through a registered agent, whose services are extra. Registration takes about 2 working days after the documents are filed.
+- Offshore plus a RAKEZ company: Visas, an office and work in the UAE need an operating company, for example in RAKEZ. A common structure is a RAK ICC IBC as the holding above a free zone company.
+- How it differs: Compared with RAKEZ, a RAK ICC company costs less but has no licence to work in the UAE, no visas and no office. IFZA and RAKEZ give an operating company with visas; RAK ICC is for holding and owning assets.
+
+#### What is RAKEZ?
+RAKEZ (Ras Al Khaimah Economic Zone) is the government economic zone of the emirate of Ras Al Khaimah, governed by RAK Law 2/2017. It registers FZ-LLC companies and branches for trading, services and manufacturing, and also issues licences for working in Ras Al Khaimah outside the free zone. The RAKEZ catalogue has 3,395 business activities.
+
+#### What taxes does a company in RAKEZ pay?
+UAE corporate tax under the general rules: 0% on profit up to AED 375,000 and 9% above. A Qualifying Free Zone Person pays 0% on qualifying income if it has adequate substance in the zone, audited financial statements and meets the other conditions. VAT is 5% once taxable supplies exceed AED 375,000 in 12 months. The UAE has no personal income tax.
+
+#### Does a RAKEZ company have to file financial statements?
+Yes. Every RAKEZ company submits financial statements audited by a RAKEZ-approved auditor within 6 months after the financial year end. Under the standard MOA the financial year is the calendar year; the first one runs 6 to 18 months. Late submission costs AED 2,500 with 3 months to submit, after which RAKEZ suspends all services to the company.
+
+#### How are financial statements prepared and submitted in RAKEZ?
+An accountant prepares the statements for the financial year, a RAKEZ-approved auditor audits them, and the company submits the audited report to RAKEZ within 6 months after the year end. The same audited statements are needed for the 0% corporate tax rate, and the tax return is filed on EmaraTax within 9 months after the year end. The report is not needed for the licence renewal.
+
+#### Can I open an offshore company in RAKEZ?
+Offshore companies in Ras Al Khaimah are registered not by RAKEZ but by RAK ICC, the registry of international business companies (IBC). IBC registration is 3,250 AED and renewal 3,950 AED a year, only through a registered agent. An IBC has no visas and no office; to work in the UAE you need a free zone company, for example in RAKEZ.
+
 ### Approximate zone and government fees (AED, as of 2026-11-20, without Incorpium services)
 | | No visa | 1 visa | 2 visas |
 |---|---|---|---|
@@ -779,7 +815,7 @@ The cost depends on the business activity, number of visas and office. Incorpium
 ## Opening a company in Ajman Free Zone
 URL: https://incorpium.com/en/zones/ajman-free-zone/
 
-Ajman Free Zone (AFZ) is the free zone of the Free Zones Authority of Ajman. Companies are registered as an FZE, FZC or branch. Premises are chosen from a business centre, smart office, office, warehouse or land.
+Ajman Free Zone (AFZ) is the government free zone of the emirate of Ajman next to the port, operating since 1988 and run by the Free Zones Authority of Ajman. Companies are registered as an FZE, FZC or branch. Premises are chosen from a business centre, smart office, office, warehouse or land.
 
 - Emirate: Ajman
 - Type: Free zone
@@ -837,6 +873,9 @@ In the Ajman Free Zone catalogue, 540 business activities require regulator appr
 
 - Without a request to AFZ the exact package contents are not known; the consultant will check them for your case.
 - The medical test and Emirates ID are processed separately from the zone fees.
+
+#### What is Ajman Free Zone?
+Ajman Free Zone (AFZ) is the government free zone of the emirate of Ajman next to the port, operating since 1988. It is run by the Free Zones Authority of Ajman (set up in 2021, it also runs Ajman Media City Free Zone). It registers FZE and FZC companies and branches with a commercial, industrial, service, e-commerce or freelance licence, and the company can sponsor residence visas. The AFZ catalogue has 1,811 business activities.
 
 ### Approximate zone and government fees (AED, as of 2026-11-20, without Incorpium services)
 | | No visa | 1 visa | 2 visas |
@@ -1040,6 +1079,39 @@ With one visa the first year is cheaper in Ajman Free Zone: from 13,461 AED agai
 ### Ajman Free Zone
 - Timelines: The application is submitted online. The establishment card takes about 3 working days, and each visa step about 8 hours. The zone does not publish the overall timeline for the licence; the consultant will give it from our data.
 - Do I need to come to the UAE? The application is submitted online through the AFZ portal. For the visa you need to come: medical test and biometrics.
+
+## Medical fitness centres in Dubai: the visa medical test
+URL: https://incorpium.com/en/medicalmap/
+
+Dubai Health medical fitness centres (official list at dubaihealth.ae/medical-fitness-centers, checked 2026-11-27); opening hours are on each centre's page and change on public holidays.
+
+| Centre | Location | Type |
+|---|---|---|
+| Al Muhaisnah Medical Fitness Center | Amman St, Dubai | Salem |
+| Salem - Abu Hail Medical Fitness Center | Abu Hail | Salem |
+| Salem - Al Karama Medical Fitness Center | Al Karama, Dubai | Salem |
+| Salem - Al Lusaily Medical Fitness Center | Al Lusaily, Dubai | Salem |
+| Salem - Al Muhaisnah Medical Fitness Center | Al Muhaisnah 2, Dubai | Salem |
+| Salem - Al Nahda Medical Fitness Center | Al Nahda 1, Dubai | Salem |
+| Salem - Al Quoz Medical Fitness Center | Al Quoz Mall, Al Quoz 3, Dubai | Salem |
+| Salem - Al Rashidiya Medical Fitness Center | Al Rashidiya, Dubai | Salem |
+| Salem - Al Yalayis DIP Medical Fitness Center | DIP2, Dubai | Salem |
+| Salem - Al Yalayis Jabel Ali Medical Fitness Center | Jabal Ali | Salem |
+| Salem - AXS Medical Fitness Center | Al Sufouh, Dubai | Salem |
+| Salem - Bur Dubai Medical Fitness Center | Bur Dubai, Dubai | Salem |
+| Salem - DAFZA Medical Fitness Center | Dubai Airport Free Zone, Dubai | Salem |
+| Salem - DIFC Medical Fitness Center | Al Mustaqbal St, DIFC, Dubai | Salem |
+| Salem - Dubai Airport Medical Fitness Center | Al Garhoud, Dubai | Salem |
+| Salem - Emirates Airline Medical Fitness Center | Al Garhoud, Dubai | Salem |
+| Salem - Emirates Medical Fitness Center | Building 27, Dubai Healthcare City, Dubai | Salem |
+| Salem - ENOC Medical Fitness Center | Jebel Ali Industrial Area | Salem |
+| Salem - JAFZA Medical Fitness Center | JAFZA, Dubai | Salem |
+| Salem - Zaabeel Medical Fitness Center | Zaabeel 2, Dubai | Salem |
+| Salem - Circle Mall JVC Medical Fitness Center | JVC, Circle Mall, Dubai | Salem |
+| Salem - Al Garhoud Medical Fitness Center | Al Garhoud, Dubai | Salem |
+| Smart Salem Center - City Walk Medical Fitness Center | City Walk, Al Wasl, Dubai | Smart Salem: VIP, results in 30 minutes |
+| Smart Salem Center - Index Medical Fitness Center | Index Tower, DIFC, Dubai | Smart Salem: VIP, results in 30 minutes |
+| Smart Salem Center - Dubai Knowledge Park Medical Fitness Center | TECOM, Dubai Knowledge Park, Dubai | Smart Salem: VIP, results in 30 minutes |
 
 ## Frequently asked questions
 
