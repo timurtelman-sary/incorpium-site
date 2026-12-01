@@ -72,7 +72,7 @@ Facts as of 2 December 2026:
 ## Guides
 - [Cost of setting up a business in Dubai and the UAE in 2026](https://incorpium.com/en/guides/company-setup-cost/): the cost of a company in the UAE by emirate, without a visa, with 1 and 2 visas, first year and renewal, and what the total is made of (as of 2 December 2026, without Incorpium services). First year with one visa: free zones from 10,569 AED (Creative City), mainlands from 10,374 AED (Sharjah mainland, fees that depend on the activity and the office not included), Dubai from 20,154 AED (Dubai South). Also: the UAE side for a founder who lives in another country (Corporate Tax 0% up to 375,000 AED and 9% above, qualifying free zone persons, no personal income tax); the home country's tax side is for a tax adviser there.
 - [Dubai mainland company formation cost in 2026](https://incorpium.com/en/guides/dubai-mainland-cost/): the Dubai mainland (DET) company cost by item for no visa, 1 and 2 visas: trade name and initial approval, MOA, the DET licence voucher (an estimate, about 17,000 AED for an LLC), a temporary business-centre office with Ejari (4,725 AED), the establishment card, the MOHRE file, the visa, medical test, Emirates ID and insurance. First year with one visa from 28,385 AED, without a visa from 23,106 AED, renewal from 17,500 AED a year plus the office (as of 2 December 2026, without Incorpium services). How DET builds the licence fee (LLC not less than 14,000 AED plus 5% of the yearly rent), Dubai Chambers membership (500 to 2,200 AED a year by activity) and Ejari (100 AED).
-- [Cheapest general trading licence in the UAE in 2026](https://incorpium.com/en/guides/cheapest-general-trading-license/): 9 of 35 UAE jurisdictions whose catalogues have general trading have a full first-year price with it in the Incorpium knowledge base; cheapest with one visa (as of 2 December 2026, without Incorpium services): Sharjah mainland from AED 15,374 (not all fees published), Ajman Free Zone from AED 15,461 and KEZAD from AED 16,709 (not all fees published); in Dubai from 34,699 AED (DWTC); the Dubai mainland adds a DET fee of 15,000 AED on issue and 3,000 AED on renewal. The other 26 are listed without a total.
+- [Cheapest general trading licence in the UAE in 2026](https://incorpium.com/en/guides/cheapest-general-trading-license/): 12 of 35 UAE jurisdictions whose catalogues have general trading have a full first-year price with it in the Incorpium knowledge base; cheapest with one visa (as of 2 December 2026, without Incorpium services): Sharjah mainland from AED 15,374 (not all fees published), Ajman Free Zone from AED 15,461 and KEZAD from AED 16,709 (not all fees published); in Dubai from 30,154 AED (Dubai South); the Dubai mainland adds a DET fee of 15,000 AED on issue and 3,000 AED on renewal. The other 23 are listed without a total.
 - [How much a UAE residence visa through your own company costs](https://incorpium.com/en/guides/residence-visa-cost/): how much the first year grows with the first and the second residence visa in 41 jurisdictions, and the visa parts (quota and visa, establishment card, medical test and Emirates ID, health insurance). The first visa adds 4,176 to 11,625 AED, median 6,600 AED (as of 2 December 2026, without Incorpium services).
 - [Mainland or free zone: which to choose in the UAE](https://incorpium.com/en/guides/mainland-or-free-zone/): mainland or free zone compared on where the company may work, office, visas, regulator approvals before the licence (29.3% of free zone activities, 52.0% of mainland activities), taxes and the first-year cost.
 - [Corporate Tax and VAT for a UAE company](https://incorpium.com/en/guides/corporate-tax-vat/): UAE Corporate Tax (0% up to 375,000 AED of taxable income, 9% above; qualifying free zone persons 0% on qualifying income; EmaraTax registration within 3 months of the licence) and VAT (5%, mandatory registration above 375,000 AED, voluntary from 187,500 AED), FTA penalties and fees, from Federal Decree-Laws 47/2022 and 8/2017 and the FTA cabinet decisions.
@@ -3471,19 +3471,22 @@ Visa fees are for a shareholder already in the UAE (change of status); a visa fr
 ## Cheapest general trading licence in the UAE in 2026
 URL: https://incorpium.com/en/guides/cheapest-general-trading-license/
 
-General trading is in the catalogues of 35 UAE jurisdictions, but only 9 of them have a full first-year price with it in the Incorpium knowledge base. With one visa the cheapest, as of 2 December 2026, are Sharjah mainland from AED 15,374 (not all fees published), Ajman Free Zone from AED 15,461 and KEZAD from AED 16,709 (not all fees published). In Dubai it starts at AED 34,699 (DWTC). The other 26 do not publish a separate general trading fee or a full price list: they are listed below without a total. Zone and government fees, excluding Incorpium services.
+General trading is in the catalogues of 35 UAE jurisdictions, but only 12 of them have a full first-year price with it in the Incorpium knowledge base. With one visa the cheapest, as of 2 December 2026, are Sharjah mainland from AED 15,374 (not all fees published), Ajman Free Zone from AED 15,461 and KEZAD from AED 16,709 (not all fees published). In Dubai it starts at AED 30,154 (Dubai South). The other 23 do not publish a separate general trading fee or a full price list: they are listed below without a total. Zone and government fees, excluding Incorpium services.
 
 | # | Jurisdiction | First year with 1 visa | More than a standard licence | Renewal with general trading |
 |---|---|---|---|---|
 | 1 | Sharjah mainland | 15,374* | 5,000 | 26,720 |
 | 2 | Ajman Free Zone | 15,461 | 2,000 | 15,461 |
 | 3 | KEZAD | 16,709* | included | 15,600 |
-| 4 | Ajman mainland | 30,574* | 14,400 | 27,220 |
-| 5 | DWTC | 34,699 | 12,000 | 29,345 |
-| 6 | Dubai mainland | 43,385* | 15,000 | 20,500 |
-| 7 | Fujairah Free Zone | 47,149* | 15,200 | 35,195 |
-| 8 | Dubai CommerCity | 54,353 | 18,000 | 46,360 |
-| 9 | DHCC | 193,688* | 170,800 | 184,473 |
+| 4 | Dubai South | 30,154 | 10,000 | 26,450 |
+| 5 | Ajman mainland | 30,574* | 14,400 | 27,220 |
+| 6 | DWTC | 34,699 | 12,000 | 29,345 |
+| 7 | Dubai mainland | 43,385* | 15,000 | 20,500 |
+| 8 | Fujairah Free Zone | 47,149* | 15,200 | 35,195 |
+| 9 | Dubai CommerCity | 54,353 | 18,000 | 46,360 |
+| 10 | DMCC | 105,579 | 65,286 | 69,195 |
+| 11 | DAFZ | 174,823* | 129,060 | — |
+| 12 | DHCC | 193,688* | 170,800 | 184,473 |
 
 * The zone does not publish some other first-year fees, so the total may be higher.
 
@@ -3497,10 +3500,7 @@ General trading is in the catalogues of 35 UAE jurisdictions, but only 9 of them
 - Ajman Media City: No separate general trading fee published
 - Ajman NuVentures: No separate general trading fee published
 - Creative City: No separate general trading fee published
-- DAFZ: General trading fee in the zone's price list: from AED 50,000 (checked 2026-10-21); no full 1-visa price with it yet
 - DDA (TECOM): No full price list for a general trading company
-- DMCC: General trading fee in the zone's price list: from AED 50,265 (checked 2026-10-19); no full 1-visa price with it yet
-- Dubai South: General trading fee in the zone's price list: from AED 10,000 (checked 2026-10-19); no full 1-visa price with it yet
 - Expo City Dubai: General trading fee in the zone's price list: from AED 25,000 (checked 2026-10-20); no full 1-visa price with it yet
 - Hamriyah Free Zone: No separate general trading fee published
 - IFZA: No separate general trading fee published
@@ -4150,12 +4150,12 @@ Dubai has 28,181 active licences with the business activity “General trading�
 | Ajman Media City | General Trading Import & Export (AM-11462) | no full price list |
 | Ajman NuVentures | General Trading (4690097) | no full price list |
 | Creative City | General Trading (4690018) | no full price list |
-| DAFZ | General Trading (4690-018) | no full price list |
+| DAFZ | General Trading (4690-018) | from 174,823 |
 | DDA (TECOM) | Import/Re-export (19.1.2) | no full price list |
 | DHCC | General Trading (DHCC-06-093) | from 193,688 |
-| DMCC | General Trading (5219-04) | no full price list |
+| DMCC | General Trading (5219-04) | from 105,579 |
 | Dubai CommerCity | General Trading (4690-018) | from 54,353 |
-| Dubai South | General Trading (4690018) | no full price list |
+| Dubai South | General Trading (4690018) | from 30,154 |
 | DWTC | General Trading (10001) | from 34,699 |
 | Expo City Dubai | General Trading (4690018-Commercial) | no full price list |
 | Fujairah Free Zone | General Trading - Import/Export (FFZA-GTR-01) | from 47,149 |
@@ -4192,10 +4192,10 @@ Dubai has 28,181 active licences with the business activity “General trading�
 - Warehouse: Ras Al Khor Industrial Second median 115,000 AED a year (1689 contracts); Al Goze Industrial Third median 150,000 AED a year (1072 contracts); Dubai Investment Park Second median 165,000 AED a year (1037 contracts); Dubai Investment Park First median 170,200 AED a year (1001 contracts); Al Goze Industrial Fourth median 141,675 AED a year (968 contracts)
 
 #### How much does it cost to open a general trading company in Dubai?
-With a general trading licence, the first year with 1 visa costs approximately: Dubai mainland from 43,385 AED (not all fees published), Ajman Free Zone from 15,461 AED, DWTC from 34,699 AED and Dubai CommerCity from 54,353 AED. These are zone and government fees as of 2 December 2026; a warehouse and Incorpium services are extra.
+With a general trading licence, the first year with 1 visa costs approximately: Dubai mainland from 43,385 AED (not all fees published), Ajman Free Zone from 15,461 AED, Dubai South from 30,154 AED and DWTC from 34,699 AED. These are zone and government fees as of 2 December 2026; a warehouse and Incorpium services are extra.
 
 #### Where to open a general trading company: mainland or free zone?
-The business activity is in the catalogues of 35 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 28, including Ajman Free Zone, DWTC, Dubai CommerCity and ADAFZ. The full list with prices is in the table on this page.
+The business activity is in the catalogues of 35 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 28, including Ajman Free Zone, Dubai South, DWTC and Dubai CommerCity. The full list with prices is in the table on this page.
 
 #### What approvals do you need to open a general trading company?
 After the licence: Security Industry Regulatory Agency (SIRA). Fees: DET general trading licence fee (issue) — 15,000 AED one-time; DET renewal fee: general trading, contracting, investment — 3,000 AED per year (checked 20 October 2026).
