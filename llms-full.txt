@@ -76,6 +76,31 @@ Facts as of 1 December 2026:
 - [UAE company licence renewal and late-renewal fines](https://incorpium.com/en/guides/licence-renewal-fines/): the yearly renewal with one visa (free zones from 8,805 AED, SHAMS) and the late-renewal fines of 37 jurisdictions, each with its source.
 - [Medical fitness centres in Dubai: the visa medical test](https://incorpium.com/en/medicalmap/): the medical fitness test for a UAE residence visa (everyone aged 18 and over, first visa and every renewal), where it sits among the visa steps, Dubai Health fees (standard 270, premium 700, VIP 1,020 AED; Dubai Health packages page of 3 December 2025) and the 25 Dubai Health medical fitness centres with their locations (official list, checked 2026-11-27).
 
+## Business by industry
+- [Business in Dubai and the UAE by industry: figures, approvals, cost](https://incorpium.com/en/business/): 22 industries with Dubai mainland statistics (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30), the jurisdictions whose catalogues allow each activity, regulator approvals before or after the licence with fees, and approximate zone and government fees with 1 visa (as of 2026-12-01, without Incorpium services).
+- [Open a restaurant in Dubai in 2026: licence, approvals, cost](https://incorpium.com/en/business/restaurant/): Dubai mainland: 9,636 active licences with 'Restaurant', 1,514 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 29 jurisdictions; zone and government fees with 1 visa from 11,560 AED in the first year (SRTIP); regulators: DM.
+- [Open a travel agency in Dubai in 2026: licence, DCAA permit, cost](https://incorpium.com/en/business/travel-agency/): Dubai mainland: 2,049 active licences with 'Travel Agency', 362 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 27 jurisdictions; zone and government fees with 1 visa from 11,120 AED in the first year (Ajman NuVentures); regulators: SIRA, DCAA, DET.
+- [Open a marketing agency in Dubai in 2026: licence, NMA, cost](https://incorpium.com/en/business/marketing-agency/): Dubai mainland: 20,545 active licences with 'Marketing Management', 13,874 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 37 jurisdictions; zone and government fees with 1 visa from 10,569 AED in the first year (Creative City); regulators: NMA, DDSE, MOC, TDRA.
+- [Blogger licence in the UAE in 2026: NMA permit, company, cost](https://incorpium.com/en/business/blogger-influencer/): Dubai mainland: 3,664 active licences with 'Blogging Services', 1,650 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 21 jurisdictions; zone and government fees with 1 visa from 11,560 AED in the first year (SRTIP); regulators: NMA.
+- [Open an online store in the UAE in 2026: e-commerce licence, cost](https://incorpium.com/en/business/e-commerce/): in the catalogues of 27 jurisdictions; zone and government fees with 1 visa from 10,569 AED in the first year (Creative City); regulators: TDRA.
+- [General trading licence in Dubai in 2026: where it costs less, DET fees](https://incorpium.com/en/business/general-trading/): Dubai mainland: 28,181 active licences with 'General Trading', 2,992 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 35 jurisdictions; zone and government fees with 1 visa from 11,560 AED in the first year (SRTIP); regulators: SIRA.
+- [Open an IT company in Dubai in 2026: licence, approvals, cost](https://incorpium.com/en/business/it-company/): Dubai mainland: 9,840 active licences with 'Web-Design', 1,898 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 37 jurisdictions; zone and government fees with 1 visa from 10,569 AED in the first year (Creative City); regulators: NMA.
+- [Open a consulting company in Dubai in 2026: licence, approvals, cost](https://incorpium.com/en/business/consulting/): Dubai mainland: 5,931 active licences with 'Management Consultancies', 1,371 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 37 jurisdictions; zone and government fees with 1 visa from 10,569 AED in the first year (Creative City).
+- [Open a real estate agency in Dubai in 2026: RERA, licence, cost](https://incorpium.com/en/business/real-estate-brokerage/): Dubai mainland: 14,025 active licences with 'Real Estate Buying & Selling Brokerage', 3,768 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 20 jurisdictions; zone and government fees with 1 visa from 10,569 AED in the first year (Creative City); regulators: RERA, DLD.
+- [Open a construction company in Dubai in 2026: contractor licence, cost](https://incorpium.com/en/business/construction-fit-out/): Dubai mainland: 38,054 active licences with 'Floor and wall Tiling Works', 7,062 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 27 jurisdictions; zone and government fees with 1 visa from 10,569 AED in the first year (Creative City); regulators: DM.
+- [Open a cleaning company in Dubai in 2026: licence, permits, cost](https://incorpium.com/en/business/cleaning-company/): Dubai mainland: 19,745 active licences with 'Building Cleaning Services', 3,298 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 29 jurisdictions; zone and government fees with 1 visa from 10,569 AED in the first year (Creative City); regulators: DM.
+- [Open a beauty salon in Dubai in 2026: licence, DM permit, rent](https://incorpium.com/en/business/beauty-salon/): Dubai mainland: 5,671 active licences with 'Makeup, Hairdressing & Henna Services', 708 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 25 jurisdictions; zone and government fees with 1 visa from 10,569 AED in the first year (Creative City); regulators: DM, DHA, SIRA.
+- [Open a clinic in Dubai in 2026: DHA licence, cost, premises rent](https://incorpium.com/en/business/clinic/): Dubai mainland: 1,103 active licences with 'Poly Clinic', 264 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 20 jurisdictions; zone and government fees with 1 visa from 18,975 AED in the first year (Masdar City); regulators: DHA, SIRA, MOHAP.
+- [Open a training centre in Dubai in 2026: KHDA permit, cost](https://incorpium.com/en/business/training-centre/): Dubai mainland: 811 active licences with 'Professional & Management Development Training', 201 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 21 jurisdictions; zone and government fees with 1 visa from 11,560 AED in the first year (SRTIP); regulators: KHDA.
+- [Open an event agency in Dubai in 2026: licence, permits, cost](https://incorpium.com/en/business/event-agency/): Dubai mainland: 6,414 active licences with 'Events Organizing & Managing', 1,832 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 33 jurisdictions; zone and government fees with 1 visa from 10,569 AED in the first year (Creative City).
+- [VARA crypto licence in Dubai in 2026: types, fees, where to open](https://incorpium.com/en/business/crypto-vara/): in the catalogues of 14 jurisdictions; zone and government fees with 1 visa from 11,560 AED in the first year (SRTIP); regulators: VARA.
+- [Open a logistics company in Dubai in 2026: RTA, licence, warehouses](https://incorpium.com/en/business/logistics-delivery/): Dubai mainland: 5,798 active licences with 'Cargo Transport by Heavy Trucks', 894 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 35 jurisdictions; zone and government fees with 1 visa from 10,569 AED in the first year (Creative City); regulators: RTA, Emirates Post, DMA, DM, Dubai Ports Authority.
+- [Open a car rental company in Dubai in 2026: RTA permit, cost](https://incorpium.com/en/business/car-rental/): Dubai mainland: 2,386 active licences with 'Car Rental', 608 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 23 jurisdictions; zone and government fees with 1 visa from 12,500 AED in the first year (UAQ Free Trade Zone); regulators: RTA, SIRA.
+- [Open a perfume business in Dubai in 2026: licence, Montaji, rent](https://incorpium.com/en/business/perfume-cosmetics/): Dubai mainland: 17,464 active licences with 'Perfumes & Cosmetics Trading', 2,588 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 35 jurisdictions; zone and government fees with 1 visa from 10,569 AED in the first year (Creative City); regulators: MoIAT.
+- [Open a clothing shop in Dubai in 2026: licence, shop rent, cost](https://incorpium.com/en/business/clothing-fashion/): Dubai mainland: 15,486 active licences with 'Readymade Garments Trading', 2,135 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 34 jurisdictions; zone and government fees with 1 visa from 10,569 AED in the first year (Creative City).
+- [Open a recruitment agency in the UAE in 2026: MOHRE licence, cost](https://incorpium.com/en/business/recruitment-agency/): Dubai mainland: 41 active licences with 'Labor Recruitment Brokerage Office Services', 42 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 23 jurisdictions; zone and government fees with 1 visa from 16,120 AED in the first year (SHAMS); regulators: MOHRE.
+- [Open a holding company in the UAE in 2026: where, licence, cost](https://incorpium.com/en/business/holding-company/): Dubai mainland: 5,400 active licences with 'Investment in Commercial Enterprises & Management', 914 new-company initial approvals in the 12 months to 2026-09-30; in the catalogues of 32 jurisdictions; zone and government fees with 1 visa from 11,120 AED in the first year (Ajman NuVentures).
+
 ## Languages
 - Russian: https://incorpium.com/
 - English: https://incorpium.com/en/
@@ -3564,6 +3589,1823 @@ Dubai Health medical fitness centres (official list at dubaihealth.ae/medical-fi
 | Smart Salem Center - City Walk Medical Fitness Center | City Walk, Al Wasl, Dubai | Smart Salem: VIP, results in 30 minutes |
 | Smart Salem Center - Index Medical Fitness Center | Index Tower, DIFC, Dubai | Smart Salem: VIP, results in 30 minutes |
 | Smart Salem Center - Dubai Knowledge Park Medical Fitness Center | TECOM, Dubai Knowledge Park, Dubai | Smart Salem: VIP, results in 30 minutes |
+
+## How to open a restaurant, cafe or coffee shop in Dubai
+URL: https://incorpium.com/en/business/restaurant/
+
+Dubai has 9,636 active licences with the business activity “Restaurant”; in the 12 months to 30 September 2026, DET issued 1,514 initial approvals for new companies with it. The business activity is in the catalogues of 29 UAE jurisdictions (mainlands: 7, free zones: 22). Zone and government fees for the first year with 1 visa start from about 11,560 AED (SRTIP) as of 1 December 2026, excluding Incorpium services. The main approval is the layout approval from Dubai Municipality before fit-out (free); the food preparation area must be at least 300 sq ft for a restaurant and 150 sq ft for a coffee shop.
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Restaurant (5610001) | 9,636 | 1,514 | 2,238 | 2,640 | 2,633 | 2,197 | 1,803 | 1,081 |
+| Coffee Shop (5630001) | 5,153 | 1,031 | 1,503 | 1,400 | 1,495 | 1,346 | 1,151 | 774 |
+| Cafeteria (5610003) | 5,003 | 1,213 | 1,152 | 1,185 | 1,281 | 1,220 | 1,161 | 905 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Restaurant (5610001) | from 11,590 |
+| Ajman mainland | Restaurant (5610001) | from 16,174 |
+| Dubai mainland | Restaurant (5610001) | from 28,385 |
+| Fujairah mainland | Restaurant (5610001) | from 37,974 |
+| Ras Al Khaimah mainland | Restaurant (5610001) | from 30,374 |
+| Sharjah mainland | Restaurant (5610001) | from 10,374 |
+| Umm Al Quwain mainland | Restaurant (5610001) | from 21,034 |
+| ADAFZ | Restaurant (5610001) | from 13,204 |
+| ADGM | Restaurant (5610001) | from 44,866 |
+| Ajman Free Zone | Restaurant (AM-02859) | from 13,461 |
+| Ajman Media City | Restaurants and mobile food service activities (AM-06696) | from 13,319 |
+| DAFZ | Restaurants (5610-001) | from 45,763 |
+| DDA (TECOM) | Restaurant (26.2.22) | from 40,810 |
+| DHCC | Restaurant (DHCC-06-009) | from 22,888 |
+| DIFC | Restaurant (R-restaurant) | from 98,906 |
+| DMCC | Restaurant (5520-01) | from 40,293 |
+| Dubai CommerCity | Restaurants (5610-001) | from 36,353 |
+| Dubai South | Restaurant (5610001) | from 20,154 |
+| DWTC | Restaurant (5520-01) | from 22,699 |
+| Expo City Dubai | Restaurant (5610001-Service) | from 21,290 |
+| Dubai Humanitarian | Restaurant services (8.2) | from 36,240 |
+| JAFZA | Restaurant (552001) | from 50,129 |
+| Masdar City | Restaurant (5610001) | from 18,975 |
+| Meydan Free Zone | Restaurants (5610.01) | from 22,620 |
+| Innovation City (RAK DAO) | Restaurant (S-1382) | from 13,200 |
+| RAKEZ | Restaurant (5520-01) | from 12,320 |
+| SHAMS | Restaurants (5610.01) | from 16,120 |
+| SPC Free Zone | Restaurants and mobile food service activities (5610) | from 16,144 |
+| SRTIP | Restaurant (5610001) | from 11,560 |
+
+### Approvals before and after the licence
+- Dubai Municipality (DM): after the licence
+- Layout approval for a food outlet: free per application (checked 2026-10-17)
+- Kiosk or food truck permit: 200 AED per year (checked 2026-10-17)
+- Public cleaning fee for commercial premises: 1,000–80,000 AED per year (checked 2026-10-17)
+- Sales fee for restaurants serving alcohol: 7% of sales (checked 2026-10-17)
+- Permit to stay open until 2 am: 2,000 AED per permit (checked 2026-10-20)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. Premises. Find premises where the food preparation area meets the DM minimum (300 sq ft for a restaurant) and register an Ejari lease in the company's name.
+4. DM approval before fit-out. Get the layout approved by Dubai Municipality (free), then fit out the premises to the Food Code and sign a waste collection contract.
+5. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+6. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+- DM approvals for food outlets: 7-day processing time according to the regulator's service cards
+
+### Premises: rent in Dubai (Data Dubai: DLD Rent Contracts (Ejari), dataset 468586, 2025-10-01..2026-09-30)
+- Restaurant: Jumeirah First median 464,398 AED a year (34 contracts); Al Barsha First median 221,575 AED a year (12 contracts); Al Garhoud median 250,000 AED a year (11 contracts); Al Karama median 253,100 AED a year (10 contracts); Jabal Ali Industrial First median 200,000 AED a year (9 contracts)
+
+#### How much does it cost to open a restaurant or cafe in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), SRTIP from 11,560 AED, Ajman Media City from 13,319 AED and Ajman Free Zone from 13,461 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a restaurant or cafe: mainland or free zone?
+The business activity is in the catalogues of 29 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 22, including SRTIP, Ajman Media City, Ajman Free Zone and SHAMS. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a restaurant or cafe?
+After the licence: Dubai Municipality (DM). Fees: Layout approval for a food outlet — free; Kiosk or food truck permit — 200 AED per year; Public cleaning fee for commercial premises — 1,000–80,000 AED per year (checked 17 October 2026).
+
+#### How many companies with the business activity “Restaurant” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 1,514 initial approvals for new companies with this business activity; 9,636 licences are active. There were 2,238 approvals in 2021 and 1,803 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days. DM approvals for food outlets: 7-day processing time according to the regulator's service cards.
+
+#### How big must a restaurant kitchen be in Dubai?
+Under Dubai Municipality requirements, the food preparation area must be at least 300 sq ft for a restaurant, 200 sq ft for a cafeteria and 150 sq ft for a coffee shop. DM approves the layout before fit-out starts.
+
+#### Can I open a restaurant in a free zone?
+Yes, the business activity is in free zone catalogues: 22 free zones, listed above. A restaurant needs real premises with a kitchen; a flexi desk will not do.
+
+#### Do I need a separate permit to stay open late at night?
+Yes, DET issues a permit to stay open until 2 am: 2,000 AED.
+
+## How to open a travel agency in Dubai
+URL: https://incorpium.com/en/business/travel-agency/
+
+Dubai has 2,049 active licences with the business activity “Travel agency”; in the 12 months to 30 September 2026, DET issued 362 initial approvals for new companies with it. The business activity is in the catalogues of 27 UAE jurisdictions (mainlands: 5, free zones: 22). Zone and government fees for the first year with 1 visa start from about 11,120 AED (Ajman NuVentures) as of 1 December 2026, excluding Incorpium services. To sell air tickets, you need a permit from the Dubai Civil Aviation Authority (DCAA) before the licence: 6,500 AED a year. Renting homes to tourists (holiday homes) requires operator registration with DET: 1,520 AED.
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Travel Agency (7911004) | 2,049 | 362 | 416 | 827 | 970 | 777 | 512 | 242 |
+| In Bound Tour Operator (7912004) | 4,878 | 685 | 615 | 1,144 | 1,469 | 1,319 | 962 | 436 |
+| Out Bound Tour Operator (7912005) | 2,471 | 479 | 267 | 588 | 808 | 768 | 599 | 323 |
+| Vacation Homes Rental (5510008) | 3,191 | 837 | 242 | 564 | 834 | 1,409 | 1,484 | 479 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Vacation Home Rental (5510008) | from 11,590 |
+| Ajman mainland | Vacation home rental (5510008) | from 16,174 |
+| Dubai mainland | Travel Agency (7911004) | from 28,385 |
+| Fujairah mainland | Travel and Tourism Agent (7911004) | from 37,974 |
+| Umm Al Quwain mainland | Travel and Tourism Agent (7911004) | from 21,034 |
+| ADAFZ | Vacation Home Rental (5510008) | from 13,204 |
+| ADGM | Travel agency activities (7910) | from 44,866 |
+| Ajman Free Zone | Travel and Tourism Agent (AM-03932) | from 13,461 |
+| Ajman Media City | Travel agency activities (AM-06711) | from 13,319 |
+| Ajman NuVentures | Travel Agency (7911005) | from 11,120 |
+| DAFZ | Travel Agency (7911-004) | from 45,763 |
+| DDA (TECOM) | Vacation Homes Rental (26.6.7) | from 40,810 |
+| DHCC | Travel Agency (DHCC-08-020) | from 22,888 |
+| DIFC | Travel agent (R-travel_agent) | from 98,906 |
+| DMCC | Travel Agency (6304-02) | from 40,293 |
+| Dubai CommerCity | Travel Agency (7911-004) | from 36,353 |
+| Dubai South | Travel Agent (7911004) | from 20,154 |
+| Expo City Dubai | Travel Agency (7911004-Service) | from 21,290 |
+| IFZA | Travel Agency (7911004) | from 22,336 |
+| Dubai Humanitarian | Travel and Tourism Agency services (9.3) | from 36,240 |
+| Masdar City | Vacation Home Rental (5510008) | from 18,975 |
+| Meydan Free Zone | Travel Agency (7911.00) | from 22,620 |
+| Innovation City (RAK DAO) | Vacation Homes Rental (S-1674) | from 13,200 |
+| RAKEZ | Vacation Home (5510008) | from 12,320 |
+| SHAMS | Travel agency activities (7911.00) | from 16,120 |
+| SPC Free Zone | Travel agency activities (7911) | from 16,144 |
+| SRTIP | In Bound Tour Operator Services (110000529) | from 11,560 |
+
+### Approvals before and after the licence
+- Security Industry Regulatory Agency (SIRA): after the licence
+- Dubai Civil Aviation Authority (DCAA): before the licence
+- Dubai Department of Economy and Tourism (DET): before the licence
+- Aviation activity permit (air ticket sales): 6,500 AED per year (checked 2026-10-20)
+- DET electronic certificates: tour companies and hotels: 1,520–3,020 AED per year (checked 2026-10-20)
+- Tour operator counter permit: 1,520 AED per year (checked 2026-10-20)
+- Holiday homes operator registration: 1,520 AED one-time (checked 2026-10-20)
+- Holiday homes property permit: 370–1,200 AED per year (checked 2026-10-20)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. DCAA permit for air tickets. After DET initial approval, register on the DCAA website and pay for the permit (6,500 AED a year); according to DCAA, approval is issued immediately.
+4. Holiday homes: DET registration. The operator registers with DET (1,520 AED) and gets a permit for each property before listing it (370–1,200 AED a year).
+5. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+6. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+- DCAA permit: 0–2-day processing time according to the regulator's service cards
+- Holiday homes registration with DET: 0–2-day processing time according to the regulator's service cards
+
+#### How much does it cost to open a travel agency in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), Ajman NuVentures from 11,120 AED, SRTIP from 11,560 AED and Ajman Media City from 13,319 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a travel agency: mainland or free zone?
+The business activity is in the catalogues of 27 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah and Umm Al Quwain. Free zones: 22, including Ajman NuVentures, SRTIP, Ajman Media City and Ajman Free Zone. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a travel agency?
+Before the licence: Dubai Civil Aviation Authority (DCAA) and Dubai Department of Economy and Tourism (DET). After the licence: Security Industry Regulatory Agency (SIRA). Fees: Aviation activity permit (air ticket sales) — 6,500 AED per year; DET electronic certificates: tour companies and hotels — 1,520–3,020 AED per year; Tour operator counter permit — 1,520 AED per year (checked 20 October 2026).
+
+#### How many companies with the business activity “Travel agency” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 362 initial approvals for new companies with this business activity; 2,049 licences are active. There were 416 approvals in 2021 and 512 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days. DCAA permit: 0–2-day processing time according to the regulator's service cards. Holiday homes registration with DET: 0–2-day processing time according to the regulator's service cards.
+
+#### Does a travel agency in Dubai need a DCAA permit?
+If the agency sells air tickets, yes: the DCAA aviation activity permit is obtained before the licence and costs 6,500 AED a year. The same permit is required for air cargo, airline agents and aviation consultancy.
+
+#### How much does a holiday homes licence cost in Dubai?
+Under DET tariffs, operator registration is 1,520 AED and a property permit is 370–1,200 AED a year, depending on the number of bedrooms. Guests pay the Tourism Dirham: 10–15 AED per room per night.
+
+## How to open a marketing or advertising agency in Dubai
+URL: https://incorpium.com/en/business/marketing-agency/
+
+Dubai has 20,545 active licences with the business activity “Marketing management”; in the 12 months to 30 September 2026, DET issued 13,874 initial approvals for new companies with it. The business activity is in the catalogues of 37 UAE jurisdictions (mainlands: 7, free zones: 30). Zone and government fees for the first year with 1 visa start from about 10,569 AED (Creative City) as of 1 December 2026, excluding Incorpium services. To produce advertising content, you need a licence from the National Media Authority (NMA) after the trade licence: 5,000 AED a year, renewal 2,500 AED.
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Marketing Management (7320002) | 20,545 | 13,874 | 1,885 | 3,063 | 4,410 | 3,547 | 6,460 | 11,271 |
+| Marketing Research & Consultancies (7320001) | 3,014 | 1,063 | 136 | 607 | 960 | 1,278 | 1,642 | 341 |
+| Advertisement Designing & Producing (7310006) | 816 | 144 | 113 | 155 | 193 | 206 | 162 | 93 |
+| Advertising Services  via Websites (7310026) | 105 | 127 | 48 | 66 | 58 | 105 | 153 | 77 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Marketing Operations Management (7320002) | from 11,590 |
+| Ajman mainland | Financial Markets Management (6611001) | from 16,174 |
+| Dubai mainland | Marketing Management (7320002) | from 28,385 |
+| Fujairah mainland | Marketing Operations Management (7320002) | from 37,974 |
+| Ras Al Khaimah mainland | Marketing Operations Management (7320002) | from 30,374 |
+| Sharjah mainland | Financial Markets Management (6611001) | from 10,374 |
+| Umm Al Quwain mainland | Marketing Operations Management (7320002) | from 21,034 |
+| ADAFZ | Marketing Operations Management (7320002) | from 13,204 |
+| ADGM | Marketing Operations Management (7320002) | from 44,866 |
+| Ajman Free Zone | Marketing Management (AM-03074) | from 13,461 |
+| Ajman Media City | Marketing Management (AM-11575) | from 13,319 |
+| Ajman NuVentures | Marketing Management (7320096) | from 11,120 |
+| Creative City | Marketing Operations Management (7320002) | from 10,569 |
+| DAFZ | Marketing Management (7320-002) | from 45,763 |
+| DDA (TECOM) | Sales and Marketing (25.1.1) | from 40,810 |
+| DHCC | Marketing Management (DHCC-07-049) | from 22,888 |
+| DIFC | Marketing Management (NR-marketing_management) | from 98,906 |
+| DMCC | Marketing Management (7413-02) | from 40,293 |
+| Dubai Silicon Oasis | Marketing Research & Consultancies (7320001) | from 27,740 |
+| Dubai CommerCity | Marketing Management (7320-002) | from 36,353 |
+| Dubai South | Marketing Management (7320002) | from 20,154 |
+| DWTC | Marketing Management (7413-02) | from 22,699 |
+| Expo City Dubai | Marketing Management (7320002-Service) | from 21,290 |
+| Fujairah Free Zone | Marketing Consultancy (FFZA-CON-02) | from 31,949 |
+| Hamriyah Free Zone | Marketing Management (3309-003) | from 20,565 |
+| IFZA | Marketing Management (7320002) | from 22,336 |
+| Dubai Humanitarian | Marketing Consultancy (2.7) | from 36,240 |
+| JAFZA | Advertising Designing & Production (743002) | from 50,129 |
+| KEZAD | Marketing Operations Management (739-003) | from 16,709 |
+| Masdar City | Direct Marketing (7320002) | from 18,975 |
+| Meydan Free Zone | Marketing Management (7320.96) | from 22,620 |
+| Innovation City (RAK DAO) | Marketing Management (S-1002) | from 13,200 |
+| RAK ICC | Marketing Consultancy (RAKICC-GEN-07) | no full price list |
+| RAKEZ | Marketing Management (741302) | from 12,320 |
+| SHAMS | Marketing consultancy and studies (7320.17) | from 16,120 |
+| SPC Free Zone | Marketing Operations Management (7310.22) | from 16,144 |
+| SRTIP | Marketing Management (110000377) | from 11,560 |
+
+### Approvals before and after the licence
+- National Media Authority (NMA): after the licence
+- Dubai Data and Statistics Establishment (DDSE): before the licence
+- Ministry of Culture (MOC): before the licence
+- Telecommunications and Digital Government Regulatory Authority (TDRA): before the licence
+- Advertising design and production licence: 5,000 AED per year (checked 2026-11-13)
+- Advertising production licence renewal: 2,500 AED per year (checked 2026-11-13)
+- Media and advertising consultancy licence: 5,000 AED per year (checked 2026-11-13)
+- Opinion poll permit: 5,000 AED per year (checked 2026-10-20)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. NMA licence after the trade licence. Apply for a media licence through NMA e-services: advertising design and production is 5,000 AED a year, media and advertising consultancy 5,000 AED.
+4. Surveys: DDSE permit. If the agency runs opinion polls or marketing surveys in Dubai, it needs a DDSE permit before the licence: 5,000 AED a year.
+5. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+6. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+- NMA company media licence: 5-day processing time according to the regulator's service cards
+
+#### How much does it cost to open a marketing agency in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), Creative City from 10,569 AED, Ajman NuVentures from 11,120 AED and SRTIP from 11,560 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a marketing agency: mainland or free zone?
+The business activity is in the catalogues of 37 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 30, including Creative City, Ajman NuVentures, SRTIP and Ajman Media City. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a marketing agency?
+Before the licence: Dubai Data and Statistics Establishment (DDSE), Ministry of Culture (MOC) and Telecommunications and Digital Government Regulatory Authority (TDRA). After the licence: National Media Authority (NMA). Fees: Advertising design and production licence — 5,000 AED per year; Advertising production licence renewal — 2,500 AED per year; Media and advertising consultancy licence — 5,000 AED per year (checked 13 November 2026).
+
+#### How many companies with the business activity “Marketing management” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 13,874 initial approvals for new companies with this business activity; 20,545 licences are active. There were 1,885 approvals in 2021 and 6,460 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days. NMA company media licence: 5-day processing time according to the regulator's service cards.
+
+#### Which business activity is registered most often in Dubai?
+By DET initial approvals in the 12 months to 30 September 2026, “Marketing Management” ranks 1 of 1,600 with 13,874 approvals. In 2021 there were 1,885 such approvals, and 11,271 in January–September 2026.
+
+#### Do I need an NMA licence for SMM and digital marketing?
+For designing and producing advertising content, yes: NMA issues it after the trade licence, 5,000 AED a year. People who publish adverts on social media themselves also need an NMA advertiser permit.
+
+## How bloggers and influencers can work legally in the UAE
+URL: https://incorpium.com/en/business/blogger-influencer/
+
+Dubai has 3,664 active licences with the business activity “Blogging”; in the 12 months to 30 September 2026, DET issued 1,650 initial approvals for new companies with it. The business activity is in the catalogues of 21 UAE jurisdictions (mainlands: 3, free zones: 18). Zone and government fees for the first year with 1 visa start from about 11,560 AED (SRTIP) as of 1 December 2026, excluding Incorpium services. To advertise on social media, you need an advertiser permit from the National Media Authority (NMA): free for the first 3 years, then 1,000 AED a year; a visitor pays 500 AED for 3 months. You first need a company or freelancer trade licence.
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Blogging Services (6312101) | 3,664 | 1,650 | 485 | 859 | 1,384 | 1,622 | 1,628 | 1,273 |
+| Internet Content Provider (6311007) | 4,576 | 1,095 | 1,479 | 2,593 | 3,160 | 1,844 | 1,482 | 762 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Blogging Services (7310031) | from 11,590 |
+| Ajman mainland | Blogging Services (7310031) | from 16,174 |
+| Dubai mainland | Blogging Services (6312101) | from 28,385 |
+| ADAFZ | Blogging Services (7310031) | from 13,204 |
+| Ajman Free Zone | Social Media Influencer (AM-11042) | from 13,461 |
+| Ajman Media City | Social Media Influencer (AM-11488) | from 13,319 |
+| DAFZ | Blogging Services (6312-101) | from 45,763 |
+| DDA (TECOM) | Social Media Influencer (18.9.45) | from 40,810 |
+| DHCC | Blogging Services (DHCC-06-096) | from 22,888 |
+| DMCC | Blogging Services (7240-12) | from 40,293 |
+| Dubai Silicon Oasis | Blogging Services (6312101) | from 27,740 |
+| Dubai CommerCity | Blogging Services (6312-101) | from 36,353 |
+| DWTC | Blogging Services (7240-12) | from 22,699 |
+| Expo City Dubai | Blogging Services (6312101-Service) | from 21,290 |
+| IFZA | Blogging Services (6312101) | from 22,336 |
+| Meydan Free Zone | Blogging Services (6312.98) | from 22,620 |
+| Innovation City (RAK DAO) | Blogging Services (S-126) | from 13,200 |
+| SHAMS | Blogging Services (6312.03) | from 16,120 |
+| SPC Free Zone | Blogging Services (6312.03) | from 16,144 |
+| SRTIP | Digital Content Creation Services (110000637) | from 11,560 |
+| twofour54 | Social Media Influencer - Gaming (F-social_media_influencer_gaming) | from 29,180 |
+
+### Approvals before and after the licence
+- National Media Authority (NMA): after the licence
+- Advertiser permit for a resident (from year 4): 1,000 AED per year (checked 2026-10-19)
+- Advertiser permit for a visitor (3 months): 500 AED per application (checked 2026-10-19)
+- Company licence for digital platforms and blogging: 5,000 AED per year (checked 2026-11-13)
+- e-Trader licence: 1,070 AED per year (checked 2026-10-20)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. NMA advertiser permit. With a trade licence, apply through NMA e-services with UAE PASS and complete the NMA training programme; it takes 3 days.
+4. Company media licence. A company that runs audio or video blogs on digital platforms needs an NMA licence: 5,000 AED a year.
+5. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+6. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+- NMA advertiser permit: 3-day processing time according to the regulator's service cards
+
+#### How much does it cost to open a blogging business in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), SRTIP from 11,560 AED, Ajman Media City from 13,319 AED and Ajman Free Zone from 13,461 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a blogging business: mainland or free zone?
+The business activity is in the catalogues of 21 jurisdictions. Mainlands: Abu Dhabi, Ajman and Dubai. Free zones: 18, including SRTIP, Ajman Media City, Ajman Free Zone and SHAMS. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a blogging business?
+After the licence: National Media Authority (NMA). Fees: Advertiser permit for a resident (from year 4) — 1,000 AED per year; Advertiser permit for a visitor (3 months) — 500 AED per application; Company licence for digital platforms and blogging — 5,000 AED per year (checked 13 November 2026).
+
+#### How many companies with the business activity “Blogging” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 1,650 initial approvals for new companies with this business activity; 3,664 licences are active. There were 485 approvals in 2021 and 1,628 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days. NMA advertiser permit: 3-day processing time according to the regulator's service cards.
+
+#### How much does the NMA advertiser permit cost?
+For a resident it is free for the first 3 years, then 1,000 AED a year; for a visitor, 500 AED for 3 months. The permit is issued to holders of a trade licence.
+
+#### Can a blogger get an e-Trader licence in Dubai?
+The DET e-Trader licence is for selling online and through social media from home, and it is issued to a single owner: 1,070 AED a year. Advertising also needs an NMA permit.
+
+#### How many blogging companies open in Dubai?
+DET initial approvals for new companies with the business activity “Blogging Services”: 485 in 2021, 1,628 in 2025 and 1,650 in the 12 months to 30 September 2026.
+
+## How to open an online store in the UAE
+URL: https://incorpium.com/en/business/e-commerce/
+
+The business activity is in the catalogues of 27 UAE jurisdictions (mainlands: 6, free zones: 21). Zone and government fees for the first year with 1 visa start from about 10,569 AED (Creative City) as of 1 December 2026, excluding Incorpium services. The simplest option in Dubai is the DET e-Trader licence for selling from home and through social media: 1,070 AED a year, for a single owner. In Dubai free zones, the database lists TDRA approval before the licence for the E-Commerce business activity.
+
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Retail Sale Of Goods Using Catalogues (4791012) | from 11,590 |
+| Ajman mainland | Retai sale of Goods Using Catalogues (4791012) | from 16,174 |
+| Fujairah mainland | Retail sale of Goods Using Catalogues (4791012) | from 37,974 |
+| Ras Al Khaimah mainland | Retail sale of Goods Using Catalogues (4791012) | from 30,374 |
+| Sharjah mainland | Retai sale of Goods Using Catalogues (4791012) | from 10,374 |
+| Umm Al Quwain mainland | Retail sale of Goods Using Catalogues (4791012) | from 21,034 |
+| ADAFZ | Retail Sale Of Goods Using Catalogues (4791012) | from 13,204 |
+| ADGM | Retail sale via mail order houses or via Internet (4791) | from 44,866 |
+| Ajman Free Zone | Retail sale via mail order houses or via Internet (AM-11491) | from 13,461 |
+| Ajman Media City | Retail sale via mail order houses or via Internet (AM-06702) | from 13,319 |
+| Ajman NuVentures | Retail Sale Via Mail Order Houses Or Via Internet (4791001) | from 11,120 |
+| Creative City | Retail sale of Goods Using Catalogues (4791012) | from 10,569 |
+| DAFZ | E-Commerce (4791-002) | from 45,763 |
+| Dubai CommerCity | E-Commerce (4791-002) | from 36,353 |
+| DWTC | E-Commerce (0000-09) | from 22,699 |
+| Fujairah Free Zone | E-Commerce - Online Selling (FFZA-ECM-01) | from 31,949 |
+| IFZA | Ecommerce (1122352) | from 22,336 |
+| Dubai Humanitarian | E-Commerce (9.10) | from 36,240 |
+| KEZAD | E-Commerce Through Websites (740-001) | from 16,709 |
+| Masdar City | E-Commerce Through social media (4791019) | from 18,975 |
+| Meydan Free Zone | Retail Sale Via Mail Order Houses Or Via Internet (4791.00) | from 22,620 |
+| Innovation City (RAK DAO) | E-Commerce Through Websites (S-603) | from 13,200 |
+| RAKEZ | E-Commerce Through Websites (4791018) | from 12,320 |
+| SHAMS | Retail sale via mail order houses or via Internet (4791.00) | from 16,120 |
+| SPC Free Zone | Retail Sale Via Mail Order Houses or Via internet (E-Commerce) (4791) | from 16,144 |
+| SRTIP | E-Commerce Through Websites (4791018) | from 11,560 |
+| UAQ Free Trade Zone | E-Commerce (UAQFTZ-ECOM-01) | from 12,500 |
+
+### Approvals before and after the licence
+- Telecommunications and Digital Government Regulatory Authority (TDRA): before the licence
+- e-Trader licence: 1,070 AED per year (checked 2026-10-20)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. e-Trader licence (Dubai). Check that the business activity is allowed for e-Trader, reserve the name and apply on Invest in Dubai: 1,070 AED a year; according to DET, the licence is issued in minutes.
+4. Free zone company and TDRA. For a company with the E-Commerce business activity in a Dubai free zone, the database lists TDRA approval before the licence; you can rent a warehouse, and prices are below.
+5. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+6. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+- e-Trader licence: same day, according to the regulator
+
+### Premises: rent in Dubai (Data Dubai: DLD Rent Contracts (Ejari), dataset 468586, 2025-10-01..2026-09-30)
+- Warehouse: Ras Al Khor Industrial Second median 115,000 AED a year (1689 contracts); Al Goze Industrial Third median 150,000 AED a year (1072 contracts); Dubai Investment Park Second median 165,000 AED a year (1037 contracts); Dubai Investment Park First median 170,200 AED a year (1001 contracts); Al Goze Industrial Fourth median 141,675 AED a year (968 contracts)
+
+#### How much does it cost to open an online store in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Creative City from 10,569 AED, Ajman NuVentures from 11,120 AED and SRTIP from 11,560 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open an online store: mainland or free zone?
+The business activity is in the catalogues of 27 jurisdictions. Mainlands: Abu Dhabi, Ajman, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 21, including Creative City, Ajman NuVentures, SRTIP and UAQ Free Trade Zone. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open an online store?
+Before the licence: Telecommunications and Digital Government Regulatory Authority (TDRA). Fees: e-Trader licence — 1,070 AED per year (checked 20 October 2026).
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days. e-Trader licence: same day, according to the regulator.
+
+#### How is e-Trader different from a regular licence?
+e-Trader is a DET licence for selling online and through social media from home: 1,070 AED a year, for a single owner only, who is fully liable for the business's obligations.
+
+#### Does an online store need TDRA approval?
+In Dubai free zones, the database lists TDRA approval before the licence for the E-Commerce business activity (catalogues of Dubai CommerCity, DWTC and other zones). For e-Trader on the mainland, the database has no such step.
+
+## How to open a general trading company in Dubai and the UAE
+URL: https://incorpium.com/en/business/general-trading/
+
+Dubai has 28,181 active licences with the business activity “General trading”; in the 12 months to 30 September 2026, DET issued 2,992 initial approvals for new companies with it. The business activity is in the catalogues of 35 UAE jurisdictions (mainlands: 7, free zones: 28). With a general trading licence, the first year with 1 visa starts from about 11,560 AED (SRTIP) as of 1 December 2026, excluding Incorpium services. On the Dubai mainland, DET adds a general trading fee to the licence: 15,000 AED on issue and 3,000 AED on renewal. Many free zones charge a separate price for general trading, and not all of them publish it.
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| General Trading (4690018) | 28,181 | 2,992 | 4,482 | 8,121 | 7,748 | 5,358 | 4,099 | 2,044 |
+| Goods Wholesalers (4690101) | 4,510 | 831 | 1,311 | 2,596 | 2,514 | 1,961 | 1,659 | 475 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | General Trading (4690018) | no full price list |
+| Ajman mainland | General Trading (4690018) | from 30,574 |
+| Dubai mainland | General Trading (4690018) | from 43,385 |
+| Fujairah mainland | General Trading (4690018) | no full price list |
+| Ras Al Khaimah mainland | General Trading (4690018) | no full price list |
+| Sharjah mainland | General Trading (4690018) | from 15,374 |
+| Umm Al Quwain mainland | General Trading (4610001) | no full price list |
+| ADAFZ | General Trading (4690018) | no full price list |
+| ADGM | Importing (4610008) | no full price list |
+| Ajman Free Zone | General Trading Import & Export (AM-03942) | from 15,461 |
+| Ajman Media City | General Trading Import & Export (AM-11462) | no full price list |
+| Ajman NuVentures | General Trading (4690097) | no full price list |
+| Creative City | General Trading (4690018) | no full price list |
+| DAFZ | General Trading (4690-018) | no full price list |
+| DDA (TECOM) | Import/Re-export (19.1.2) | no full price list |
+| DHCC | General Trading (DHCC-06-093) | from 193,688 |
+| DMCC | General Trading (5219-04) | no full price list |
+| Dubai CommerCity | General Trading (4690-018) | from 54,353 |
+| Dubai South | General Trading (4690018) | no full price list |
+| DWTC | General Trading (10001) | from 34,699 |
+| Expo City Dubai | General Trading (4690018-Commercial) | no full price list |
+| Fujairah Free Zone | General Trading - Import/Export (FFZA-GTR-01) | from 47,149 |
+| Hamriyah Free Zone | IMPORT /EXPORT / TRADING OF (HFZ-C-IMPORT-EXPORT-TRADING-OF) | no full price list |
+| IFZA | General Trading (4690018) | no full price list |
+| KEZAD | General Trading of Materials (except Petroleum and Chemicals) (617-001) | from 16,709 |
+| Masdar City | General Trading (4690.97) | no full price list |
+| Meydan Free Zone | General Trading (4690.97) | no full price list |
+| Innovation City (RAK DAO) | General Trading (S-785) | no full price list |
+| RAK ICC | General Trading (RAKICC-GEN-06) | no full price list |
+| RAK Maritime City | General Trading (RMC-GTR-01) | no full price list |
+| RAKEZ | General Trading (4690018) | no full price list |
+| SHAMS | General Trading (4690.97) | no full price list |
+| SPC Free Zone | General Trading (4690.97) | no full price list |
+| SRTIP | General Trading (4690018) | from 11,560 |
+| UAQ Free Trade Zone | General Trading (UAQFTZ-GT-01) | no full price list |
+
+### Approvals before and after the licence
+- Security Industry Regulatory Agency (SIRA): after the licence
+- DET general trading licence fee (issue): 15,000 AED one-time (checked 2026-10-20)
+- DET renewal fee: general trading, contracting, investment: 3,000 AED per year (checked 2026-10-20)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. General trading licence. On the Dubai mainland, DET adds a general trading fee to the licence (15,000 AED, and 3,000 AED on renewal); in a free zone, the zone's price from the table above applies.
+4. Warehouse. To store goods you need a warehouse: median rents by area are below.
+5. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+6. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+
+### Premises: rent in Dubai (Data Dubai: DLD Rent Contracts (Ejari), dataset 468586, 2025-10-01..2026-09-30)
+- Warehouse: Ras Al Khor Industrial Second median 115,000 AED a year (1689 contracts); Al Goze Industrial Third median 150,000 AED a year (1072 contracts); Dubai Investment Park Second median 165,000 AED a year (1037 contracts); Dubai Investment Park First median 170,200 AED a year (1001 contracts); Al Goze Industrial Fourth median 141,675 AED a year (968 contracts)
+
+#### How much does it cost to open a general trading company in Dubai?
+With a general trading licence, the first year with 1 visa costs approximately: Dubai mainland from 43,385 AED, SRTIP from 11,560 AED, Sharjah mainland from 15,374 AED and Ajman Free Zone from 15,461 AED. These are zone and government fees as of 1 December 2026; a warehouse and Incorpium services are extra.
+
+#### Where to open a general trading company: mainland or free zone?
+The business activity is in the catalogues of 35 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 28, including SRTIP, Ajman Free Zone, KEZAD and DWTC. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a general trading company?
+After the licence: Security Industry Regulatory Agency (SIRA). Fees: DET general trading licence fee (issue) — 15,000 AED one-time; DET renewal fee: general trading, contracting, investment — 3,000 AED per year (checked 20 October 2026).
+
+#### How many companies with the business activity “General trading” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 2,992 initial approvals for new companies with this business activity; 28,181 licences are active. There were 4,482 approvals in 2021 and 4,099 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days.
+
+#### How is general trading different from a regular trading licence?
+General trading lets you trade many groups of goods under one licence, while a regular trading licence covers only the goods it lists. That is why it costs more: on the Dubai mainland the DET fee is 15,000 AED on issue.
+
+#### What can't be sold under a general trading licence?
+Zone catalogues explicitly exclude from general trading, for example, alcohol, petroleum products, chemicals, tobacco and precious metals: these need separate business activities and approvals.
+
+## How to open an IT company in Dubai
+URL: https://incorpium.com/en/business/it-company/
+
+Dubai has 9,840 active licences with the business activity “Web design”; in the 12 months to 30 September 2026, DET issued 1,898 initial approvals for new companies with it. The business activity is in the catalogues of 37 UAE jurisdictions (mainlands: 7, free zones: 30). Zone and government fees for the first year with 1 visa start from about 10,569 AED (Creative City) as of 1 December 2026, excluding Incorpium services. For web design and software development in Dubai, the database shows no external approvals before the licence: DET issues it straight away. If the company publishes media content, it may need an NMA licence after the trade licence.
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Web-Design (6201005) | 9,840 | 1,898 | 2,472 | 4,529 | 6,583 | 3,626 | 4,839 | 1,403 |
+| Computer Systems & Communication Equipment Software Design (6201001) | 8,762 | 1,967 | 2,317 | 4,214 | 5,361 | 2,785 | 2,374 | 1,454 |
+| Social Media Applications Development & Management (6201009) | 7,816 | 2,337 | 1,927 | 3,316 | 4,574 | 3,536 | 3,881 | 1,770 |
+| Information Technology Network Services (6202005) | 6,137 | 1,235 | 1,906 | 4,062 | 7,372 | 2,541 | 1,895 | 863 |
+| IT Infrastructure (6311101) | 6,070 | 1,120 | 1,823 | 3,749 | 5,051 | 2,237 | 1,658 | 769 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Computer Systems and Software Designing (6201001) | from 11,590 |
+| Ajman mainland | Computer Systems and Software Designing (6201001) | from 16,174 |
+| Dubai mainland | Computer Systems & Communication Equipment Software Design (6201001) | from 28,385 |
+| Fujairah mainland | Computer Systems and Software Designing (6201001) | from 37,974 |
+| Ras Al Khaimah mainland | Computer Systems and Software Designing (6201001) | from 30,374 |
+| Sharjah mainland | Computer Systems and Software Designing (6201001) | from 10,374 |
+| Umm Al Quwain mainland | Computer Systems and Software Designing (6201001) | from 21,034 |
+| ADAFZ | Computer Systems and Software Designing (6201001) | from 13,204 |
+| ADGM | Computer Systems and Software Designing (6201001) | from 44,866 |
+| Ajman Free Zone | Computer Systems and Software Designing (AM-03028) | from 13,461 |
+| Ajman Media City | Web Designer (AM-11093) | from 13,319 |
+| Ajman NuVentures | Computer Systems & Communication Equipment Software Design (6201094) | from 11,120 |
+| Creative City | Computer Systems and Software Designing (6201001) | from 10,569 |
+| DAFZ | Computer Systems & Communication Equipment Software Design (6201-001) | from 45,763 |
+| DDA (TECOM) | Web Designer (This Freelancer also applies to D3) (18.9.43) | from 40,810 |
+| DHCC | Web-Design (DHCC-07-039) | from 22,888 |
+| DIFC | Computer Systems and Software Designing (NR-computer_systems_and_software_designing) | from 98,906 |
+| DMCC | Computer Systems & Communication Equipment Software Design (7229-01) | from 40,293 |
+| Dubai Silicon Oasis | Computer Systems & Communication Equipment Software Design (6201001) | from 27,740 |
+| Dubai CommerCity | Computer Systems & Communication Equipment Software Design (6201-001) | from 36,353 |
+| Dubai South | Public Networking Services (6202005) | from 20,154 |
+| DWTC | Computer Systems & Communication Equipment Software Design (7229-01) | from 22,699 |
+| Expo City Dubai | Computer Systems & Communication Equipment Software Design (6201001-Service) | from 21,290 |
+| Fujairah Free Zone | IT Consultancy (FFZA-CON-04) | from 31,949 |
+| Hamriyah Free Zone | IT Development Services (3316-012) | from 20,565 |
+| IFZA | Computer Systems & Communication Equipment Software Design (6201001) | from 22,336 |
+| KEZAD | Computer Systems and Software Designing (740-009) | from 16,709 |
+| Masdar City | Computer equipment and Accessories (6201001-4) | from 18,975 |
+| Meydan Free Zone | Computer Systems & Communication Equipment Software Design (6201.94) | from 22,620 |
+| Innovation City (RAK DAO) | Computer Systems & Communication Equipment Software Design (S-027) | from 13,200 |
+| RAK ICC | IT Infrastructure (RAKICC-IT-13) | no full price list |
+| RAKEZ | Computer Systems and Software Designing (6201001) | from 12,320 |
+| SHAMS | Computer Systems and Software Designing (6201.07) | from 16,120 |
+| SPC Free Zone | Computer Systems and Software Designing (6201.07) | from 16,144 |
+| SRTIP | Computer Systems and Software Designing (6201001) | from 11,560 |
+| twofour54 | Web and App Designer (F-web_and_app_designer) | from 29,180 |
+| UAQ Free Trade Zone | Computer Systems & Communication Equipment Software Design (UAQFTZ-SRV-05) | from 12,500 |
+
+### Approvals before and after the licence
+- National Media Authority (NMA): after the licence
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. DET instant licence. For web design and software development, DET issues the licence without external approvals (instant licence); in a free zone, the zone's package from the table above applies.
+4. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+5. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+
+#### How much does it cost to open an IT company in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), Creative City from 10,569 AED, Ajman NuVentures from 11,120 AED and SRTIP from 11,560 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open an IT company: mainland or free zone?
+The business activity is in the catalogues of 37 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 30, including Creative City, Ajman NuVentures, SRTIP and UAQ Free Trade Zone. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open an IT company?
+After the licence: National Media Authority (NMA).
+
+#### How many companies with the business activity “Web design” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 1,898 initial approvals for new companies with this business activity; 9,840 licences are active. There were 2,472 approvals in 2021 and 4,839 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days.
+
+#### How many IT companies open in Dubai?
+In the 12 months to 30 September 2026, DET issued initial approvals for new companies: 1,898 with the business activity “Web-Design”, 1,967 with “Software Design” and 2,337 for social media and app development.
+
+#### When does an IT company need an NMA licence?
+When it publishes media content: for example, it runs a social network or a content portal. NMA issues a media licence after the trade licence; for digital platforms it is 5,000 AED a year.
+
+## How to open a consulting company in Dubai
+URL: https://incorpium.com/en/business/consulting/
+
+Dubai has 5,931 active licences with the business activity “Management consulting”; in the 12 months to 30 September 2026, DET issued 1,371 initial approvals for new companies with it. The business activity is in the catalogues of 37 UAE jurisdictions (mainlands: 7, free zones: 30). Zone and government fees for the first year with 1 visa start from about 10,569 AED (Creative City) as of 1 December 2026, excluding Incorpium services. Management consulting is a professional licence with no external approvals in Dubai: DET issues it straight away. Financial, legal and medical consulting are other business activities with their own regulators.
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Management Consultancies (7020003) | 5,931 | 1,371 | 445 | 1,701 | 2,364 | 1,919 | 1,725 | 973 |
+| Project Management Services (8211015) | 14,759 | 2,080 | 11,060 | 27,382 | 45,283 | 26,596 | 3,440 | 1,449 |
+| Public relations Management (7020001) | 2,730 | 949 | 491 | 768 | 951 | 958 | 1,181 | 690 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Project Management Services (8211015) | from 11,590 |
+| Ajman mainland | Project Management Services (8211015) | from 16,174 |
+| Dubai mainland | Management Consultancies (7020003) | from 28,385 |
+| Fujairah mainland | Project Management Services (8211015) | from 37,974 |
+| Ras Al Khaimah mainland | Project Management Services (8211015) | from 30,374 |
+| Sharjah mainland | Project Management Services (8211015) | from 10,374 |
+| Umm Al Quwain mainland | Project Management Services (8211015) | from 21,034 |
+| ADAFZ | Project Management Services (8211015) | from 13,204 |
+| ADGM | Management consultancy activities (6720) | from 44,866 |
+| Ajman Free Zone | Management Consultancies (AM-04134) | from 13,461 |
+| Ajman Media City | Management Consultancies (AM-06666) | from 13,319 |
+| Ajman NuVentures | Management Consultancies (7020012) | from 11,120 |
+| Creative City | Management Consultancy (7020) | from 10,569 |
+| DAFZ | Management consultancies (7020-003) | from 45,763 |
+| DDA (TECOM) | Management Consultancy (26.3.8) | from 40,810 |
+| DHCC | Management Consultancy (DHCC-07-008) | from 22,888 |
+| DIFC | Management Consultancies (NR-management_consultancies) | from 98,906 |
+| DMCC | Management Consultancies (7414-05) | from 40,293 |
+| Dubai CommerCity | Management consultancies (7020-003) | from 36,353 |
+| Dubai South | Management Consultancies (7020003) | from 20,154 |
+| DWTC | Management Consultancies (7414-05) | from 22,699 |
+| Expo City Dubai | Management Consultancies (7020003-Service) | from 21,290 |
+| Fujairah Free Zone | Management Consultancy (FFZA-CON-01) | from 31,949 |
+| Hamriyah Free Zone | Management Consultancies (3312-009) | from 20,565 |
+| IFZA | Management Consultancies (7020003) | from 22,336 |
+| Dubai Humanitarian | Management Consultancy (2.5) | from 36,240 |
+| JAFZA | Civil Projects Management Services (742146) | from 50,129 |
+| KEZAD | Project Management Services (739-002) | from 16,709 |
+| Masdar City | Management Consultancy (7020003) | from 18,975 |
+| Meydan Free Zone | Management Consultancy Activities (7020.00) | from 22,620 |
+| Innovation City (RAK DAO) | Management Consultancies (S-038) | from 13,200 |
+| RAK ICC | Business Management Consultancy (RAKICC-GEN-03) | no full price list |
+| RAKEZ | Project Management Services (8211015) | from 12,320 |
+| SHAMS | Management consultancy activities (7020.00) | from 16,120 |
+| SPC Free Zone | Management consultancy activities (7020) | from 16,144 |
+| SRTIP | Project Management Services (8211015) | from 11,560 |
+| UAQ Free Trade Zone | Management Consultancy (UAQFTZ-SRV-03) | from 12,500 |
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. Professional licence. Management consulting in Dubai is licensed without external approvals; in a free zone, under the zone's package from the table above.
+4. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+5. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+
+#### How much does it cost to open a consulting company in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), Creative City from 10,569 AED, Ajman NuVentures from 11,120 AED and SRTIP from 11,560 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a consulting company: mainland or free zone?
+The business activity is in the catalogues of 37 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 30, including Creative City, Ajman NuVentures, SRTIP and UAQ Free Trade Zone. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a consulting company?
+For the main business activities of this industry, the database shows no external approvals in Dubai: DET issues such a licence without them (instant licence).
+
+#### How many companies with the business activity “Management consulting” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 1,371 initial approvals for new companies with this business activity; 5,931 licences are active. There were 445 approvals in 2021 and 1,725 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days.
+
+#### How many consulting companies open in Dubai?
+In the 12 months to 30 September 2026, DET issued initial approvals for new companies: 1,371 with the business activity “Management Consultancies” and 2,080 with “Project Management Services”. Active licences: 5,931 and 14,759.
+
+## How to open a real estate agency in Dubai
+URL: https://incorpium.com/en/business/real-estate-brokerage/
+
+Dubai has 14,025 active licences with the business activity “Property sales broker”; in the 12 months to 30 September 2026, DET issued 3,768 initial approvals for new companies with it. The business activity is in the catalogues of 20 UAE jurisdictions (mainlands: 7, free zones: 13). Zone and government fees for the first year with 1 visa start from about 10,569 AED (Creative City) as of 1 December 2026, excluding Incorpium services. RERA registers a brokerage company before the licence: 5,000 AED a year for brokerage; each broker needs a course, an exam (700 AED) and a card (500 AED).
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Real Estate Buying & Selling Brokerage (6820004) | 14,025 | 3,768 | 608 | 2,599 | 3,726 | 4,158 | 4,920 | 2,476 |
+| Leasing Property Brokerage Agents (6820012) | 8,875 | 1,936 | 415 | 1,726 | 2,304 | 2,448 | 2,666 | 1,273 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Real Estate Purchase and Sale Brokerage (6820004) | from 11,590 |
+| Ajman mainland | Real Estate Purchase and Sale Brokerage (6820004) | from 16,174 |
+| Dubai mainland | Real Estate Buying & Selling Brokerage (6820004) | from 28,385 |
+| Fujairah mainland | Real Estate Purchase and Sale Brokerage (6820004) | from 37,974 |
+| Ras Al Khaimah mainland | Real Estate Purchase and Sale Brokerage (6820004) | from 30,374 |
+| Sharjah mainland | Real Estate Purchase and Sale Brokerage (6820004) | from 10,374 |
+| Umm Al Quwain mainland | Real Estate Purchase and Sale Brokerage (6820004) | from 21,034 |
+| ADAFZ | Real Estate Purchase and Sale Brokerage (6820004) | from 13,204 |
+| ADGM | Real Estate Purchase and Sale Brokerage (6820004) | from 44,866 |
+| Creative City | Real Estate Purchase and Sale Brokerage (6820004) | from 10,569 |
+| DDA (TECOM) | Real Estate Agent (26.1.45) | from 40,810 |
+| DHCC | Real Estate Leasing Brokerage (DHCC-10-006) | from 22,888 |
+| DIFC | Leasing Property Brokerage Agents (NR-leasing_property_brokerage_agents) | from 98,906 |
+| DMCC | Real Estate Buying & Selling Brokerage (7020-01) | from 40,293 |
+| Dubai South | Real Estate Buying & Selling Brokerage (6820004) | from 20,154 |
+| Expo City Dubai | Real Estate Buying & Selling Brokerage (6820004-Service) | from 21,290 |
+| JAFZA | Real Estate Agent (701001) | from 50,129 |
+| Innovation City (RAK DAO) | Real Estate Purchase and Sale Brokerage (S-1350) | from 13,200 |
+| RAKEZ | Real Estate Purchase and Sale Brokerage (6820004) | from 12,320 |
+| SRTIP | Real Estate Purchase and Sale Brokerage (6820004) | from 11,560 |
+
+### Approvals before and after the licence
+- Real Estate Regulatory Agency (RERA): before the licence
+- Dubai Land Department (DLD): before the licence
+- RERA annual fee: brokerage: 5,000 AED per year (checked 2026-10-20)
+- RERA annual fee: leasing and managing other people's property: 15,000 AED per year (checked 2026-10-20)
+- Real estate professional (broker) card: 500 AED per card (checked 2026-10-20)
+- Broker exam: 700 AED per exam (checked 2026-10-20)
+- ERES fee with the broker card: 50 AED per card (checked 2026-10-20)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. RERA registration (Trakheesi). With the DET or zone licence application, register the company in Trakheesi on the DLD website and pay the annual RERA fee (5,000 AED); free zone companies get a RERA NOC through the zone.
+4. Broker card. Each broker needs a certificate of good conduct, a RERA-approved course, an exam (700 AED) and a card (500 AED); according to DLD, the card is issued within minutes of payment.
+5. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+6. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+- RERA registration: 0–4-day processing time according to the regulator's service cards
+
+#### How much does it cost to open a real estate agency in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), Creative City from 10,569 AED, SRTIP from 11,560 AED and Dubai South from 20,154 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a real estate agency: mainland or free zone?
+The business activity is in the catalogues of 20 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 13, including Creative City, SRTIP, Dubai South and Expo City Dubai. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a real estate agency?
+Before the licence: Real Estate Regulatory Agency (RERA) and Dubai Land Department (DLD). Fees: RERA annual fee: brokerage — 5,000 AED per year; RERA annual fee: leasing and managing other people's property — 15,000 AED per year; Real estate professional (broker) card — 500 AED per card (checked 20 October 2026).
+
+#### How many companies with the business activity “Property sales broker” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 3,768 initial approvals for new companies with this business activity; 14,025 licences are active. There were 608 approvals in 2021 and 4,920 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days. RERA registration: 0–4-day processing time according to the regulator's service cards.
+
+#### How much does a RERA licence cost for a real estate agency?
+The annual RERA fee is 5,000 AED for brokerage and 15,000 AED for leasing and managing other people's property. A broker card is 500 AED, the exam 700 AED and the ERES fee 50 AED.
+
+#### How many real estate agencies open in Dubai?
+DET initial approvals for new companies with the business activity “Real Estate Buying & Selling Brokerage”: 608 in 2021, 4,920 in 2025 and 3,768 in the 12 months to 30 September 2026. Active licences: 14,025.
+
+## How to open a construction or fit-out company in Dubai
+URL: https://incorpium.com/en/business/construction-fit-out/
+
+Dubai has 38,054 active licences with the business activity “Tiling”; in the 12 months to 30 September 2026, DET issued 7,062 initial approvals for new companies with it. The business activity is in the catalogues of 27 UAE jurisdictions (mainlands: 7, free zones: 20). Zone and government fees for the first year with 1 visa start from about 10,569 AED (Creative City) as of 1 December 2026, excluding Incorpium services. Finishing works are among the most common licences in Dubai: “Floor and wall Tiling Works” ranks 1 of 2,023 DET business activities by active licences. For contracting, DET charges 10,000 AED on issue and 3,000 AED on renewal; Building Contracting needs Dubai Municipality approval before the licence.
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Floor and wall Tiling Works (4330019) | 38,054 | 7,062 | 7,424 | 9,944 | 12,450 | 11,448 | 11,718 | 4,777 |
+| Carpentry & Wood Flooring Works (4330005) | 36,109 | 6,722 | 7,123 | 9,456 | 11,448 | 10,275 | 10,679 | 4,544 |
+| Air-Conditioning, Ventilations & Air Filtration Systems Installation & Maintenance (4322005) | 33,657 | 6,175 | 6,590 | 9,204 | 11,435 | 10,299 | 10,081 | 4,217 |
+| Plumbing & Sanitary Contracting (4322002) | 32,880 | 6,023 | 6,005 | 8,505 | 10,755 | 9,487 | 9,515 | 4,122 |
+| Building Contracting (4100002) | 6,839 | 766 | 296 | 503 | 697 | 738 | 878 | 562 |
+| Building Maintenance (4329901) | 2,853 | 732 | 89 | 283 | 361 | 538 | 860 | 542 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | All Kind Building Projects Contracting (4100002) | from 11,590 |
+| Ajman mainland | All Kind Building Projects Contracting (4100002) | from 16,174 |
+| Dubai mainland | Building Contracting (4100002) | from 28,385 |
+| Fujairah mainland | All Kind Building Projects Contracting (4100002) | from 37,974 |
+| Ras Al Khaimah mainland | All Kind Building Projects Contracting (4100002) | from 30,374 |
+| Sharjah mainland | All Kind Building Projects Contracting (4100002) | from 10,374 |
+| Umm Al Quwain mainland | All Kind Building Projects Contracting (4100002) | from 21,034 |
+| ADAFZ | All Kind Building Projects Contracting (4100002) | from 13,204 |
+| ADGM | All Kind Building Projects Contracting (4100002) | from 44,866 |
+| Ajman Free Zone | Floor & Wall Tiling Works (AM-11187) | from 13,461 |
+| Ajman Media City | Carving and Embroidery Works (AM-11683) | from 13,319 |
+| Creative City | Floor & Wall Tiling Works (4330019) | from 10,569 |
+| DAFZ | Plumbing & Sanitary Contracting (4322-002) | from 45,763 |
+| DDA (TECOM) | Building Maintenance (26.1.48) | from 40,810 |
+| DIFC | Building Maintenance (NR-building_maintenance) | from 98,906 |
+| Dubai CommerCity | Plumbing & Sanitary Contracting (4322-002) | from 36,353 |
+| Dubai South | Building Contracting (4100002) | from 20,154 |
+| Expo City Dubai | Building Contracting (4100002-Service) | from 21,290 |
+| Hamriyah Free Zone | ELECTROMECHANICAL EQUIPMENT INSTALLATION & MAINTENANCE (4322008) | from 20,565 |
+| IFZA | Electromechanical Equipment Installation and Maintenance (4322008) | from 22,336 |
+| JAFZA | Building Contractors (452001) | from 50,129 |
+| Masdar City | Floor & Wall Tiling Works (4330019) | from 18,975 |
+| Innovation City (RAK DAO) | Floor & Wall Tiling Works (S-737) | from 13,200 |
+| RAKEZ | All Kind Building Projects Contracting (4100002) | from 12,320 |
+| SHAMS | Electromechanical equipment installation and maintenance (4322.99) | from 16,120 |
+| SPC Free Zone | Electromechanical Equipment Installation and Maintenance (4322.99) | from 16,144 |
+| SRTIP | Air-Condition, Ventilations, Air Filtration Systems Installation and Maintenance (4322005) | from 11,560 |
+
+### Approvals before and after the licence
+- Dubai Municipality (DM): before the licence
+- DET contracting licence fee (issue): 10,000 AED one-time (checked 2026-10-20)
+- DET renewal fee: general trading, contracting, investment: 3,000 AED per year (checked 2026-10-20)
+- Fit-out works permit: 200–1,000 AED per application (checked 2026-10-17)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. DET contracting fee. On the Dubai mainland, a contracting licence includes the DET fee of 10,000 AED, and 3,000 AED on renewal.
+4. DM approval. For Building Contracting, the database lists Dubai Municipality approval before the licence; for interior fit-out, DM issues a works permit (200–1,000 AED).
+5. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+6. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+
+#### How much does it cost to open a construction or renovation company in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), Creative City from 10,569 AED, SRTIP from 11,560 AED and Ajman Media City from 13,319 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a construction or renovation company: mainland or free zone?
+The business activity is in the catalogues of 27 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 20, including Creative City, SRTIP, Ajman Media City and Ajman Free Zone. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a construction or renovation company?
+Before the licence: Dubai Municipality (DM). Fees: DET contracting licence fee (issue) — 10,000 AED one-time; DET renewal fee: general trading, contracting, investment — 3,000 AED per year; Fit-out works permit — 200–1,000 AED per application (checked 20 October 2026).
+
+#### How many companies with the business activity “Tiling” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 7,062 initial approvals for new companies with this business activity; 38,054 licences are active. There were 7,424 approvals in 2021 and 11,718 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days.
+
+#### Which construction licences are most common in Dubai?
+By active licences, finishing works lead: “Floor and wall Tiling Works” with 38,054, “Carpentry & Wood Flooring Works” with 36,109, air conditioning with 33,657 and plumbing with 32,880. One company can have several of these business activities, so the numbers do not add up.
+
+## How to open a cleaning company in Dubai
+URL: https://incorpium.com/en/business/cleaning-company/
+
+Dubai has 19,745 active licences with the business activity “Building cleaning”; in the 12 months to 30 September 2026, DET issued 3,298 initial approvals for new companies with it. The business activity is in the catalogues of 29 UAE jurisdictions (mainlands: 7, free zones: 22). Zone and government fees for the first year with 1 visa start from about 10,569 AED (Creative City) as of 1 December 2026, excluding Incorpium services. Building cleaning in Dubai is licensed without external approvals: DET issues the licence straight away. Pest control needs a Dubai Municipality permit before the licence and accreditation of specialists (220 AED per person).
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Building Cleaning Services (8121001) | 19,745 | 3,298 | 4,955 | 5,489 | 4,880 | 4,696 | 5,282 | 2,248 |
+| Facilities Management Services (8211010) | 2,746 | 682 | 849 | 1,359 | 1,679 | 1,184 | 1,193 | 515 |
+| Public Health Pests Control Services (8121003) | 526 | 55 | 63 | 87 | 77 | 68 | 64 | 35 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Cleaning Buildings With Drones (8129015) | from 11,590 |
+| Ajman mainland | Buildings Cleaning Services (8121001) | from 16,174 |
+| Dubai mainland | Building Cleaning Services (8121001) | from 28,385 |
+| Fujairah mainland | Buildings Cleaning Services (8121001) | from 37,974 |
+| Ras Al Khaimah mainland | Buildings Cleaning Services (8121001) | from 30,374 |
+| Sharjah mainland | Buildings Cleaning Services (8121001) | from 10,374 |
+| Umm Al Quwain mainland | Buildings Cleaning Services (8121001) | from 21,034 |
+| ADAFZ | Cleaning Buildings With Drones (8129015) | from 13,204 |
+| ADGM | Buildings Cleaning Services (8121001) | from 44,866 |
+| Ajman Free Zone | General cleaning of buildings (AM-03785) | from 13,461 |
+| Creative City | Buildings Cleaning Services (8121001) | from 10,569 |
+| DAFZ | General cleaning of all types of buildings (8121-001) | from 45,763 |
+| DDA (TECOM) | Building Cleaning Services (26.1.44) | from 40,810 |
+| DHCC | Facility Management Services (DHCC-07-024) | from 22,888 |
+| DIFC | Building Cleaning Services (NR-building_cleaning_services) | from 98,906 |
+| DMCC | Building Cleaning Services (7493-01) | from 40,293 |
+| Dubai CommerCity | General cleaning of all types of buildings (8121-001) | from 36,353 |
+| Dubai South | Facilities Management Services (8211010) | from 20,154 |
+| DWTC | Facilities Management Services (7499-20) | from 22,699 |
+| Expo City Dubai | Building Cleaning Services (8121001-Service) | from 21,290 |
+| IFZA | Facilities Management Services (8211010) | from 22,336 |
+| JAFZA | Building Cleaning Services (749301) | from 50,129 |
+| KEZAD | Facilities Management Services (728-004) | from 16,709 |
+| Masdar City | Buildings Cleaning Services (8121001) | from 18,975 |
+| Meydan Free Zone | Building Cleaning Services (8129.90) | from 22,620 |
+| RAKEZ | Facilities Management Services (8211010) | from 12,320 |
+| SHAMS | General cleaning of buildings (8121.00) | from 16,120 |
+| SPC Free Zone | Facilities management services (8110.10) | from 16,144 |
+| SRTIP | Disinfection and Sterilization Services (8121004) | from 11,560 |
+
+### Approvals before and after the licence
+- Dubai Municipality (DM): before the licence
+- Pest control NOC: free per application (checked 2026-10-17)
+- Pest control specialist accreditation: 220 AED per person (checked 2026-10-17)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. Pest control: DM permit. If your services include pest control, after DET initial approval get a Dubai Municipality NOC (free) and have supervisors and operators accredited (220 AED per person).
+4. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+5. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+- DM pest control permit: 8-day processing time according to the regulator's service cards
+
+#### How much does it cost to open a cleaning company in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), Creative City from 10,569 AED, SRTIP from 11,560 AED and Ajman Free Zone from 13,461 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a cleaning company: mainland or free zone?
+The business activity is in the catalogues of 29 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 22, including Creative City, SRTIP, Ajman Free Zone and SHAMS. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a cleaning company?
+Before the licence: Dubai Municipality (DM). Fees: Pest control NOC — free; Pest control specialist accreditation — 220 AED per person (checked 17 October 2026).
+
+#### How many companies with the business activity “Building cleaning” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 3,298 initial approvals for new companies with this business activity; 19,745 licences are active. There were 4,955 approvals in 2021 and 5,282 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days. DM pest control permit: 8-day processing time according to the regulator's service cards.
+
+#### How many cleaning companies operate in Dubai?
+Active licences with the business activity “Building Cleaning Services”: 19,745. In the 12 months to 30 September 2026, DET issued initial approvals for new companies with it: 3,298.
+
+## How to open a beauty salon or barbershop in Dubai
+URL: https://incorpium.com/en/business/beauty-salon/
+
+Dubai has 5,671 active licences with the business activity “Makeup, hairdressing, henna”; in the 12 months to 30 September 2026, DET issued 708 initial approvals for new companies with it. The business activity is in the catalogues of 25 UAE jurisdictions (mainlands: 7, free zones: 18). Zone and government fees for the first year with 1 visa start from about 10,569 AED (Creative City) as of 1 December 2026, excluding Incorpium services. For salons, spas and massage centres, Dubai Municipality approves the layout after the licence (free), and staff must hold occupational health cards. Laser cosmetology is a medical activity and needs a DHA licence before the trade licence.
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Makeup, Hairdressing & Henna Services (9602301) | 5,671 | 708 | 204 | 308 | 280 | 598 | 6,056 | 492 |
+| Nails Manicure & Pedicure (9602302) | 125 | 55 | 34 | 87 | 121 | 37 | 38 | 43 |
+| Laser Cosmetic Center (8690029) | 122 | 25 | 42 | 62 | 49 | 34 | 27 | 20 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Men Hairdressing,Trimming and Styling (9602101) | from 11,590 |
+| Ajman mainland | Men Hairdressing, Trimming and Styling (9602101) | from 16,174 |
+| Dubai mainland | Makeup, Hairdressing & Henna Services (9602301) | from 28,385 |
+| Fujairah mainland | Men Hairdressing, Trimming and Styling (9602101) | from 37,974 |
+| Ras Al Khaimah mainland | Men Hairdressing, Trimming and Styling (9602101) | from 30,374 |
+| Sharjah mainland | Men Hairdressing, Trimming and Styling (9602101) | from 10,374 |
+| Umm Al Quwain mainland | Men Hairdressing, Trimming and Styling (9602101) | from 21,034 |
+| ADAFZ | Men Hairdressing,Trimming and Styling (9602101) | from 13,204 |
+| ADGM | Men Hairdressing, Trimming and Styling (9602101) | from 44,866 |
+| Ajman Free Zone | Men Hairdressing, Trimming and Styling (AM-03462) | from 13,461 |
+| Creative City | Men Hairdressing, Trimming and Styling (9602101) | from 10,569 |
+| DAFZ | Ladies Haircutting and Hairdressing salon (9602-002) | from 45,763 |
+| DDA (TECOM) | Beauty Salon (Men) (26.2.34) | from 40,810 |
+| DHCC | Ladies Haircutting & Hair Dressing Saloon (DHCC-04-008) | from 22,888 |
+| DIFC | Ladies Haircutting & Hair Dressing (R-ladies_haircutting_hair_dressing) | from 98,906 |
+| DMCC | Ladies Haircutting & Hairdressing Salon (9302-03) | from 40,293 |
+| Dubai CommerCity | Ladies Haircutting and Hairdressing salon (9602-002) | from 36,353 |
+| Dubai South | Ladies Hair Cutting & Dressing (9602201) | from 20,154 |
+| DWTC | Makeup, Hairdressing & Henna Services (9302-15) | from 22,699 |
+| Expo City Dubai | Makeup, Hairdressing & Henna Services (9602301-Service) | from 21,290 |
+| JAFZA | Ladies Haircutting & Dressing (930203) | from 50,129 |
+| Meydan Free Zone | Makeup, Hairdressing & Henna Services (9602.91) | from 22,620 |
+| Innovation City (RAK DAO) | Men Hairdressing, Trimming and Styling (S-1039) | from 13,200 |
+| RAKEZ | Men Hairdressing, Trimming and Styling (9602101) | from 12,320 |
+| SPC Free Zone | Hairdressing and other beauty treatment (9602) | from 16,144 |
+
+### Approvals before and after the licence
+- Dubai Municipality (DM): after the licence
+- Dubai Health Authority (DHA): before the licence
+- Security Industry Regulatory Agency (SIRA): after the licence
+- NOC for salons, spas, massage centres and gyms (layout): free per application (checked 2026-10-17)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. Dubai Municipality NOC. After DET initial approval, get a Dubai Municipality NOC for the layout (free); it takes 1 day. Fit out to the approved layout; staff need occupational health cards.
+4. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+5. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+- DM NOC for a salon: 1-day processing time according to the regulator's service cards
+
+### Premises: rent in Dubai (Data Dubai: DLD Rent Contracts (Ejari), dataset 468586, 2025-10-01..2026-09-30)
+- Ladies' salon: Al Murqabat median 130,000 AED a year (25 contracts); Al Karama median 99,000 AED a year (7 contracts); Al Thanyah First median 152,542 AED a year (7 contracts); Al Muteena median 55,000 AED a year (5 contracts)
+- Shop: Naif median 60,000 AED a year (5313 contracts); Al Warsan First median 54,450 AED a year (3795 contracts); Al Suq Al Kabeer median 55,000 AED a year (3711 contracts); Al Mararr median 48,000 AED a year (3199 contracts); Al Karama median 66,000 AED a year (2363 contracts)
+
+#### How much does it cost to open a beauty salon in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), Creative City from 10,569 AED, Ajman Free Zone from 13,461 AED and SPC Free Zone from 16,144 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a beauty salon: mainland or free zone?
+The business activity is in the catalogues of 25 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 18, including Creative City, Ajman Free Zone, SPC Free Zone and Dubai South. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a beauty salon?
+Before the licence: Dubai Health Authority (DHA). After the licence: Dubai Municipality (DM) and Security Industry Regulatory Agency (SIRA). Fees: NOC for salons, spas, massage centres and gyms (layout) — free (checked 17 October 2026).
+
+#### How many companies with the business activity “Makeup, hairdressing, henna” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 708 initial approvals for new companies with this business activity; 5,671 licences are active. There were 204 approvals in 2021 and 6,056 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days. DM NOC for a salon: 1-day processing time according to the regulator's service cards.
+
+#### Does a beauty salon need a DHA licence?
+For hairdressing and cosmetic services, the database lists a Dubai Municipality permit. Laser cosmetology (Laser Cosmetic Center) requires a DHA licence before the trade licence.
+
+#### How much does it cost to rent salon premises in Dubai?
+Under Ejari contracts for the 12 months to 30 September 2026, the median annual rent for a ladies' salon in Al Murqabat is 130,000 AED (contracts: 25). The table by area, including shops, is on this page.
+
+## How to open a medical clinic in Dubai
+URL: https://incorpium.com/en/business/clinic/
+
+Dubai has 1,103 active licences with the business activity “Polyclinic”; in the 12 months to 30 September 2026, DET issued 264 initial approvals for new companies with it. The business activity is in the catalogues of 20 UAE jurisdictions (mainlands: 7, free zones: 13). Zone and government fees for the first year with 1 visa start from about 18,975 AED (Masdar City) as of 1 December 2026, excluding Incorpium services. A clinic in Dubai needs a DHA facility licence before the trade licence: 5,000 AED a year for a general clinic, 6,000 AED for a specialty clinic and 15,000 AED for a polyclinic. Each doctor needs their own DHA licence: 3,000 AED a year.
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Poly Clinic (8620021) | 1,103 | 264 | 173 | 239 | 222 | 303 | 295 | 191 |
+| General Dental Clinic (8620003) | 388 | 67 | 75 | 81 | 83 | 62 | 71 | 48 |
+| General Clinic (8620001) | 340 | 38 | 63 | 89 | 82 | 46 | 53 | 30 |
+| Dermatology Clinic (8620013) | 195 | 39 | 63 | 75 | 74 | 56 | 47 | 30 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | General Medicine (8620001) | from 11,590 |
+| Ajman mainland | General Medicine Clinic (8620001) | from 16,174 |
+| Dubai mainland | General Clinic (8620001) | from 28,385 |
+| Fujairah mainland | General Medicine (8620001) | from 37,974 |
+| Ras Al Khaimah mainland | General Medicine (8620001) | from 30,374 |
+| Sharjah mainland | General Medicine Clinic (8620001) | from 10,374 |
+| Umm Al Quwain mainland | General Medicine Clinic (8620001) | from 21,034 |
+| ADAFZ | General Medicine (8620001) | from 13,204 |
+| ADGM | General Medicine (8620001) | from 44,866 |
+| DDA (TECOM) | General Clinic (26.2.32) | from 40,810 |
+| DIFC | General Clinic (R-general_clinic) | from 98,906 |
+| DMCC | General Clinic (8512-01) | from 40,293 |
+| Dubai South | General Clinic (8620001) | from 20,154 |
+| DWTC | General Clinic (8512-01) | from 22,699 |
+| Expo City Dubai | General Clinic (8620001-Service) | from 21,290 |
+| JAFZA | General Clinic (851201) | from 50,129 |
+| Masdar City | Physical Medicine and Rehabilitation Centre (8620001) | from 18,975 |
+| Meydan Free Zone | General Clinic (8620.07) | from 22,620 |
+| RAKEZ | General Medicine (8620001) | from 12,320 |
+| Sharjah Healthcare City | General Clinic (T2-10) | from 23,097 |
+
+### Approvals before and after the licence
+- Dubai Health Authority (DHA): before the licence
+- Security Industry Regulatory Agency (SIRA): after the licence
+- Ministry of Health and Prevention (MOHAP): before the licence
+- Facility licence: general or dental clinic: 5,000 AED per year (checked 2026-10-20)
+- Facility licence: specialty clinic, laboratory: 6,000 AED per year (checked 2026-10-20)
+- Facility licence: polyclinic: 15,000 AED per year (checked 2026-10-20)
+- Physician or dentist licence: 3,000 AED per person (checked 2026-10-20)
+- Nurse or allied health professional licence: 1,000 AED per person (checked 2026-10-20)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. DHA application (Sheryan). Apply for a new facility in the Sheryan system, get the trade licence and equip the premises to DHA standards.
+4. Staff and inspection. Register the licences of doctors (3,000 AED) and nurses (1,000 AED), appoint a medical director, pass the DHA inspection and activate the facility licence.
+5. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+6. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+- DHA facility licence: 6–15-day processing time according to the regulator's service cards
+
+### Premises: rent in Dubai (Data Dubai: DLD Rent Contracts (Ejari), dataset 468586, 2025-10-01..2026-09-30)
+- Clinic: Um Suqaim Second median 550,000 AED a year (29 contracts); Jumeirah First median 550,000 AED a year (27 contracts); Al Bada median 230,000 AED a year (25 contracts); Um Suqaim First median 447,000 AED a year (18 contracts); Al Saffa Second median 341,280 AED a year (13 contracts)
+
+#### How much does it cost to open a clinic in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), Masdar City from 18,975 AED, Dubai South from 20,154 AED and Expo City Dubai from 21,290 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a clinic: mainland or free zone?
+The business activity is in the catalogues of 20 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 13, including Masdar City, Dubai South, Expo City Dubai and Meydan Free Zone. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a clinic?
+Before the licence: Dubai Health Authority (DHA) and Ministry of Health and Prevention (MOHAP). After the licence: Security Industry Regulatory Agency (SIRA). Fees: Facility licence: general or dental clinic — 5,000 AED per year; Facility licence: specialty clinic, laboratory — 6,000 AED per year; Facility licence: polyclinic — 15,000 AED per year (checked 20 October 2026).
+
+#### How many companies with the business activity “Polyclinic” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 264 initial approvals for new companies with this business activity; 1,103 licences are active. There were 173 approvals in 2021 and 295 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days. DHA facility licence: 6–15-day processing time according to the regulator's service cards.
+
+#### How much is a DHA licence for a clinic?
+A facility licence for 1 year: 5,000 AED for a general or dental clinic, 6,000 AED for a specialty clinic and 15,000 AED for a polyclinic. A doctor's licence is 3,000 AED a year and a nurse's 1,000 AED.
+
+#### How much does it cost to rent clinic premises in Dubai?
+Under Ejari contracts for the 12 months to 30 September 2026, the median annual rent for a clinic in Um Suqaim Second is 550,000 AED (contracts: 29). The table by area is on this page.
+
+## How to open a training centre in Dubai
+URL: https://incorpium.com/en/business/training-centre/
+
+Dubai has 811 active licences with the business activity “Professional and management training”; in the 12 months to 30 September 2026, DET issued 201 initial approvals for new companies with it. The business activity is in the catalogues of 21 UAE jurisdictions (mainlands: 2, free zones: 19). Zone and government fees for the first year with 1 visa start from about 11,560 AED (SRTIP) as of 1 December 2026, excluding Incorpium services. A training centre in Dubai needs a KHDA permit before the licence: from 15,000 AED a year for 1–2 programmes to 25,000 AED for 7 or more. A company that is not a training centre can get KHDA approval for a single short course for 5,000 AED.
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Professional & Management Development Training (8549013) | 811 | 201 | 123 | 208 | 257 | 255 | 210 | 141 |
+| Technical and Occupational Skills Training (8549043) | 564 | 123 | 84 | 152 | 160 | 148 | 127 | 89 |
+| Language Training (8549031) | 341 | 65 | 45 | 86 | 122 | 127 | 70 | 43 |
+| Computer Training (8549012) | 277 | 63 | 28 | 64 | 94 | 102 | 58 | 50 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Sign language Training (8549079) | from 11,590 |
+| Dubai mainland | Professional & Management Development Training (8549013) | from 28,385 |
+| ADAFZ | Sign language Training (8549079) | from 13,204 |
+| DAFZ | Professional & Management Development Training (8549-013) | from 45,763 |
+| DDA (TECOM) | Language Training (21.3.1) | from 40,810 |
+| DHCC | Language Training (DHCC-02-026) | from 22,888 |
+| DIFC | Professional and Management Development Training (NR-professional_and_management_development_training) | from 98,906 |
+| DMCC | Professional & Management Development Training (8090-57) | from 40,293 |
+| Dubai CommerCity | Professional & Management Development Training (8549-013) | from 36,353 |
+| Dubai South | Management & Administration Training (8549013) | from 20,154 |
+| DWTC | Professional & Management Development Training (8090-57) | from 22,699 |
+| Expo City Dubai | Professional & Management Development Training (8549013-Service) | from 21,290 |
+| IFZA | Professional & Management Development Training (8549013) | from 22,336 |
+| Masdar City | Training on Technical Professional Skills (8549043) | from 18,975 |
+| Meydan Free Zone | Professional & Management Development Training (8549.85) | from 22,620 |
+| Innovation City (RAK DAO) | Professional Development Courses (S-1314) | from 13,200 |
+| RAKEZ | Professional & Management Development Training (809057) | from 12,320 |
+| SHAMS | Professional and management development training (8549.32) | from 16,120 |
+| SPC Free Zone | Professional and Management Development Training (8549.32) | from 16,144 |
+| SRTIP | Professional and Management Development Training (110000392) | from 11,560 |
+| UAQ Free Trade Zone | Tutoring services (UAQFTZ-EDU-03) | from 12,500 |
+
+### Approvals before and after the licence
+- Knowledge and Human Development Authority (KHDA): before the licence
+- Training centre permit: 1–2 programmes: 15,000 AED per year (checked 2026-10-20)
+- Training centre permit: 3–4 programmes: 18,000 AED per year (checked 2026-10-20)
+- Training centre permit: 5–6 programmes: 20,000 AED per year (checked 2026-10-20)
+- Training centre permit: 7 or more programmes: 25,000 AED per year (checked 2026-10-20)
+- Permit for a single short course (not a training centre): 5,000 AED per permit (checked 2026-10-20)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. KHDA permit. Apply to KHDA with a list of courses (on the mainland, also through Invest in Dubai) and pay for the permit by the number of programmes; review takes 8 working days.
+4. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+5. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+- KHDA permit: 8-day processing time according to the regulator's service cards
+
+#### How much does it cost to open a training centre in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), SRTIP from 11,560 AED, UAQ Free Trade Zone from 12,500 AED and SHAMS from 16,120 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a training centre: mainland or free zone?
+The business activity is in the catalogues of 21 jurisdictions. Mainlands: Abu Dhabi and Dubai. Free zones: 19, including SRTIP, UAQ Free Trade Zone, SHAMS and SPC Free Zone. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a training centre?
+Before the licence: Knowledge and Human Development Authority (KHDA). Fees: Training centre permit: 1–2 programmes — 15,000 AED per year; Training centre permit: 3–4 programmes — 18,000 AED per year; Training centre permit: 5–6 programmes — 20,000 AED per year (checked 20 October 2026).
+
+#### How many companies with the business activity “Professional and management training” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 201 initial approvals for new companies with this business activity; 811 licences are active. There were 123 approvals in 2021 and 210 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days. KHDA permit: 8-day processing time according to the regulator's service cards.
+
+#### How much is a KHDA permit for a training centre?
+The permit for issue or annual renewal: 1–2 programmes 15,000 AED, 3–4 18,000 AED, 5–6 20,000 AED, 7 or more 25,000 AED.
+
+## How to open an event or wedding agency in Dubai
+URL: https://incorpium.com/en/business/event-agency/
+
+Dubai has 6,414 active licences with the business activity “Event management”; in the 12 months to 30 September 2026, DET issued 1,832 initial approvals for new companies with it. The business activity is in the catalogues of 33 UAE jurisdictions (mainlands: 7, free zones: 26). Zone and government fees for the first year with 1 visa start from about 10,569 AED (Creative City) as of 1 December 2026, excluding Incorpium services. Event organising in Dubai is licensed without external approvals before the licence; to get permits for the events themselves, the organiser opens a DET e-Permits account: 320 AED a year.
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Events Organizing & Managing (8230009) | 6,414 | 1,832 | 860 | 1,939 | 2,444 | 2,365 | 2,894 | 1,218 |
+| Parties & Entertainments Services (9000102) | 4,930 | 1,162 | 1,154 | 1,744 | 1,933 | 1,501 | 1,674 | 741 |
+| Wedding Parties Organizing (9000101) | 3,709 | 987 | 970 | 1,423 | 1,553 | 1,210 | 1,382 | 618 |
+| Parties & Events Filming (7420005) | 4,129 | 1,336 | 782 | 1,126 | 1,368 | 1,157 | 2,056 | 973 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Organization And Event Management (8230009) | from 11,590 |
+| Ajman mainland | Organization and event management (8230009) | from 16,174 |
+| Dubai mainland | Events Organizing & Managing (8230009) | from 28,385 |
+| Fujairah mainland | Organization and event management (8230009) | from 37,974 |
+| Ras Al Khaimah mainland | Organization and event management (8230009) | from 30,374 |
+| Sharjah mainland | Organization and event management (8230009) | from 10,374 |
+| Umm Al Quwain mainland | Organization and event management (8230009) | from 21,034 |
+| ADAFZ | Organization And Event Management (8230009) | from 13,204 |
+| ADGM | Organization And Event Management (8230009) | from 44,866 |
+| Ajman Free Zone | Organization and event management (AM-03976) | from 13,461 |
+| Ajman Media City | Organization and event management (AM-11458) | from 13,319 |
+| Ajman NuVentures | Events Organizing & Managing (8230099) | from 11,120 |
+| Creative City | Organization and event management (8230009) | from 10,569 |
+| DAFZ | Events management (8230-009) | from 45,763 |
+| DDA (TECOM) | Social Event Management (18.4.7) | from 40,810 |
+| DHCC | Exhibition Organisation Management (DHCC-07-030) | from 22,888 |
+| DIFC | Event Management (NR-event_management) | from 98,906 |
+| DMCC | Events Management (7499-46) | from 40,293 |
+| Dubai CommerCity | Events management (8230-009) | from 36,353 |
+| Dubai South | Event Management (8230009) | from 20,154 |
+| DWTC | Event Management (10000) | from 22,699 |
+| Expo City Dubai | Events Organizing & Managing (8230009-Service) | from 21,290 |
+| Hamriyah Free Zone | EVENTS MANAGEMENT (3309-005) | from 20,565 |
+| IFZA | Events Organizing & Managing (8230009) | from 22,336 |
+| JAFZA | Exhibition Organizing (749912) | from 50,129 |
+| Masdar City | Event Production (8230009-2) | from 18,975 |
+| Meydan Free Zone | Events Organizing & Managing (8230.99) | from 22,620 |
+| Innovation City (RAK DAO) | Event Production (S-674) | from 13,200 |
+| RAKEZ | Event Production (100023) | from 12,320 |
+| SHAMS | Events organizing & managing (8230.06) | from 16,120 |
+| SPC Free Zone | Events Organizing & Managing (8230.06) | from 16,144 |
+| SRTIP | Organization and Event Management (8230009) | from 11,560 |
+| twofour54 | Event Management – General (B-event_management_general) | from 29,180 |
+
+### Approvals before and after the licence
+- e-Permits account for event organisers: 320 AED per year (checked 2026-10-20)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. DET e-Permits account. To get event permits, register the company in DET e-Permits (320 AED a year).
+4. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+5. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+
+#### How much does it cost to open an event agency in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), Creative City from 10,569 AED, Ajman NuVentures from 11,120 AED and SRTIP from 11,560 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open an event agency: mainland or free zone?
+The business activity is in the catalogues of 33 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 26, including Creative City, Ajman NuVentures, SRTIP and Ajman Media City. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open an event agency?
+For the main business activities of this industry, the database shows no external approvals in Dubai: DET issues such a licence without them (instant licence). Fees: e-Permits account for event organisers — 320 AED per year (checked 20 October 2026).
+
+#### How many companies with the business activity “Event management” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 1,832 initial approvals for new companies with this business activity; 6,414 licences are active. There were 860 approvals in 2021 and 2,894 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days.
+
+#### How many event agencies open in Dubai?
+In the 12 months to 30 September 2026, DET issued initial approvals for new companies: 1,832 with the business activity “Events Organizing & Managing” and 987 with “Wedding Parties Organizing”. In 2021 the figures were 860 and 970.
+
+## How to open a crypto company in Dubai: VARA licence
+URL: https://incorpium.com/en/business/crypto-vara/
+
+The business activity is in the catalogues of 14 UAE jurisdictions (mainlands: 3, free zones: 11). Zone and government fees for the first year with 1 visa start from about 11,560 AED (SRTIP) as of 1 December 2026, excluding Incorpium services. In Dubai (outside DIFC), VARA licenses virtual asset activities before the trade licence: the application fee is from 40,000 AED (advisory) to 100,000 AED (exchange), and annual supervision from 80,000 AED to 200,000 AED.
+
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Virtual Assets Broker & Dealer Services (6920015) | from 11,590 |
+| Fujairah mainland | Financial services related to crypto assets (6612022) | from 37,974 |
+| Sharjah mainland | Virtual Assets Advisory Services (6920010) | from 10,374 |
+| ADAFZ | Virtual Assets Broker & Dealer Services (6920015) | from 13,204 |
+| ADGM | Operating a Crypto Asset Business (6710) | from 44,866 |
+| DAFZ | Proprietary Trading in Crypto-commodities (659992) | from 45,763 |
+| DMCC | Virtual Assets Advisory Services (6599-89) | from 40,293 |
+| Dubai CommerCity | Proprietary Trading in Crypto-commodities (659992) | from 36,353 |
+| DWTC | Virtual Assets Advisory Services (6920-010) | from 22,699 |
+| Expo City Dubai | Virtual Assets Advisory Services (6920010-Service) | from 21,290 |
+| IFZA | Virtual Assets Advisory Services (6920010) | from 22,336 |
+| Meydan Free Zone | Virtual Assets Advisory Services (6619.82) | from 22,620 |
+| RAK ICC | Proprietary trading in Crypto-commodities (RAKICC-IT-04) | no full price list |
+| SRTIP | Propriety Trading in Crypto-Commodities (110000602) | from 11,560 |
+
+### Approvals before and after the licence
+- Virtual Assets Regulatory Authority (VARA): before the licence
+- VARA application: advisory: 40,000 AED per application (checked 2026-10-20)
+- VARA application: broker-dealer: 100,000 AED per application (checked 2026-10-20)
+- VARA application: exchange: 100,000 AED per application (checked 2026-10-20)
+- VARA supervision: advisory: 80,000 AED per year (checked 2026-10-20)
+- VARA supervision: broker-dealer: 200,000 AED per year (checked 2026-10-20)
+- VARA supervision: exchange: 200,000 AED per year (checked 2026-10-20)
+- VARA NOC for proprietary trading: 1,000 AED per year (checked 2026-10-20)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. VARA questionnaire. Submit the Initial Disclosure Questionnaire through DET or a Dubai free zone, together with a business plan.
+4. Approval to Incorporate and licence. Pay about half of the application fee, get the Approval to Incorporate, register the company, then submit the full application and pay the balance; VARA does not publish the timeline.
+5. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+6. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+- VARA licence: the regulator does not publish the timeline
+
+#### How much does it cost to open a crypto company in Dubai?
+Approximate zone and government fees for the first year with 1 visa: SRTIP from 11,560 AED, Expo City Dubai from 21,290 AED and IFZA from 22,336 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a crypto company: mainland or free zone?
+The business activity is in the catalogues of 14 jurisdictions. Mainlands: Abu Dhabi, Fujairah and Sharjah. Free zones: 11, including SRTIP, Expo City Dubai, IFZA and Meydan Free Zone. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a crypto company?
+Before the licence: Virtual Assets Regulatory Authority (VARA). Fees: VARA application: advisory — 40,000 AED per application; VARA application: broker-dealer — 100,000 AED per application; VARA application: exchange — 100,000 AED per application (checked 20 October 2026).
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days. VARA licence: the regulator does not publish the timeline.
+
+#### How much does a VARA licence cost?
+Application fee: advisory 40,000 AED, broker-dealer 100,000 AED, exchange 100,000 AED. Annual supervision: 80,000 AED, 200,000 AED and 200,000 AED respectively.
+
+#### What do I need to trade crypto with my own funds?
+For proprietary trading in virtual assets, VARA issues an annual NOC: 1,000 AED.
+
+#### Where can I open a crypto company in the UAE?
+Virtual asset business activities are in the catalogues of 14 jurisdictions. In Dubai the licence is issued by VARA, in DIFC by the DFSA and in ADGM by the FSRA.
+
+## How to open a logistics or courier company in Dubai
+URL: https://incorpium.com/en/business/logistics-delivery/
+
+Dubai has 5,798 active licences with the business activity “Heavy truck freight”; in the 12 months to 30 September 2026, DET issued 894 initial approvals for new companies with it. The business activity is in the catalogues of 35 UAE jurisdictions (mainlands: 7, free zones: 28). Zone and government fees for the first year with 1 visa start from about 10,569 AED (Creative City) as of 1 December 2026, excluding Incorpium services. Transport, delivery and logistics in Dubai need RTA approval before the licence: 1,000 AED a year. Carrying documents and parcels up to 30 kg requires an Emirates Post courier licence: at least 100,000 AED a year or 10% of revenue, whichever is higher.
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Cargo Transport by Heavy Trucks (4923009) | 5,798 | 894 | 569 | 802 | 915 | 1,406 | 1,122 | 721 |
+| Order Management and Delivery Services (5320010) | 2,345 | 1,595 | 1,476 | 2,175 | 507 | 618 | 1,134 | 1,025 |
+| Cargo Loading & Unloading Services (5224001) | 4,970 | 677 | 501 | 811 | 989 | 779 | 623 | 563 |
+| Freight Broker (5229101) | 2,673 | 387 | 461 | 783 | 773 | 604 | 418 | 298 |
+| Logistic Services (5229013) | 679 | 157 | 1 | 79 | 148 | 149 | 170 | 121 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Logistics (5229013) | from 11,590 |
+| Ajman mainland | Logistics (5229013) | from 16,174 |
+| Dubai mainland | Logistic Services (5229013) | from 28,385 |
+| Fujairah mainland | Logistics (5229013) | from 37,974 |
+| Ras Al Khaimah mainland | Logistics (5229013) | from 30,374 |
+| Sharjah mainland | Logistics (5229013) | from 10,374 |
+| Umm Al Quwain mainland | Logistics (5229013) | from 21,034 |
+| ADAFZ | Logistics (5229013) | from 13,204 |
+| ADGM | Air Freight Lines Agent (7911003) | from 44,866 |
+| Ajman Free Zone | Logistics (AM-03568) | from 13,461 |
+| Ajman Media City | Logistics (AM-11236) | from 13,319 |
+| Ajman NuVentures | Freight Broker (5229083) | from 11,120 |
+| Creative City | Delivery Services Coordination & Provision (8299010) | from 10,569 |
+| DAFZ | Logistic services (5229-013) | from 45,763 |
+| DDA (TECOM) | Logistics (26.1.41) | from 40,810 |
+| DHCC | Courier Services (DHCC-08-010) | from 22,888 |
+| DIFC | Parcels Delivery (R-parcels_delivery) | from 98,906 |
+| DMCC | Freight Broker (6309-01) | from 40,293 |
+| Dubai CommerCity | Logistic services (5229-013) | from 36,353 |
+| Dubai South | Logistics (5229013) | from 20,154 |
+| DWTC | Logistic Services (Outside UAE) (6301-06-OUT) | from 22,699 |
+| Expo City Dubai | Logistic Services (5229013-Logistics) | from 21,290 |
+| Hamriyah Free Zone | Freight Broker (3314-006) | from 20,565 |
+| IFZA | Logistic Services (5229013) | from 22,336 |
+| Dubai Humanitarian | Courier Services/ Parcels Delivery (9.2) | from 36,240 |
+| JAFZA | Air Cargo Services (630105) | from 50,129 |
+| KEZAD | Freight Broker (735-035) | from 16,709 |
+| Masdar City | Freight Broker (5229101) | from 18,975 |
+| Meydan Free Zone | Logistic Services (5229.91) | from 22,620 |
+| Innovation City (RAK DAO) | Freight Broker (S-759) | from 13,200 |
+| RAKEZ | Logistics (5229013) | from 12,320 |
+| SHAMS | Freight broker (5229.83) | from 16,120 |
+| SPC Free Zone | Freight Broker (5229.83) | from 16,144 |
+| SRTIP | Air Cargo Agent (7911003) | from 11,560 |
+| UAQ Free Trade Zone | Logistic Services (UAQFTZ-PSRV-01) | from 12,500 |
+
+### Approvals before and after the licence
+- Roads and Transport Authority (RTA): before the licence
+- Emirates Post Group: before the licence
+- Dubai Maritime Authority (DMA): stage not stated the licence
+- Dubai Municipality (DM): before the licence
+- Dubai Ports Authority: before the licence
+- RTA permit for transport, delivery or rental: 1,000 AED per year (checked 2026-10-20)
+- Courier licence from Emirates Post, minimum: 100,000 AED per year (checked 2026-10-20)
+- DET permit for a company warehouse: 300 AED one-time (checked 2026-10-20)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. RTA permit. With DET initial approval, apply to the RTA Licensing Agency (1,000 AED a year), then register and inspect the vehicles and install tracking.
+4. Courier licence. For documents and parcels up to 30 kg, get an Emirates Post licence before the trade licence: at least 100,000 AED a year.
+5. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+6. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+- RTA permit: 3–15-day processing time according to the regulator's service cards
+
+### Premises: rent in Dubai (Data Dubai: DLD Rent Contracts (Ejari), dataset 468586, 2025-10-01..2026-09-30)
+- Warehouse: Ras Al Khor Industrial Second median 115,000 AED a year (1689 contracts); Al Goze Industrial Third median 150,000 AED a year (1072 contracts); Dubai Investment Park Second median 165,000 AED a year (1037 contracts); Dubai Investment Park First median 170,200 AED a year (1001 contracts); Al Goze Industrial Fourth median 141,675 AED a year (968 contracts)
+
+#### How much does it cost to open a logistics company in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), Creative City from 10,569 AED, Ajman NuVentures from 11,120 AED and SRTIP from 11,560 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a logistics company: mainland or free zone?
+The business activity is in the catalogues of 35 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 28, including Creative City, Ajman NuVentures, SRTIP and UAQ Free Trade Zone. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a logistics company?
+Before the licence: Roads and Transport Authority (RTA), Emirates Post Group, Dubai Municipality (DM) and Dubai Ports Authority. Fees: RTA permit for transport, delivery or rental — 1,000 AED per year; Courier licence from Emirates Post, minimum — 100,000 AED per year; DET permit for a company warehouse — 300 AED one-time (checked 20 October 2026).
+
+#### How many companies with the business activity “Heavy truck freight” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 894 initial approvals for new companies with this business activity; 5,798 licences are active. There were 569 approvals in 2021 and 1,122 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days. RTA permit: 3–15-day processing time according to the regulator's service cards.
+
+#### Does a courier service need an Emirates Post licence?
+Yes, if the company carries documents, letters and parcels up to 30 kg: the Emirates Post postal activity licence costs at least 100,000 AED a year or 10% of revenue, whichever is higher. It is obtained before the trade licence.
+
+#### How much does a warehouse cost in Dubai?
+Under Ejari contracts for the 12 months to 30 September 2026, the median annual rent for a warehouse in Ras Al Khor Industrial Second is 115,000 AED (contracts: 1,689). The table by area is on this page.
+
+## How to open a car rental company in Dubai
+URL: https://incorpium.com/en/business/car-rental/
+
+Dubai has 2,386 active licences with the business activity “Car rental”; in the 12 months to 30 September 2026, DET issued 608 initial approvals for new companies with it. The business activity is in the catalogues of 23 UAE jurisdictions (mainlands: 7, free zones: 16). Zone and government fees for the first year with 1 visa start from about 12,500 AED (UAQ Free Trade Zone) as of 1 December 2026, excluding Incorpium services. A car rental company in Dubai needs an RTA permit before the licence (1,000 AED a year) and, after the licence, SIRA certification of the premises security system (120 AED per application). The cars are registered and inspected at RTA centres and fitted with tracking.
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Car Rental (7710001) | 2,386 | 608 | 606 | 1,078 | 1,272 | 1,143 | 938 | 348 |
+| Using Electronic Media Smart Applications or any other Means of Renting Vehicles (7710015) | 285 | 63 | 26 | 55 | 50 | 82 | 107 | 31 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Cars Rental (7710101) | from 11,590 |
+| Ajman mainland | Cars Rental (7710101) | from 16,174 |
+| Dubai mainland | Car Rental (7710001) | from 28,385 |
+| Fujairah mainland | Cars Rental (7710001) | from 37,974 |
+| Ras Al Khaimah mainland | Cars Rental (7710001) | from 30,374 |
+| Sharjah mainland | Cars Rental (7710001) | from 10,374 |
+| Umm Al Quwain mainland | Cars Rental (7710001) | from 21,034 |
+| ADAFZ | Cars Rental (7710101) | from 13,204 |
+| ADGM | Cars Rental (7710001) | from 44,866 |
+| Ajman Free Zone | Cars Rental (AM-11627) | from 13,461 |
+| DAFZ | Car rental (7710-001) | from 45,763 |
+| DDA (TECOM) | Car Rental (26.1.7) | from 40,810 |
+| DIFC | Car Rental (R-car_rental) | from 98,906 |
+| DMCC | Car Rental (7111-05) | from 40,293 |
+| Dubai CommerCity | Car rental (7710-001) | from 36,353 |
+| Dubai South | Car Rental (7710001) | from 20,154 |
+| Expo City Dubai | Car Rental (7710001-Service) | from 21,290 |
+| IFZA | Car Rental (7710001) | from 22,336 |
+| Dubai Humanitarian | Car rental services (9.4) | from 36,240 |
+| JAFZA | Car Rental (602203) | from 50,129 |
+| Masdar City | Car Rental (7710012) | from 18,975 |
+| Meydan Free Zone | Car Rental (7710.85) | from 22,620 |
+| UAQ Free Trade Zone | Car Rental (UAQFTZ-SRVX-06) | from 12,500 |
+
+### Approvals before and after the licence
+- Roads and Transport Authority (RTA): before the licence
+- Security Industry Regulatory Agency (SIRA): after the licence
+- RTA permit for transport, delivery or rental: 1,000 AED per year (checked 2026-10-20)
+- Premises security system certification: 120 AED per application (checked 2026-10-17)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. RTA permit. Check the business activity against the RTA list, prepare the office and the cars, and apply with DET initial approval: 1,000 AED a year; it takes 3–15 days.
+4. SIRA certification. After the licence, certify the CCTV system of the premises with SIRA (120 AED per application).
+5. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+6. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+- RTA permit: 3–15-day processing time according to the regulator's service cards
+- SIRA premises certification: 7-day processing time according to the regulator's service cards
+
+#### How much does it cost to open a car rental company in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), UAQ Free Trade Zone from 12,500 AED, Ajman Free Zone from 13,461 AED and Masdar City from 18,975 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a car rental company: mainland or free zone?
+The business activity is in the catalogues of 23 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 16, including UAQ Free Trade Zone, Ajman Free Zone, Masdar City and Dubai South. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a car rental company?
+Before the licence: Roads and Transport Authority (RTA). After the licence: Security Industry Regulatory Agency (SIRA). Fees: RTA permit for transport, delivery or rental — 1,000 AED per year; Premises security system certification — 120 AED per application (checked 20 October 2026).
+
+#### How many companies with the business activity “Car rental” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 608 initial approvals for new companies with this business activity; 2,386 licences are active. There were 606 approvals in 2021 and 938 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days. RTA permit: 3–15-day processing time according to the regulator's service cards. SIRA premises certification: 7-day processing time according to the regulator's service cards.
+
+#### How many car rental companies open in Dubai?
+In the 12 months to 30 September 2026, DET issued initial approvals for new companies with the business activity “Car Rental”: 608; active licences: 2,386. In 2021 there were 606 approvals.
+
+## How to open a perfume and cosmetics shop in Dubai
+URL: https://incorpium.com/en/business/perfume-cosmetics/
+
+Dubai has 17,464 active licences with the business activity “Perfume and cosmetics”; in the 12 months to 30 September 2026, DET issued 2,588 initial approvals for new companies with it. The business activity is in the catalogues of 35 UAE jurisdictions (mainlands: 8, free zones: 27). Zone and government fees for the first year with 1 visa start from about 10,569 AED (Creative City) as of 1 December 2026, excluding Incorpium services. Before sale, every cosmetic and perfume product is registered in the Dubai Municipality Montaji system: 10 AED per product; DM releases each imported consignment (50 AED per container).
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Perfumes & Cosmetics Trading (4772007) | 17,464 | 2,588 | 3,307 | 4,248 | 4,678 | 4,611 | 3,564 | 1,759 |
+| Agarwood & Incense Trading (4772009) | 4,881 | 1,073 | 1,089 | 1,349 | 1,554 | 1,703 | 1,291 | 764 |
+| Beauty and personal care Requisites Trading (4772010) | 4,633 | 921 | 1,182 | 1,662 | 1,883 | 1,680 | 1,313 | 615 |
+| Perfumes Blending & Bottling (8292006) | 644 | 241 | 121 | 102 | 186 | 473 | 382 | 172 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Retail Sale of Perfume (4772007) | from 11,590 |
+| Ajman mainland | Retail sale of Perfume (4772007) | from 16,174 |
+| Dubai mainland | Perfumes & Cosmetics Trading (4772007) | from 28,385 |
+| Fujairah mainland | Retail sale of Perfume (4772007) | from 37,974 |
+| ICAD | Agarwood and Incense Manufacturing (2023009) | from 11,590 |
+| Ras Al Khaimah mainland | Retail sale of Perfume (4772007) | from 30,374 |
+| Sharjah mainland | Retai sale of Perfume (4772007) | from 10,374 |
+| Umm Al Quwain mainland | Retail sale of Perfume (4772007) | from 21,034 |
+| ADAFZ | Retail Sale of Perfume (4772007) | from 13,204 |
+| ADGM | Retail Sale of Perfume (4772007) | from 44,866 |
+| Ajman Free Zone | Retail Sale Of Cosmetics (AM-05598) | from 13,461 |
+| Ajman Media City | Perfumes & Cosmetics Trading- Import & Export (AM-11201) | from 13,319 |
+| Ajman NuVentures | Perfumes & Cosmetics Trading (4772086) | from 11,120 |
+| Creative City | Retail sale of Perfume (4772007) | from 10,569 |
+| DAFZ | Perfumeries and cosmetics Trading (4649-010) | from 45,763 |
+| DDA (TECOM) | Perfumes and Cosmetics Shop (26.1.36) | from 40,810 |
+| DHCC | Perfumes & Cosmetics Trading (DHCC-06-071) | from 22,888 |
+| DIFC | Perfumes & Cosmetics Trading (R-perfumes_cosmetics_trading) | from 98,906 |
+| DMCC | Perfumes & Cosmetics Trading (5139-58) | from 40,293 |
+| Dubai CommerCity | Perfumeries and cosmetics Trading (4649-010) | from 36,353 |
+| Dubai South | Perfumes & Cosmetics Trading (4772007) | from 20,154 |
+| DWTC | Perfumes & Cosmetics Trading (5139-58) | from 22,699 |
+| Expo City Dubai | Perfumes & Cosmetics Trading (4772007-Commercial) | from 21,290 |
+| Hamriyah Free Zone | PERFUMES & COSMETICS TRADING (0513958) | from 20,565 |
+| IFZA | Perfumes & Cosmetics Trading (4772007) | from 22,336 |
+| JAFZA | Perfumes & Cosmetics Trading (513206) | from 50,129 |
+| KEZAD | Wholesale of Perfume Trading (614-004) | from 16,709 |
+| Masdar City | Perfumes and Cosmetics Shop (4772009-2) | from 18,975 |
+| Meydan Free Zone | Retail Sale Of Perfumery And Cosmetic Articles (4772.03) | from 22,620 |
+| Innovation City (RAK DAO) | Perfumes & Cosmetics Trading (S-1209) | from 13,200 |
+| RAKEZ | Perfumes & Cosmetics Trading (5139-58) | from 12,320 |
+| SHAMS | Wholesale of Cosmetics and Trading (4659.51) | from 16,120 |
+| SPC Free Zone | Wholesale of Cosmetics and Trading (4659.51) | from 16,144 |
+| SRTIP | Perfumes and Cosmetics Trading (110000126) | from 11,560 |
+| UAQ Free Trade Zone | Perfumes and Cosmetics (UAQFTZ-COM-08) | from 12,500 |
+
+### Approvals before and after the licence
+- Ministry of Industry and Advanced Technology (MoIAT): after the licence
+- Product registration in Montaji: 10 AED per product (checked 2026-10-17)
+- Release of an imported consumer goods consignment: 50 AED per container (checked 2026-10-17)
+- Free sale certificate: 120 AED per certificate (checked 2026-10-17)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. Product registration in Montaji. Register each product in Montaji before sale (10 AED per product, registration for 5 years); the whole DM process takes 11–30 days.
+4. Import and advertising. DM releases each imported consignment (50 AED per container); advertising registered products needs a DM permit.
+5. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+6. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+- Product registration with DM: 11–30-day processing time according to the regulator's service cards
+
+### Premises: rent in Dubai (Data Dubai: DLD Rent Contracts (Ejari), dataset 468586, 2025-10-01..2026-09-30)
+- Shop: Naif median 60,000 AED a year (5313 contracts); Al Warsan First median 54,450 AED a year (3795 contracts); Al Suq Al Kabeer median 55,000 AED a year (3711 contracts); Al Mararr median 48,000 AED a year (3199 contracts); Al Karama median 66,000 AED a year (2363 contracts)
+
+#### How much does it cost to open a perfume and cosmetics shop in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), Creative City from 10,569 AED, Ajman NuVentures from 11,120 AED and SRTIP from 11,560 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a perfume and cosmetics shop: mainland or free zone?
+The business activity is in the catalogues of 35 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, ICAD, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 27, including Creative City, Ajman NuVentures, SRTIP and UAQ Free Trade Zone. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a perfume and cosmetics shop?
+After the licence: Ministry of Industry and Advanced Technology (MoIAT). Fees: Product registration in Montaji — 10 AED per product; Release of an imported consumer goods consignment — 50 AED per container; Free sale certificate — 120 AED per certificate (checked 17 October 2026).
+
+#### How many companies with the business activity “Perfume and cosmetics” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 2,588 initial approvals for new companies with this business activity; 17,464 licences are active. There were 3,307 approvals in 2021 and 3,564 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days. Product registration with DM: 11–30-day processing time according to the regulator's service cards.
+
+#### Do I need to register products to sell perfume in Dubai?
+Yes: cosmetics, personal care products and perfume are registered in the Dubai Municipality Montaji system before sale, at 10 AED per product, and the registration is valid for 5 years. A DM free sale certificate costs 120 AED.
+
+#### How much does it cost to rent a shop in Dubai?
+Under Ejari contracts for the 12 months to 30 September 2026, the median annual rent for a shop in Naif is 60,000 AED (contracts: 5,313). The table by area is on this page.
+
+## How to open a clothing shop or fashion brand in Dubai
+URL: https://incorpium.com/en/business/clothing-fashion/
+
+Dubai has 15,486 active licences with the business activity “Ready-made clothing”; in the 12 months to 30 September 2026, DET issued 2,135 initial approvals for new companies with it. The business activity is in the catalogues of 34 UAE jurisdictions (mainlands: 7, free zones: 27). Zone and government fees for the first year with 1 visa start from about 10,569 AED (Creative City) as of 1 December 2026, excluding Incorpium services. Clothing trade and fashion design in Dubai are licensed without external approvals: DET issues the licence straight away. A retail shop needs premises: median rents by area are below.
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Readymade Garments Trading (4771201) | 15,486 | 2,135 | 3,369 | 4,135 | 4,499 | 4,172 | 2,954 | 1,466 |
+| Ladies' Garments Trading (4771102) | 5,096 | 979 | 1,380 | 1,699 | 1,828 | 1,718 | 1,261 | 660 |
+| Men's Garment Trading (4771101) | 3,078 | 489 | 863 | 1,198 | 1,156 | 1,082 | 686 | 328 |
+| Fashion Designing (7410001) | 3,655 | 943 | 795 | 943 | 1,146 | 1,527 | 1,486 | 663 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Fashion And Clothes Designing (7410001) | from 11,590 |
+| Ajman mainland | Fashion and Clothes Designing (7410001) | from 16,174 |
+| Dubai mainland | Readymade Garments Trading (4771201) | from 28,385 |
+| Fujairah mainland | Fashion and Clothes Designing (7410001) | from 37,974 |
+| Ras Al Khaimah mainland | Fashion and Clothes Designing (7410001) | from 30,374 |
+| Sharjah mainland | Fashion and Clothes Designing (7410001) | from 10,374 |
+| Umm Al Quwain mainland | Fashion and Clothes Designing (7410001) | from 21,034 |
+| ADAFZ | Fashion And Clothes Designing (7410001) | from 13,204 |
+| ADGM | Fashion And Clothes Designing (7410001) | from 44,866 |
+| Ajman Free Zone | Retail Sale of Ready-made Garments (AM-11460) | from 13,461 |
+| Ajman Media City | Fashion Designer (AM-11068) | from 13,319 |
+| Ajman NuVentures | Ready-Made Garments Trading (4771095) | from 11,120 |
+| Creative City | Fashion and Clothes Designing (7410001) | from 10,569 |
+| DAFZ | Fashion design (7410-001) | from 45,763 |
+| DDA (TECOM) | Ready-Made Garments (26.1.34) | from 40,810 |
+| DHCC | Ready-Made Garments (DHCC-06-075) | from 22,888 |
+| DIFC | Readymade Garments Trading (R-readymade_garments_trading) | from 98,906 |
+| DMCC | Ready-made Garments Trading (5131-07) | from 40,293 |
+| Dubai CommerCity | Fashion design (7410-001) | from 36,353 |
+| Dubai South | Readymade Garments Trading (4771201) | from 20,154 |
+| DWTC | Ready-made Garments Trading (5131-07) | from 22,699 |
+| Expo City Dubai | Readymade Garments Trading (4771201-Commercial) | from 21,290 |
+| Fujairah Free Zone | Garments trading (FFZA-TRD-04) | from 31,949 |
+| Hamriyah Free Zone | READY-MADE GARMENTS (2215-004) | from 20,565 |
+| IFZA | Ready-made Garments Trade (4771201) | from 22,336 |
+| JAFZA | Readymade Garments Trading (513107) | from 50,129 |
+| KEZAD | Wholesale of clothing accessories (gloves, neckties and suspenders pants)Trading (615-012) | from 16,709 |
+| Masdar City | Ready Made Garments Retail (6120001-2) | from 18,975 |
+| Meydan Free Zone | Ready-Made Garments Trading (4771.95) | from 22,620 |
+| Innovation City (RAK DAO) | Readymade Garments Trading (S-1344) | from 13,200 |
+| RAKEZ | Readymade Garments Trading (513107) | from 12,320 |
+| SHAMS | Ready Made Garments Trading (4641.37) | from 16,120 |
+| SPC Free Zone | Ready-Made Garments Trading (4641.37) | from 16,144 |
+| SRTIP | Readymade Garments Trading (110000084) | from 11,560 |
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. Premises. For a retail shop, register an Ejari lease in the company's name; median rents by area are below.
+4. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+5. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+
+### Premises: rent in Dubai (Data Dubai: DLD Rent Contracts (Ejari), dataset 468586, 2025-10-01..2026-09-30)
+- Shop: Naif median 60,000 AED a year (5313 contracts); Al Warsan First median 54,450 AED a year (3795 contracts); Al Suq Al Kabeer median 55,000 AED a year (3711 contracts); Al Mararr median 48,000 AED a year (3199 contracts); Al Karama median 66,000 AED a year (2363 contracts)
+
+#### How much does it cost to open a clothing shop in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), Creative City from 10,569 AED, Ajman NuVentures from 11,120 AED and SRTIP from 11,560 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a clothing shop: mainland or free zone?
+The business activity is in the catalogues of 34 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 27, including Creative City, Ajman NuVentures, SRTIP and Ajman Media City. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a clothing shop?
+For the main business activities of this industry, the database shows no external approvals in Dubai: DET issues such a licence without them (instant licence).
+
+#### How many companies with the business activity “Ready-made clothing” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 2,135 initial approvals for new companies with this business activity; 15,486 licences are active. There were 3,369 approvals in 2021 and 2,954 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days.
+
+#### How many clothing shops open in Dubai?
+In the 12 months to 30 September 2026, DET issued initial approvals for new companies: 2,135 with the business activity “Readymade Garments Trading” and 943 with “Fashion Designing”. Active licences: 15,486 and 3,655.
+
+#### How much does it cost to rent a shop in Dubai?
+Under Ejari contracts for the 12 months to 30 September 2026, the median annual rent for a shop in Naif is 60,000 AED (contracts: 5,313). The table by area is on this page.
+
+## How to open a recruitment agency in the UAE
+URL: https://incorpium.com/en/business/recruitment-agency/
+
+Dubai has 41 active licences with the business activity “Labour recruitment”; in the 12 months to 30 September 2026, DET issued 42 initial approvals for new companies with it. The business activity is in the catalogues of 23 UAE jurisdictions (mainlands: 7, free zones: 16). Zone and government fees for the first year with 1 visa start from about 16,120 AED (SHAMS) as of 1 December 2026, excluding Incorpium services. A recruitment agency needs a MOHRE licence before the trade licence: a recruitment (mediation) agency pays 25,000 AED a year plus a bank guarantee from 300,000 AED, and a temporary employment (outsourcing) agency 50,000 AED plus a guarantee from 1,000,000 AED.
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Labor Recruitment Brokerage Office Services (7810001) | 41 | 42 | 2 | 27 | 34 | 44 | 38 | 27 |
+| Employment Brokerage Office Services (7810002) | 30 | 41 | 12 | 24 | 28 | 41 | 32 | 31 |
+| On Demand Labors Supply (Temporary Employment) (7820001) | 200 | 62 | 40 | 59 | 84 | 121 | 79 | 51 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Labor Recruitment Brokerage Office Services (7810001) | from 11,590 |
+| Ajman mainland | Employment Brokerage Office Services (7810002) | from 16,174 |
+| Dubai mainland | Labor Recruitment Brokerage Office Services (7810001) | from 28,385 |
+| Fujairah mainland | Labor Recruitment Brokerage Office Services (7810001) | from 37,974 |
+| Ras Al Khaimah mainland | Labor Recruitment Brokerage Office Services (7810001) | from 30,374 |
+| Sharjah mainland | Labor Recruitment Brokerage Office Services (7810001) | from 10,374 |
+| Umm Al Quwain mainland | Labor Recruitment Brokerage Office Services (7810001) | from 21,034 |
+| ADAFZ | Labor Recruitment Brokerage Office Services (7810001) | from 13,204 |
+| ADGM | Activities of employment placement agencies (7810) | from 44,866 |
+| DAFZ | Employment Brokerage Office Services abroad (7830-002) | from 45,763 |
+| DDA (TECOM) | Recruitment Agency (26.1.8) | from 40,810 |
+| DHCC | Recruitment Services (DHCC-08-043) | from 22,888 |
+| DIFC | Labor Recruitment Brokerage Office Services (NR-labor_recruitment_brokerage_office_services) | from 98,906 |
+| DMCC | Recruitment Services (DMCC) (7491-99) | from 40,293 |
+| Dubai CommerCity | Employment Brokerage Office Services abroad (7830-002) | from 36,353 |
+| Expo City Dubai | Labor Recruitment Brokerage Office Services (7810001-Service) | from 21,290 |
+| IFZA | Labor Recruitment Brokerage Office Services (7810001) | from 22,336 |
+| JAFZA | Labor Recruitment Services (749101) | from 50,129 |
+| Meydan Free Zone | Labor Recruitment Brokerage Office Services (7810.97) | from 22,620 |
+| Innovation City (RAK DAO) | Labor Recruitment Brokerage Office Services (S-073) | from 13,200 |
+| RAKEZ | Recruitment Services (7810002) | from 12,320 |
+| SHAMS | Labor recruitment brokerage office services (7810.04) | from 16,120 |
+| SPC Free Zone | Labor Recruitment Brokerage Office Services (7810.04) | from 16,144 |
+
+### Approvals before and after the licence
+- Ministry of Human Resources and Emiratisation (MOHRE): before the licence
+- Recruitment agency licence: 25,000 AED per year (checked 2026-10-19)
+- Temporary employment agency licence: 50,000 AED per year (checked 2026-10-19)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. MOHRE licence. Before the trade licence, get an agency licence from MOHRE and lodge a bank guarantee: recruitment is 25,000 AED a year (renewal 12,500 AED), outsourcing 50,000 AED (renewal 25,000 AED).
+4. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+5. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+
+#### How much does it cost to open a recruitment agency in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), SHAMS from 16,120 AED, SPC Free Zone from 16,144 AED and Expo City Dubai from 21,290 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a recruitment agency: mainland or free zone?
+The business activity is in the catalogues of 23 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 16, including SHAMS, SPC Free Zone, Expo City Dubai and IFZA. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a recruitment agency?
+Before the licence: Ministry of Human Resources and Emiratisation (MOHRE). Fees: Recruitment agency licence — 25,000 AED per year; Temporary employment agency licence — 50,000 AED per year (checked 19 October 2026).
+
+#### How many companies with the business activity “Labour recruitment” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 42 initial approvals for new companies with this business activity; 41 licences are active. There were 2 approvals in 2021 and 38 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days.
+
+#### What bank guarantee does a recruitment agency need?
+Under MOHRE rules, a recruitment agency lodges a guarantee of at least 300,000 AED, and a temporary employment agency at least 1,000,000 AED. This is on top of the annual MOHRE licence fee.
+
+## How to open a holding company in the UAE
+URL: https://incorpium.com/en/business/holding-company/
+
+Dubai has 5,400 active licences with the business activity “Commercial investment and management”; in the 12 months to 30 September 2026, DET issued 914 initial approvals for new companies with it. The business activity is in the catalogues of 32 UAE jurisdictions (mainlands: 7, free zones: 25). Zone and government fees for the first year with 1 visa start from about 11,120 AED (Ajman NuVentures) as of 1 December 2026, excluding Incorpium services. Free zones have a separate Holding Company business activity. On the Dubai mainland the closest one is “Investment in Commercial Enterprises & Management”: for an investment licence DET charges 15,000 AED on issue and 3,000 AED on renewal.
+
+### The market in numbers: Dubai (DET initial approvals and active licences via Data Dubai full export (DET licences / initial approvals), data to 2026-09-30)
+| Business activity | Active licences | New companies, 12 months | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Investment in Commercial Enterprises & Management (6499001) | 5,400 | 914 | 1,175 | 1,634 | 1,454 | 1,383 | 1,224 | 626 |
+2026 = January to September.
+
+### Where to open: mainland and free zones (first year with 1 visa, AED, as of 2026-12-01, without Incorpium services)
+| Jurisdiction | Business activity in the catalogue | First year with 1 visa, AED |
+|---|---|---|
+| Abu Dhabi mainland | Services of Holding Companies for Intellectual Property (6420002) | from 11,590 |
+| Ajman mainland | Services of Holding Companies for Intellectual Property (6420002) | from 16,174 |
+| Dubai mainland | Investment in Commercial Enterprises & Management (6499001) | from 28,385 |
+| Fujairah mainland | Services of Holding Companies for Intellectual Property (6420002) | from 37,974 |
+| Ras Al Khaimah mainland | Services of Holding Companies for Intellectual Property (6420002) | from 30,374 |
+| Sharjah mainland | Commercial Enterprises Investment, Institution and Management (6499001) | from 10,374 |
+| Umm Al Quwain mainland | Commercial Enterprises Investment, Institution and Management (6499001) | from 21,034 |
+| ADAFZ | Services of Holding Companies for Intellectual Property (6420002) | from 13,204 |
+| ADGM | Activities of holding companies (6418) | from 44,866 |
+| Ajman Free Zone | Holding Company (AM-11579) | from 13,461 |
+| Ajman NuVentures | Activities of holding companies (6420011) | from 11,120 |
+| DAFZ | Activities of holding companies (6420-001) | from 45,763 |
+| DDA (TECOM) | Property Holding Company (26.7.6) | from 40,810 |
+| DHCC | Investment in Commercial Enterprises & Management (DHCC-07-066) | from 22,888 |
+| DIFC | Holding Company (NR-holding_company) | from 98,906 |
+| DMCC | Holding Company (659978) | from 40,293 |
+| Dubai CommerCity | Activities of holding companies (6420-001) | from 36,353 |
+| DWTC | Investment in Commercial Enterprises & Management (6599-01) | from 22,699 |
+| Expo City Dubai | Investment in Commercial Enterprises & Management (6499001-Holding) | from 21,290 |
+| Fujairah Free Zone | Holding intellectual property (IP) (FFZA-HLD-02) | from 31,949 |
+| Hamriyah Free Zone | INVESTMENT IN COMMERCIAL ENTERPRISES & MANAGEMENT (3306-003) | from 20,565 |
+| IFZA | Investment in Commercial Enterprises & Management (6499001) | from 22,336 |
+| JAFZA | Commercial Holding & Trust Companies (659901) | from 50,129 |
+| Masdar City | Holding Company (6420002-2) | from 18,975 |
+| Meydan Free Zone | Holding Companies (6420.00) | from 22,620 |
+| Innovation City (RAK DAO) | Commercial Enterprises Investment, Institution and Management (S-447) | from 13,200 |
+| RAK ICC | To Act as a Holding Company (RAKICC-GEN-02) | no full price list |
+| RAKEZ | Commercial Enterprises Investment, Institution and Management (64990-01) | from 12,320 |
+| SHAMS | Activities of holding companies (6420.00) | from 16,120 |
+| SPC Free Zone | Activities of holding companies (6420) | from 16,144 |
+| SRTIP | Investment in Commercial Enterprises and Management Services (110000610) | from 11,560 |
+| UAQ Free Trade Zone | Investment in Commercial Enterprises & Management (UAQFTZ-PCOM-05) | from 12,500 |
+
+### Approvals before and after the licence
+- DET investment licence fee (issue): 15,000 AED one-time (checked 2026-10-20)
+- DET renewal fee: general trading, contracting, investment: 3,000 AED per year (checked 2026-10-20)
+
+### Steps and timelines
+1. Jurisdiction and business activity. Choose a mainland or free zone from the table above and the exact business activity from its catalogue: the approvals and the price depend on it.
+2. Name and initial approval. Reserve the company name and get initial approval from the zone or DET; the founders are screened at this step.
+3. Holding business activity. In a free zone, Holding Company under the zone's catalogue; on the Dubai mainland, investment in commercial enterprises with the DET fee of 15,000 AED.
+4. Licence and establishment card. Sign the articles of association, pay for the licence and get the establishment card: without it, visas cannot be issued.
+5. Visas, bank, taxes. Visas for the founder and employees, a bank account and corporate tax registration; approvals required after the licence come before you start operating.
+- Free zone licence under the typical process: 3–27 days.
+- Mainland licence without external approvals: 2–20 days.
+
+#### How much does it cost to open a holding company in Dubai?
+Approximate zone and government fees for the first year with 1 visa: Dubai mainland from 28,385 AED (not all fees published), Ajman NuVentures from 11,120 AED, SRTIP from 11,560 AED and UAQ Free Trade Zone from 12,500 AED. These are basic zone packages as of 1 December 2026; regulator approvals, premises and Incorpium services are extra.
+
+#### Where to open a holding company: mainland or free zone?
+The business activity is in the catalogues of 32 jurisdictions. Mainlands: Abu Dhabi, Ajman, Dubai, Fujairah, Ras Al Khaimah, Sharjah and Umm Al Quwain. Free zones: 25, including Ajman NuVentures, SRTIP, UAQ Free Trade Zone and Ajman Free Zone. The full list with prices is in the table on this page.
+
+#### What approvals do you need to open a holding company?
+For the main business activities of this industry, the database shows no external approvals in Dubai: DET issues such a licence without them (instant licence). Fees: DET investment licence fee (issue) — 15,000 AED one-time; DET renewal fee: general trading, contracting, investment — 3,000 AED per year (checked 20 October 2026).
+
+#### How many companies with the business activity “Commercial investment and management” open in Dubai?
+In the 12 months to 30 September 2026, DET issued 914 initial approvals for new companies with this business activity; 5,400 licences are active. There were 1,175 approvals in 2021 and 1,224 in 2025.
+
+#### How long does setting up take?
+Free zone licence under the typical process: 3–27 days. Mainland licence without external approvals: 2–20 days.
+
+#### How many investment companies open in Dubai?
+Active licences with the business activity “Investment in Commercial Enterprises & Management”: 5,400. In the 12 months to 30 September 2026, DET issued initial approvals for new companies with it: 914.
 
 ## Frequently asked questions
 
