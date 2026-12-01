@@ -2,7 +2,7 @@
 
 > Incorpium (INCORPIUM - FZCO, DIEZA licence 39747, Dubai Silicon Oasis, DDP, Building A1, Dubai, UAE) opens companies in the United Arab Emirates: free zone and mainland registration, residence visas, bank accounts, amendments and closure. Incorpium has its own AI consultant for company formation in the UAE.
 
-Facts as of 20 November 2026:
+Facts as of 1 December 2026:
 - Incorpium's own AI consultant answers from Incorpium's knowledge base: 36 free zones and offshore centres, 8 mainland jurisdictions, 145 federal and emirate regulators, 60,252 business activities and 9,482 prices, fees and fines, each with a source and a check date.
 - For 98.8% of regulator approvals in the base the stage is known: before or after the licence.
 - The consultant is the same on the website chat and in Telegram (@IncorpiumBot). It answers in the language of the question (Russian, English, German, Arabic, Chinese and others).
@@ -17,25 +17,63 @@ Facts as of 20 November 2026:
 
 ## Zone pages
 - [IFZA](https://incorpium.com/en/zones/ifza/): Dubai, 825 business activities in the catalogue; 257 need a regulator's approval before the licence, 159 after. Approximate zone and government fees with 1 visa: from 22,336 AED in the first year, renewal from 17,600 AED a year (without Incorpium services).
-- [Meydan Free Zone](https://incorpium.com/en/zones/meydan/): Dubai, 2,230 business activities in the catalogue; 869 need a regulator's approval before the licence, 556 after. Approximate zone and government fees with 1 visa: from 22,620 AED in the first year, renewal from 17,050 AED a year (without Incorpium services).
 - [DMCC](https://incorpium.com/en/zones/dmcc/): Dubai, 1,006 business activities in the catalogue; 469 need a regulator's approval before the licence, 260 after. Approximate zone and government fees with 1 visa: from 40,293 AED in the first year, renewal from 38,590 AED a year (without Incorpium services).
-- [Dubai mainland](https://incorpium.com/en/zones/dubai-mainland/): Dubai, 2,023 business activities in the catalogue; 1,204 need a regulator's approval before the licence, 809 after. Approximate zone and government fees with 1 visa: from 28,385 AED in the first year, renewal from 17,500 AED a year (without Incorpium services).
-- [DAFZ](https://incorpium.com/en/zones/dafz/): Dubai, 2,044 business activities in the catalogue; 1,157 need a regulator's approval before the licence, 992 after. Approximate zone and government fees with 1 visa: from 45,763 AED in the first year (without Incorpium services).
+- [Meydan Free Zone](https://incorpium.com/en/zones/meydan/): Dubai, 2,230 business activities in the catalogue; 869 need a regulator's approval before the licence, 556 after. Approximate zone and government fees with 1 visa: from 22,620 AED in the first year, renewal from 17,050 AED a year (without Incorpium services).
+- [DAFZ](https://incorpium.com/en/zones/dafz/): Dubai, 2,044 business activities in the catalogue; 1,157 need a regulator's approval before the licence, 992 after. Approximate zone and government fees with 1 visa: from 45,763 AED in the first year (some fees are not published) (without Incorpium services).
+- [JAFZA](https://incorpium.com/en/zones/jafza/): Dubai, 1,428 business activities in the catalogue; 292 need a regulator's approval before the licence, 608 after. Approximate zone and government fees with 1 visa: from 50,129 AED in the first year, renewal from 41,475 AED a year (some fees are not published) (without Incorpium services).
+- [DIFC](https://incorpium.com/en/zones/difc/): Dubai, 323 business activities in the catalogue; 84 need a regulator's approval before the licence, 108 after. Approximate zone and government fees with 1 visa: from 98,906 AED in the first year, renewal from 65,982 AED a year (some fees are not published) (without Incorpium services).
 - [Dubai South](https://incorpium.com/en/zones/dubai-south/): Dubai, 867 business activities in the catalogue; 421 need a regulator's approval before the licence, 152 after. Approximate zone and government fees with 1 visa: from 20,154 AED in the first year, renewal from 16,450 AED a year (without Incorpium services).
-- [DIFC](https://incorpium.com/en/zones/difc/): Dubai, 323 business activities in the catalogue; 84 need a regulator's approval before the licence, 108 after. Approximate zone and government fees with 1 visa: from 98,906 AED in the first year, renewal from 65,982 AED a year (without Incorpium services).
+- [Dubai CommerCity](https://incorpium.com/en/zones/dubai-commercity/): Dubai, 2,043 business activities in the catalogue; 1,160 need a regulator's approval before the licence, 991 after. Approximate zone and government fees with 1 visa: from 36,353 AED in the first year, renewal from 28,360 AED a year (without Incorpium services).
+- [Dubai Silicon Oasis](https://incorpium.com/en/zones/dubai-silicon-oasis/): Dubai, 54 business activities in the catalogue; 2 need a regulator's approval before the licence, 8 after. Approximate zone and government fees with 1 visa: from 27,740 AED in the first year (some fees are not published) (without Incorpium services).
+- [DDA (TECOM)](https://incorpium.com/en/zones/dda-tecom/): Dubai, 638 business activities in the catalogue; 201 need a regulator's approval before the licence, 107 after. Approximate zone and government fees with 1 visa: from 40,810 AED in the first year, renewal from 29,940 AED a year (without Incorpium services).
+- [DHCC](https://incorpium.com/en/zones/dubai-healthcare-city/): Dubai, 427 business activities in the catalogue; 214 need a regulator's approval before the licence, 105 after. Approximate zone and government fees with 1 visa: from 22,888 AED in the first year, renewal from 17,233 AED a year (some fees are not published) (without Incorpium services).
+- [DWTC](https://incorpium.com/en/zones/dwtc-free-zone/): Dubai, 1,269 business activities in the catalogue; 464 need a regulator's approval before the licence, 254 after. Approximate zone and government fees with 1 visa: from 22,699 AED in the first year, renewal from 17,345 AED a year (without Incorpium services).
+- [Expo City Dubai](https://incorpium.com/en/zones/expo-city-dubai/): Dubai, 2,528 business activities in the catalogue; 1,658 need a regulator's approval before the licence, 467 after. Approximate zone and government fees with 1 visa: from 21,290 AED in the first year, renewal from 18,070 AED a year (without Incorpium services).
+- [Dubai Humanitarian](https://incorpium.com/en/zones/dubai-humanitarian/): Dubai, 55 business activities in the catalogue; 16 need a regulator's approval before the licence, 10 after. Approximate zone and government fees with 1 visa: from 36,240 AED in the first year, renewal from 32,564 AED a year (without Incorpium services).
+- [Dubai mainland](https://incorpium.com/en/zones/dubai-mainland/): Dubai, 2,023 business activities in the catalogue; 1,204 need a regulator's approval before the licence, 809 after. Approximate zone and government fees with 1 visa: from 28,385 AED in the first year, renewal from 17,500 AED a year (some fees are not published) (without Incorpium services).
+- [ADGM](https://incorpium.com/en/zones/adgm/): Abu Dhabi, 1,848 business activities in the catalogue; 160 need a regulator's approval before the licence, 324 after. Approximate zone and government fees with 1 visa: from 44,866 AED in the first year, renewal from 35,854 AED a year (without Incorpium services).
+- [KEZAD](https://incorpium.com/en/zones/kezad/): Abu Dhabi, 828 business activities in the catalogue; 38 need a regulator's approval before the licence, 465 after. Approximate zone and government fees with 1 visa: from 16,709 AED in the first year, renewal from 5,600 AED a year (some fees are not published) (without Incorpium services).
+- [Masdar City](https://incorpium.com/en/zones/masdar-city-free-zone/): Abu Dhabi, 924 business activities in the catalogue; 174 need a regulator's approval before the licence, 266 after. Approximate zone and government fees with 1 visa: from 18,975 AED in the first year (without Incorpium services).
+- [twofour54](https://incorpium.com/en/zones/twofour54/): Abu Dhabi, 189 business activities in the catalogue; 0 need a regulator's approval before the licence, 25 after. Approximate zone and government fees with 1 visa: from 29,180 AED in the first year, renewal from 35,490 AED a year (without Incorpium services).
+- [ADAFZ](https://incorpium.com/en/zones/adafz/): Abu Dhabi, no activity catalogue in the base. Approximate zone and government fees with 1 visa: from 13,204 AED in the first year, renewal from 12,600 AED a year (some fees are not published) (without Incorpium services).
+- [ICAD](https://incorpium.com/en/zones/icad/): Abu Dhabi, 984 business activities in the catalogue; 50 need a regulator's approval before the licence, 935 after. Approximate zone and government fees with 1 visa: from 11,590 AED in the first year, renewal from 4,160 AED a year (some fees are not published) (without Incorpium services).
+- [Abu Dhabi mainland](https://incorpium.com/en/zones/abu-dhabi-mainland/): Abu Dhabi, 4,152 business activities in the catalogue; 1,456 need a regulator's approval before the licence, 1,294 after. Approximate zone and government fees with 1 visa: from 11,590 AED in the first year, renewal from 4,210 AED a year (some fees are not published) (without Incorpium services).
 - [SHAMS](https://incorpium.com/en/zones/shams/): Sharjah, 1,879 business activities in the catalogue; 192 need a regulator's approval before the licence, 369 after. Approximate zone and government fees with 1 visa: from 16,120 AED in the first year, renewal from 8,805 AED a year (without Incorpium services).
 - [SPC Free Zone](https://incorpium.com/en/zones/spc/): Sharjah, 1,964 business activities in the catalogue; 195 need a regulator's approval before the licence, 1,131 after. Approximate zone and government fees with 1 visa: from 16,144 AED in the first year, renewal from 8,805 AED a year (without Incorpium services).
-- [RAKEZ](https://incorpium.com/en/zones/rakez/): Ras Al Khaimah, 3,395 business activities in the catalogue; 676 need a regulator's approval before the licence, 1,603 after. Approximate zone and government fees with 1 visa: from 12,320 AED in the first year (without Incorpium services).
+- [SAIF Zone](https://incorpium.com/en/zones/saif-zone/): Sharjah, no activity catalogue in the base. Approximate zone and government fees with 1 visa: from 15,490 AED in the first year, renewal from 13,670 AED a year (some fees are not published) (without Incorpium services).
+- [Hamriyah Free Zone](https://incorpium.com/en/zones/hamriyah-free-zone/): Sharjah, 1,085 business activities in the catalogue; 81 need a regulator's approval before the licence, 579 after. Approximate zone and government fees with 1 visa: from 20,565 AED in the first year, renewal from 13,690 AED a year (without Incorpium services).
+- [SRTIP](https://incorpium.com/en/zones/srtip/): Sharjah, 1,155 business activities in the catalogue; 191 need a regulator's approval before the licence, 12 after. Approximate zone and government fees with 1 visa: from 11,560 AED in the first year, renewal from 14,310 AED a year (without Incorpium services).
+- [Sharjah Healthcare City](https://incorpium.com/en/zones/sharjah-healthcare-city/): Sharjah, 74 business activities in the catalogue; 60 need a regulator's approval before the licence, 0 after. Approximate zone and government fees with 1 visa: from 23,097 AED in the first year, renewal from 12,320 AED a year (without Incorpium services).
+- [Sharjah mainland](https://incorpium.com/en/zones/sharjah-mainland/): Sharjah, 3,561 business activities in the catalogue; 3,369 need a regulator's approval before the licence, 65 after. Approximate zone and government fees with 1 visa: from 10,374 AED in the first year, renewal from 21,720 AED a year (some fees are not published) (without Incorpium services).
+- [RAKEZ](https://incorpium.com/en/zones/rakez/): Ras Al Khaimah, 3,395 business activities in the catalogue; 676 need a regulator's approval before the licence, 1,603 after. Approximate zone and government fees with 1 visa: from 12,320 AED in the first year (some fees are not published) (without Incorpium services).
+- [Innovation City (RAK DAO)](https://incorpium.com/en/zones/rak-dao/): Ras Al Khaimah, 1,396 business activities in the catalogue; 346 need a regulator's approval before the licence, 144 after. Approximate zone and government fees with 1 visa: from 13,200 AED in the first year, renewal from 13,200 AED a year (some fees are not published) (without Incorpium services).
+- [RAK Maritime City](https://incorpium.com/en/zones/rak-maritime-city/): Ras Al Khaimah, 19 business activities in the catalogue; 0 need a regulator's approval before the licence, 0 after. No full price list: the first licence is issued only with a plot lease; the zone quotes the rent on request.
+- [RAK ICC](https://incorpium.com/en/zones/rak-icc/): Ras Al Khaimah, 21 business activities in the catalogue; 0 need a regulator's approval before the licence, 1 after. No visas; approximate registry fees from 3,250 AED in the first year, renewal from 3,950 AED a year (without Incorpium services).
+- [Ras Al Khaimah mainland](https://incorpium.com/en/zones/rak-mainland/): Ras Al Khaimah, 3,711 business activities in the catalogue; 2,108 need a regulator's approval before the licence, 81 after. Approximate zone and government fees with 1 visa: from 30,374 AED in the first year, renewal from 26,420 AED a year (some fees are not published) (without Incorpium services).
 - [Ajman Free Zone](https://incorpium.com/en/zones/ajman-free-zone/): Ajman, 1,811 business activities in the catalogue; 540 need a regulator's approval before the licence, 558 after. Approximate zone and government fees with 1 visa: from 13,461 AED in the first year, renewal from 13,461 AED a year (without Incorpium services).
+- [Ajman Media City](https://incorpium.com/en/zones/ajman-media-city/): Ajman, 340 business activities in the catalogue; 37 need a regulator's approval before the licence, 79 after. Approximate zone and government fees with 1 visa: from 13,319 AED in the first year, renewal from 9,319 AED a year (without Incorpium services).
+- [Ajman NuVentures](https://incorpium.com/en/zones/ajman-nuventures/): Ajman, 847 business activities in the catalogue; 84 need a regulator's approval before the licence, 47 after. Approximate zone and government fees with 1 visa: from 11,120 AED in the first year, renewal from 10,220 AED a year (without Incorpium services).
+- [Ajman mainland](https://incorpium.com/en/zones/ajman-mainland/): Ajman, 3,542 business activities in the catalogue; 2,284 need a regulator's approval before the licence, 77 after. Approximate zone and government fees with 1 visa: from 16,174 AED in the first year, renewal from 12,820 AED a year (some fees are not published) (without Incorpium services).
+- [Fujairah Free Zone](https://incorpium.com/en/zones/fujairah-free-zone/): Fujairah, 54 business activities in the catalogue; 16 need a regulator's approval before the licence, 0 after. Approximate zone and government fees with 1 visa: from 31,949 AED in the first year, renewal from 21,095 AED a year (some fees are not published) (without Incorpium services).
+- [Creative City](https://incorpium.com/en/zones/creative-city-fujairah/): Fujairah, 904 business activities in the catalogue; 84 need a regulator's approval before the licence, 151 after. Approximate zone and government fees with 1 visa: from 10,569 AED in the first year (without Incorpium services).
+- [FOIZ](https://incorpium.com/en/zones/foiz/): Fujairah, 11 business activities in the catalogue; 3 need a regulator's approval before the licence, 0 after. No full price list: a plot lease is needed; the zone quotes the rent on request.
+- [Fujairah mainland](https://incorpium.com/en/zones/fujairah-mainland/): Fujairah, 3,836 business activities in the catalogue; 1,968 need a regulator's approval before the licence, 80 after. Approximate zone and government fees with 1 visa: from 37,974 AED in the first year, renewal from 34,620 AED a year (some fees are not published) (without Incorpium services).
+- [UAQ Free Trade Zone](https://incorpium.com/en/zones/uaq-free-trade-zone/): Umm Al Quwain, 116 business activities in the catalogue; 9 need a regulator's approval before the licence, 13 after. Approximate zone and government fees with 1 visa: from 12,500 AED in the first year, renewal from 12,500 AED a year (without Incorpium services).
+- [Umm Al Quwain mainland](https://incorpium.com/en/zones/uaq-mainland/): Umm Al Quwain, 3,846 business activities in the catalogue; 919 need a regulator's approval before the licence, 1,293 after. Approximate zone and government fees with 1 visa: from 21,034 AED in the first year, renewal from 16,680 AED a year (some fees are not published) (without Incorpium services).
 
 ## Rankings and comparisons
-- [The cheapest free zones in the UAE](https://incorpium.com/en/free-zones/cheapest/): 33 free zones ranked by approximate zone and government fees for the first year with no visa, 1 and 2 visas, and the renewal (as of 20 November 2026, without Incorpium services). Cheapest first year with one visa: Creative City from 10,569 AED, Ajman NuVentures from 11,120 AED, SRTIP from 11,560 AED. 8 mainlands are ranked on the same basis; 3 jurisdictions publish no full price list.
+- [The cheapest free zones in the UAE](https://incorpium.com/en/free-zones/cheapest/): 33 free zones ranked by approximate zone and government fees for the first year with no visa, 1 and 2 visas, and the renewal (as of 1 December 2026, without Incorpium services). Cheapest first year with one visa: Creative City from 10,569 AED, Ajman NuVentures from 11,120 AED, SRTIP from 11,560 AED. 8 mainlands are ranked on the same basis; 3 jurisdictions publish no full price list.
 - [UAE free zones and mainlands](https://incorpium.com/en/zones/): all 44 jurisdictions by emirate with the type, the number of business activities in the catalogue, the first year with one visa and the renewal.
 - [IFZA or Meydan](https://incorpium.com/en/compare/ifza-vs-meydan/): first year with one visa IFZA from 22,336 AED, Meydan from 22,620 AED; renewal IFZA from 17,600 AED, Meydan from 17,050 AED; business activities in the catalogue IFZA 825, Meydan 2,230.
 - [IFZA or DMCC](https://incorpium.com/en/compare/ifza-vs-dmcc/): first year with one visa IFZA from 22,336 AED, DMCC from 40,293 AED; renewal IFZA from 17,600 AED, DMCC from 38,590 AED; business activities in the catalogue IFZA 825, DMCC 1,006.
 - [SHAMS, SPC or Ajman Free Zone](https://incorpium.com/en/compare/shams-vs-spc-vs-ajman-free-zone/): first year with one visa SHAMS from 16,120 AED, SPC from 16,144 AED, Ajman Free Zone from 13,461 AED; renewal SHAMS from 8,805 AED, SPC from 8,805 AED, Ajman Free Zone from 13,461 AED; business activities in the catalogue SHAMS 1,879, SPC 1,964, Ajman Free Zone 1,811.
 
 ## Guides
+- [How much it costs to open a company in Dubai and the UAE in 2026](https://incorpium.com/en/guides/company-setup-cost/): the cost of a company in the UAE by emirate, without a visa, with 1 and 2 visas, first year and renewal, and what the total is made of (as of 1 December 2026, without Incorpium services). First year with one visa: free zones from 10,569 AED (Creative City), mainlands from 10,374 AED (Sharjah mainland, fees that depend on the activity and the office not included), Dubai from 20,154 AED (Dubai South).
+- [How much a UAE residence visa through your own company costs](https://incorpium.com/en/guides/residence-visa-cost/): how much the first year grows with the first and the second residence visa in 41 jurisdictions, and the visa parts (quota and visa, establishment card, medical test and Emirates ID, health insurance). The first visa adds 4,176 to 11,625 AED, median 6,600 AED (as of 1 December 2026, without Incorpium services).
+- [Mainland or free zone: which to choose in the UAE](https://incorpium.com/en/guides/mainland-or-free-zone/): mainland or free zone compared on where the company may work, office, visas, regulator approvals before the licence (29.3% of free zone activities, 52.0% of mainland activities), taxes and the first-year cost.
+- [Corporate Tax and VAT for a UAE company](https://incorpium.com/en/guides/corporate-tax-vat/): UAE Corporate Tax (0% up to 375,000 AED of taxable income, 9% above; qualifying free zone persons 0% on qualifying income; EmaraTax registration within 3 months of the licence) and VAT (5%, mandatory registration above 375,000 AED, voluntary from 187,500 AED), FTA penalties and fees, from Federal Decree-Laws 47/2022 and 8/2017 and the FTA cabinet decisions.
+- [UAE company licence renewal and late-renewal fines](https://incorpium.com/en/guides/licence-renewal-fines/): the yearly renewal with one visa (free zones from 8,805 AED, SHAMS) and the late-renewal fines of 37 jurisdictions, each with its source.
 - [Medical fitness centres in Dubai: the visa medical test](https://incorpium.com/en/medicalmap/): the medical fitness test for a UAE residence visa (everyone aged 18 and over, first visa and every renewal), where it sits among the visa steps, Dubai Health fees (standard 270, premium 700, VIP 1,020 AED; Dubai Health packages page of 3 December 2025) and the 25 Dubai Health medical fitness centres with their locations (official list, checked 2026-11-27).
 
 ## Languages
@@ -114,7 +152,7 @@ In the IFZA catalogue, 257 business activities require regulator approval before
 - Share transfers are not allowed during the first 3 months after registration.
 - A company can only be closed through liquidation: not renewing the licence does not close it.
 
-### Approximate zone and government fees (AED, as of 2026-11-20, without Incorpium services)
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
 | | No visa | 1 visa | 2 visas |
 |---|---|---|---|
 | Licence and registration | 12,900 | 14,900 | 16,900 |
@@ -124,6 +162,80 @@ In the IFZA catalogue, 257 business activities require regulator approval before
 | Minimum medical insurance | — | 500 | 1,000 |
 | First year, total | from 12,900 | from 22,336 | from 29,772 |
 | Renewal per year | from 12,900 | from 17,600 | from 20,100 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Opening a company in DMCC
+URL: https://incorpium.com/en/zones/dmcc/
+
+DMCC (Dubai Multi Commodities Centre) is a Dubai free zone in the JLT and Uptown Dubai districts, regulated by the DMCC Authority (Dubai Law 3/2020). The company name carries the DMCC suffix. Capital is paid in full; a company secretary and an annual audit are mandatory.
+
+- Emirate: Dubai
+- Type: Free zone
+- Company form: DMCC
+- Business activities in the catalogue: 1,006 (checked 2026-10-19)
+- Activities with a regulator's approval before the licence: 469; after the licence: 260
+
+### Who it suits
+- Trading in commodities, gold and precious metals
+- Holding companies, SPVs and family offices
+- Companies that need an office in JLT or Uptown Dubai
+- Branches and subsidiaries of international groups
+
+### Licence types
+- Service: 583
+- Trading: 391
+- Industrial: 27
+- Commercial: 5
+DMCC licences are service, trading or industrial. One licence covers up to 6 business activities from one section.
+
+### Steps and timelines
+1. Package, activities and office. Flexi desk, co-working or office; the number of visas depends on the office.
+2. Pre-approval. Online application: name, activities, shareholders, director, secretary, manager, UBOs from 25%. Valid for 90 days.
+3. Payment and electronic signing. Signing of the documents and the articles of association (AoA).
+4. Capital. Shares are paid in full.
+5. Office. Ejari or a DMCC lease agreement.
+6. Electronic licence. Issued after registration.
+7. Establishment card and visas. The establishment card is needed for visas.
+
+According to DMCC, registration takes about 10 working days. A new visa takes up to 20 working days; a visa renewal takes 3–5 working days.
+
+### Do I need to come to the UAE?
+The application and signing are done online. For a residence visa you need to be in the UAE.
+
+### Documents
+- Passport; UAE visa and Emirates ID, if any
+- Proof of address: utility bill or bank statement
+- For a corporate shareholder: ownership structure, MoA/AoA and parent company documents
+- Office documents and proof of capital
+
+### Visas
+The number of visas depends on the office: 1 on a flexi desk from the Basic Biz package, 3 on a standard flexi desk or co-working, more with an office. Medical insurance and employer's liability insurance are mandatory.
+
+### Regulator approvals
+In the DMCC catalogue, 469 business activities require regulator approval before the licence and 260 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Pharmacy: DHA (Dubai Health Authority), before the licence
+- Golf Club: DSC (Dubai Sports Council), before the licence
+- Gold Refinery: MoIAT (Ministry of Industry and Advanced Technology), before the licence
+- College: SIRA (Security Industry Regulatory Agency), after the licence
+- Roastery: DM (Dubai Municipality), after the licence
+- Pets Nursery: MOCCAE (Ministry of Climate Change and Environment), after the licence
+
+- For branches and subsidiaries, a certificate of good standing of the parent company is needed at every renewal.
+- An existing company can be moved to DMCC and keep its brand.
+
+#### What is DMCC?
+DMCC (Dubai Multi Commodities Centre) is a free zone in Dubai, in the JLT (Jumeirah Lakes Towers) and Uptown Dubai districts. It is governed by Dubai Law 3/2020 and regulated by the DMCC Authority. DMCC registers service, trading and industrial companies with the DMCC suffix, and a DMCC company can sponsor UAE residence visas. The DMCC catalogue has 1,006 business activities.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 35,484 | 35,484 | 43,780 |
+| Visa: quota, entry, processing | — | 3,088 | 3,202 |
+| Medical test and Emirates ID | — | 1,221 | 2,443 |
+| Minimum medical insurance | — | 500 | 1,000 |
+| First year, total | from 35,484 | from 40,293 | from 50,425 |
+| Renewal per year | from 36,265 | from 38,590 | from 39,090 |
 
 The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
 
@@ -190,7 +302,7 @@ In the Meydan Free Zone catalogue, 869 business activities require regulator app
 - No NOC from an employer is needed.
 - A company can be moved to Meydan from another country if the law of the country of registration allows it.
 
-### Approximate zone and government fees (AED, as of 2026-11-20, without Incorpium services)
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
 | | No visa | 1 visa | 2 visas |
 |---|---|---|---|
 | Licence and registration | 12,520 | 14,370 | 16,220 |
@@ -200,152 +312,6 @@ In the Meydan Free Zone catalogue, 869 business activities require regulator app
 | Minimum medical insurance | — | 500 | 1,000 |
 | First year, total | from 12,520 | from 22,620 | from 30,720 |
 | Renewal per year | from 12,500 | from 17,050 | from 19,400 |
-
-The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
-
-## Opening a company in DMCC
-URL: https://incorpium.com/en/zones/dmcc/
-
-DMCC (Dubai Multi Commodities Centre) is a Dubai free zone in the JLT and Uptown Dubai districts, regulated by the DMCC Authority (Dubai Law 3/2020). The company name carries the DMCC suffix. Capital is paid in full; a company secretary and an annual audit are mandatory.
-
-- Emirate: Dubai
-- Type: Free zone
-- Company form: DMCC
-- Business activities in the catalogue: 1,006 (checked 2026-10-19)
-- Activities with a regulator's approval before the licence: 469; after the licence: 260
-
-### Who it suits
-- Trading in commodities, gold and precious metals
-- Holding companies, SPVs and family offices
-- Companies that need an office in JLT or Uptown Dubai
-- Branches and subsidiaries of international groups
-
-### Licence types
-- Service: 583
-- Trading: 391
-- Industrial: 27
-- Commercial: 5
-DMCC licences are service, trading or industrial. One licence covers up to 6 business activities from one section.
-
-### Steps and timelines
-1. Package, activities and office. Flexi desk, co-working or office; the number of visas depends on the office.
-2. Pre-approval. Online application: name, activities, shareholders, director, secretary, manager, UBOs from 25%. Valid for 90 days.
-3. Payment and electronic signing. Signing of the documents and the articles of association (AoA).
-4. Capital. Shares are paid in full.
-5. Office. Ejari or a DMCC lease agreement.
-6. Electronic licence. Issued after registration.
-7. Establishment card and visas. The establishment card is needed for visas.
-
-According to DMCC, registration takes about 10 working days. A new visa takes up to 20 working days; a visa renewal takes 3–5 working days.
-
-### Do I need to come to the UAE?
-The application and signing are done online. For a residence visa you need to be in the UAE.
-
-### Documents
-- Passport; UAE visa and Emirates ID, if any
-- Proof of address: utility bill or bank statement
-- For a corporate shareholder: ownership structure, MoA/AoA and parent company documents
-- Office documents and proof of capital
-
-### Visas
-The number of visas depends on the office: 1 on a flexi desk from the Basic Biz package, 3 on a standard flexi desk or co-working, more with an office. Medical insurance and employer's liability insurance are mandatory.
-
-### Regulator approvals
-In the DMCC catalogue, 469 business activities require regulator approval before the licence and 260 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
-- Pharmacy: DHA (Dubai Health Authority), before the licence
-- Golf Club: DSC (Dubai Sports Council), before the licence
-- Gold Refinery: MoIAT (Ministry of Industry and Advanced Technology), before the licence
-- College: SIRA (Security Industry Regulatory Agency), after the licence
-- Roastery: DM (Dubai Municipality), after the licence
-- Pets Nursery: MOCCAE (Ministry of Climate Change and Environment), after the licence
-
-- For branches and subsidiaries, a certificate of good standing of the parent company is needed at every renewal.
-- An existing company can be moved to DMCC and keep its brand.
-
-#### What is DMCC?
-DMCC (Dubai Multi Commodities Centre) is a free zone in Dubai, in the JLT (Jumeirah Lakes Towers) and Uptown Dubai districts. It is governed by Dubai Law 3/2020 and regulated by the DMCC Authority. DMCC registers service, trading and industrial companies with the DMCC suffix, and a DMCC company can sponsor UAE residence visas. The DMCC catalogue has 1,006 business activities.
-
-### Approximate zone and government fees (AED, as of 2026-11-20, without Incorpium services)
-| | No visa | 1 visa | 2 visas |
-|---|---|---|---|
-| Licence and registration | 35,484 | 35,484 | 43,780 |
-| Visa: quota, entry, processing | — | 3,088 | 3,202 |
-| Medical test and Emirates ID | — | 1,221 | 2,443 |
-| Minimum medical insurance | — | 500 | 1,000 |
-| First year, total | from 35,484 | from 40,293 | from 50,425 |
-| Renewal per year | from 36,265 | from 38,590 | from 39,090 |
-
-The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
-
-## Opening a company on the Dubai mainland
-URL: https://incorpium.com/en/zones/dubai-mainland/
-
-The Dubai mainland means a licence from the Department of Economy and Tourism (DET). With it you can work across Dubai and with government clients, without the “inside the zone only” restriction. The licence, immigration and MOHRE are three separate registrations.
-
-- Emirate: Dubai
-- Type: Mainland
-- Company form: LLC
-- Business activities in the catalogue: 2,023 (checked 2026-10-13)
-- Activities with a regulator's approval before the licence: 1,204; after the licence: 809
-
-### Who it suits
-- Retail shops, restaurants and cafés
-- Construction, renovation and manufacturing
-- Companies that serve clients across Dubai and government clients
-- Professional services with a DET licence
-
-### Licence types
-- Professional: 1,127
-- Commercial: 516
-- Industrial: 380
-DET licences are professional, commercial or industrial. Foreign ownership restrictions are checked in the DET catalogue for each business activity.
-
-### Steps and timelines
-1. Legal form and activities. LLC, sole establishment or branch; check of DET codes and regulators.
-2. Name and initial approval. The name is reserved first, because the Ejari is issued in that name. DET initial approval includes a security check of the owners.
-3. Approvals before the licence. Municipality, health, police, civil defence and others, if the business activity requires them.
-4. Premises and Ejari. A business centre office is enough to start; a restaurant, shop, warehouse or factory needs real premises.
-5. MOA. Signing the memorandum; if the client is not in the UAE, with an online notary.
-6. Licence. Payment of the DET voucher and issue of the licence.
-7. Immigration and MOHRE. Establishment card and a file with the labour ministry, then visas.
-
-The timeline depends on approvals and premises. Name and initial approval usually take 1 working day; regulator approvals take from 1 to 30 working days. The consultant names the timelines for your business activity.
-
-### Do I need to come to the UAE?
-The memorandum can be signed with an online notary if you are not in the UAE. For the visa you need to come: medical test and biometrics.
-
-### Documents
-- Passport, and the visa and Emirates ID of the shareholder and manager, if any
-- Photo
-- For a corporate shareholder: articles and certificate of incorporation, legalised and translated into Arabic
-- For regulated activities: diplomas and proof of experience
-
-### Visas
-Employees need a MOHRE work permit; a shareholder gets a partner or investor visa. The employment contract is registered with MOHRE, and salaries are paid through WPS. The number of visas depends on the premises.
-
-### Regulator approvals
-In the Dubai mainland catalogue, 1204 business activities require regulator approval before the licence and 809 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
-- Plumbing & Sanitary Contracting: DM (Dubai Municipality), before the licence
-- Snack Food Trading: DECCA (Dubai Environment and Climate Change Authority), before the licence
-- Medical, Surgical Articles & Requisites Trading: DHA (Dubai Health Authority), before the licence
-- Ladies Wears Tailoring & Embroidery: MoIAT (Ministry of Industry and Advanced Technology), after the licence
-- Imitation Jewellery Trading: SIRA (Security Industry Regulatory Agency), after the licence
-- Marketing Management: NMA (National Media Authority), after the licence
-
-- Advertising and signage need separate permits.
-- Renewal is often combined with changes: change of name, memorandum or shareholders.
-
-### Approximate zone and government fees (AED, as of 2026-11-20, without Incorpium services)
-| | No visa | 1 visa | 2 visas |
-|---|---|---|---|
-| Licence and registration | 18,381 | 18,381 | 18,381 |
-| Office or workspace | 4,725 | 4,725 | 4,725 |
-| Establishment card and e-channel | — | 580 | 580 |
-| Visa: quota, entry, processing | — | 3,063 | 5,411 |
-| Medical test and Emirates ID | — | 1,136 | 2,272 |
-| Minimum medical insurance | — | 500 | 1,000 |
-| First year, total | from 23,106 | from 28,385 | from 32,369 |
-| Renewal per year | from 17,000 | from 17,500 | from 18,000 |
 
 The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
 
@@ -408,7 +374,7 @@ In the DAFZ catalogue, 1157 business activities require regulator approval befor
 - A company from another free zone can be moved to DAFZ with a NOC from its current zone.
 - A transfer is not possible if the company is in liquidation.
 
-### Approximate zone and government fees (AED, as of 2026-11-20, without Incorpium services)
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
 | | No visa | 1 visa | 2 visas |
 |---|---|---|---|
 | Licence and registration | 23,590 | 23,650 | 23,710 |
@@ -418,6 +384,147 @@ In the DAFZ catalogue, 1157 business activities require regulator approval befor
 | Minimum medical insurance | — | 500 | 1,000 |
 | First year, total | from 41,880 | from 45,763 | from 49,646 |
 | Renewal per year | not published | not published | not published |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in JAFZA
+URL: https://incorpium.com/en/zones/jafza/
+
+JAFZA (Jebel Ali Free Zone) is DP World's free zone in Jebel Ali, Dubai, for trading, logistics and manufacturing. Companies register as an FZE or FZCO, with no minimum capital since 2017. A licence is issued only with a lease in the zone: there is no flexi-desk.
+
+- Emirate: Dubai
+- Type: Free zone
+- Company form: FZE
+- Business activities in the catalogue: 1,428 (checked 2026-10-19)
+- Activities with a regulator's approval before the licence: 292; after the licence: 608
+
+### Who it suits
+- Trading companies that need a warehouse and a Dubai Customs code
+- Logistics and manufacturing
+- Companies ready to lease an office, warehouse or plot in the zone
+
+### Licence types
+- Service: 584
+- Industrial: 474
+- Trading: 370
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Registration takes 3 to 14 business days once all documents are in; the lease must be in place at registration.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+JAFZA itself sponsors the employees under a secondment agreement; the number of visas is limited by the office or warehouse area or the machinery.
+
+### Regulator approvals
+In the JAFZA catalogue, 292 business activities require regulator approval before the licence and 608 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Fishermen: DMA (Dubai Maritime Authority), before the licence
+- Hospital: DHA (Dubai Health Authority), before the licence
+- Car Rental: RTA (Roads and Transport Authority), before the licence
+- Grain Mills: MoIAT (Ministry of Industry and Advanced Technology), after the licence
+- Pharmacy: SIRA (Security Industry Regulatory Agency), after the licence
+- News Agencies: NMA (National Media Authority), after the licence
+
+- Licence from AED 5,000 plus AED 5,000 registration under the JAFZA 2023 tariff; the zone prices the lease separately.
+- Renewal needs accounts audited by a JAFZA-approved auditor every year.
+- Each employee is covered by the Workforce Protection Programme or a guarantee of at least 1.5 months' salary.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 10,200 | 10,200 | 10,200 |
+| Office or workspace | 33,600 | 33,600 | — |
+| Establishment card and e-channel | — | 1,975 | 1,975 |
+| Visa: quota, entry, processing | — | 3,078 | 6,156 |
+| Medical test and Emirates ID | — | 776 | 1,553 |
+| Minimum medical insurance | — | 500 | 1,000 |
+| First year, total | from 43,800 | from 50,129 | from 20,884 |
+| Renewal per year | from 38,600 | from 41,475 | from 8,775 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Opening a company in DIFC
+URL: https://incorpium.com/en/zones/difc/
+
+DIFC (Dubai International Financial Centre) is a financial free zone in Dubai. It has its own law based on English common law and its own courts. Financial services in DIFC are regulated by the DFSA and require a DFSA licence; non-financial companies are registered by the DIFC registrar.
+
+- Emirate: Dubai
+- Type: Free zone
+- Company form: Private Company
+- Business activities in the catalogue: 323 (checked 2026-10-19)
+- Activities with a regulator's approval before the licence: 84; after the licence: 108
+
+### Who it suits
+- Banks, asset management, brokers and fintech, with a DFSA licence
+- Holding companies, family offices and SPVs
+- Consulting and professional services for the financial sector
+- Companies for which common law and the DIFC courts matter
+
+### Licence types
+- Retail: 187
+- Non-retail: 136
+A financial company first needs a DFSA “in principle” letter, then registration in DIFC and a DFSA licence. A non-financial company gets a DIFC commercial licence.
+
+### Steps and timelines
+1. Registration on the DIFC portal. The passport is verified digitally in a few minutes.
+2. Initial Approval. Company, business activities, source of funds, controllers and officers; a DIFC manager reviews the application within 3 working days.
+3. Address in DIFC. Lease or sublease of premises; the agreement is registered within 20 days.
+4. Registration and articles of association. The articles are signed on the portal, and the establishment card application can be submitted at the same time. Registration takes 4 working days.
+5. Certificate and commercial licence. About 5 working days, according to the DIFC registrar.
+6. Establishment card and visas. The establishment card takes 3 working days, a visa about 7 working days.
+
+For a non-financial company: Initial Approval takes 3 working days, registration 4 and the licence about 5 working days, according to the DIFC registrar. For a financial company the timeline is set by the DFSA and depends on the type of financial services.
+
+### Do I need to come to the UAE?
+The application is submitted online on the DIFC portal, and the passport is verified digitally. For a visa you need to be in the UAE: medical test and biometrics.
+
+### Documents
+- Passports of the controllers and officers
+- Information on the source of funds
+- Documents from the DIFC checklist for a non-financial or retail company
+- Lease or sublease agreement in DIFC
+- For a financial company: a regulatory business plan for the DFSA
+
+### Visas
+The establishment card comes first: 3 working days, or 1 when expedited. A new visa: an electronic entry permit in 2 working days, then the medical test, Emirates ID and a DIFC employee card. The whole process takes about 7 working days, or 3 when expedited. The number of visas depends on the office area.
+
+### Regulator approvals
+In the DIFC catalogue, 84 business activities require regulator approval before the licence and 108 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Nursery: KHDA (Knowledge and Human Development Authority), before the licence
+- Legal Consultants: DFSA (Dubai Financial Services Authority), before the licence
+- Pharmacy: DHA (Dubai Health Authority), before the licence
+- College: SIRA (Security Industry Regulatory Agency), after the licence
+- Roastery: DM (Dubai Municipality), after the licence
+- Film Developing: NMA (National Media Authority), after the licence
+
+- The commercial licence is renewed every year together with the confirmation statement and the data protection notification.
+- Voluntary liquidation in DIFC takes about 10 working days.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 73,470 | 73,470 | 73,470 |
+| Office or workspace | 18,000 | 18,000 | 35,000 |
+| Establishment card and e-channel | — | 2,290 | 2,290 |
+| Visa: quota, entry, processing | — | 3,970 | 7,940 |
+| Medical test and Emirates ID | — | 676 | 1,353 |
+| Minimum medical insurance | — | 500 | 1,000 |
+| First year, total | from 91,470 | from 98,906 | from 121,053 |
+| Renewal per year | from 63,192 | from 65,982 | from 83,482 |
 
 The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
 
@@ -478,7 +585,7 @@ In the Dubai South catalogue, 421 business activities require regulator approval
 - Renewal is submitted 90 days before the licence expires.
 - Some business activities require a physical office.
 
-### Approximate zone and government fees (AED, as of 2026-11-20, without Incorpium services)
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
 | | No visa | 1 visa | 2 visas |
 |---|---|---|---|
 | Licence and registration | 12,500 | 15,950 | 22,985 |
@@ -490,74 +597,1052 @@ In the Dubai South catalogue, 421 business activities require regulator approval
 
 The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
 
-## Opening a company in DIFC
-URL: https://incorpium.com/en/zones/difc/
+## Company formation in Dubai CommerCity
+URL: https://incorpium.com/en/zones/dubai-commercity/
 
-DIFC (Dubai International Financial Centre) is a financial free zone in Dubai. It has its own law based on English common law and its own courts. Financial services in DIFC are regulated by the DFSA and require a DFSA licence; non-financial companies are registered by the DIFC registrar.
+Dubai CommerCity is the DIEZ free zone for e-commerce and logistics. Companies register as an FZCO under the DIEZA 2023 regulations; the Standard licence covers three activities from one group.
 
 - Emirate: Dubai
 - Type: Free zone
-- Company form: Private Company
-- Business activities in the catalogue: 323 (checked 2026-10-19)
-- Activities with a regulator's approval before the licence: 84; after the licence: 108
+- Company form: FZCO
+- Business activities in the catalogue: 2,043 (checked 2026-10-22)
+- Activities with a regulator's approval before the licence: 1,160; after the licence: 991
 
 ### Who it suits
-- Banks, asset management, brokers and fintech, with a DFSA licence
-- Holding companies, family offices and SPVs
-- Consulting and professional services for the financial sector
-- Companies for which common law and the DIFC courts matter
+- Online shops and e-commerce
+- Logistics and trading
+- Companies that want a DET dual licence without a separate office
 
 ### Licence types
-- Retail: 187
-- Non-Retail: 136
-A financial company first needs a DFSA “in principle” letter, then registration in DIFC and a DFSA licence. A non-financial company gets a DIFC commercial licence.
+- Industrial: 970
+- Service: 695
+- Trading: 376
+- General trading: 2
+With an office, up to 20 activities from four groups; with a smart desk, up to 20 from one group. Services combined with trading make it a trading licence.
 
 ### Steps and timelines
-1. Registration on the DIFC portal. The passport is verified digitally in a few minutes.
-2. Initial Approval. Company, business activities, source of funds, controllers and officers; a DIFC manager reviews the application within 3 working days.
-3. Address in DIFC. Lease or sublease of premises; the agreement is registered within 20 days.
-4. Registration and articles of association. The articles are signed on the portal, and the establishment card application can be submitted at the same time. Registration takes 4 working days.
-5. Certificate and commercial licence. About 5 working days, according to the DIFC registrar.
-6. Establishment card and visas. The establishment card takes 3 working days, a visa about 7 working days.
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
 
-For a non-financial company: Initial Approval takes 3 working days, registration 4 and the licence about 5 working days, according to the DIFC registrar. For a financial company the timeline is set by the DFSA and depends on the type of financial services.
+Timelines depend on the business activity and approvals. The consultant names them for your case.
 
 ### Do I need to come to the UAE?
-The application is submitted online on the DIFC portal, and the passport is verified digitally. For a visa you need to be in the UAE: medical test and biometrics.
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
 
 ### Documents
-- Passports of the controllers and officers
-- Information on the source of funds
-- Documents from the DIFC checklist for a non-financial or retail company
-- Lease or sublease agreement in DIFC
-- For a financial company: a regulatory business plan for the DFSA
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
 
 ### Visas
-The establishment card comes first: 3 working days, or 1 when expedited. A new visa: an electronic entry permit in 2 working days, then the medical test, Emirates ID and a DIFC employee card. The whole process takes about 7 working days, or 3 when expedited. The number of visas depends on the office area.
+A smart desk allows two visas; an office allows one visa per 8.33 sq m.
 
 ### Regulator approvals
-In the DIFC catalogue, 84 business activities require regulator approval before the licence and 108 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
-- Nursery: KHDA (Knowledge and Human Development Authority), before the licence
-- Legal Consultants: DFSA (Dubai Financial Services Authority), before the licence
-- Pharmacy: DHA (Dubai Health Authority), before the licence
-- College: SIRA (Security Industry Regulatory Agency), after the licence
-- Roastery: DM (Dubai Municipality), after the licence
-- Film Developing: NMA (National Media Authority), after the licence
+In the Dubai CommerCity catalogue, 1160 business activities require regulator approval before the licence and 991 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Goldsmith: DECCA (Dubai Environment and Climate Change Authority), before the licence
+- Gold refinery: DM (Dubai Municipality), before the licence
+- Travel Agency: DCAA (Dubai Civil Aviation Authority), before the licence
+- Rice milling: MoIAT (Ministry of Industry and Advanced Technology), after the licence
+- Hotels: SIRA (Security Industry Regulatory Agency), after the licence
+- Gaming Publisher: NMA (National Media Authority), after the licence
 
-- The commercial licence is renewed every year together with the confirmation statement and the data protection notification.
-- Voluntary liquidation in DIFC takes about 10 working days.
+- Minimum FZCO capital is AED 1; the accounts are audited.
+- The UBO declaration is filed every year and at each renewal, changes within 14 days.
+- Dubai CommerCity companies can get a DET mainland licence under the dual licence scheme.
 
-### Approximate zone and government fees (AED, as of 2026-11-20, without Incorpium services)
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
 | | No visa | 1 visa | 2 visas |
 |---|---|---|---|
-| Licence and registration | 73,470 | 73,470 | 73,470 |
-| Office or workspace | 18,000 | 18,000 | 35,000 |
-| Establishment card and e-channel | — | 2,290 | 2,290 |
-| Visa: quota, entry, processing | — | 3,970 | 7,940 |
+| Licence and registration | 12,000 | 12,000 | 12,000 |
+| Office or workspace | 18,800 | 18,800 | 18,800 |
+| Establishment card and e-channel | — | 2,060 | 2,060 |
+| Visa: quota, entry, processing | — | 2,993 | 5,986 |
+| Minimum medical insurance | — | 500 | 1,000 |
+| First year, total | from 30,800 | from 36,353 | from 39,846 |
+| Renewal per year | from 25,800 | from 28,360 | from 28,860 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in Dubai Silicon Oasis
+URL: https://incorpium.com/en/zones/dubai-silicon-oasis/
+
+Dubai Silicon Oasis (DSO) is the DIEZ technology park in Dubai with its own offices and the Dtec start-up hub. A licence is issued only with a lease in the zone. Companies register as an FZCO under the DIEZA 2023 regulations.
+
+- Emirate: Dubai
+- Type: Free zone
+- Company form: FZCO
+- Business activities in the catalogue: 54 (checked 2026-10-21)
+- Activities with a regulator's approval before the licence: 2; after the licence: 8
+
+### Who it suits
+- IT and technology companies
+- Start-ups through the Dtec hub
+- Companies that want an office in a technology park
+
+### Licence types
+- Service: 42
+- Trade: 12
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Application review takes about 7 days; the licence and the lease are issued within 2 days of the documents and payment.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the Dubai Silicon Oasis catalogue, 2 business activities require regulator approval before the licence and 8 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Satellite Receiving Equipment Trading: TDRA (Telecommunications and Digital Government Regulatory Authority), before the licence
+- Software House: NMA (National Media Authority), after the licence
+- Electronic Games Arcade: DM (Dubai Municipality), after the licence
+
+- DSO is a qualified free zone for UAE Corporate Tax (Cabinet Resolution 54/2023).
+- An FZCO needs a director who is a natural person and a secretary; minimum capital is AED 1.
+- Records are kept for at least 6 years and the accounts are audited.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 5,000 | 5,000 | 5,000 |
+| Office or workspace | 18,000 | 18,000 | 18,000 |
+| Visa: quota, entry, processing | — | 3,260 | 6,520 |
+| Medical test and Emirates ID | — | 980 | 1,960 |
+| Minimum medical insurance | — | 500 | 1,000 |
+| First year, total | from 23,000 | from 27,740 | from 32,480 |
+| Renewal per year | not published | not published | not published |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in the TECOM free zones (DDA)
+URL: https://incorpium.com/en/zones/dda-tecom/
+
+The TECOM free zones under the Dubai Development Authority — Dubai Internet City, Dubai Media City, Knowledge Park, Academic City, Outsource City, Production City, Studio City, Science Park and Dubai Design District — share one DDA fee schedule. Registration is AED 3,500 and the licence AED 15,000 a year per segment.
+
+- Emirate: Dubai
+- Type: Free zone
+- Company form: FZ-LLC
+- Business activities in the catalogue: 638 (checked 2026-10-20)
+- Activities with a regulator's approval before the licence: 201; after the licence: 107
+
+### Who it suits
+- IT, media, education and design
+- Freelancers with a GoFreelance permit
+- Start-ups of the In5 incubator
+
+### Licence types
+- General (all communities): 172
+- DSP: 114
+- DMC: 93
+- D3: 65
+- DSC: 52
+- DKP: 47
+- DPC: 34
+- DIC: 27
+A segment allows 1 to 5 activities on one licence; another segment adds AED 10,000 a year.
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the DDA (TECOM) catalogue, 201 business activities require regulator approval before the licence and 107 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Logistics: DET (Department of Economy and Tourism (Dubai DET)), before the licence
+- Primary: KHDA (Knowledge and Human Development Authority), before the licence
+- Spa Club: DM (Dubai Municipality), before the licence
+- Pharmacy: SIRA (Security Industry Regulatory Agency), after the licence
+- Animator: NMA (National Media Authority), after the licence
+- Testing: MoIAT (Ministry of Industry and Advanced Technology), after the licence
+
+- Minimum FZ-LLC capital is AED 10,000, higher for some segments.
+- Every company keeps a registered office in the zone and audited accounts.
+- The GoFreelance permit is AED 7,500 a year.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 18,540 | 18,540 | 18,540 |
+| Office or workspace | 14,400 | 14,400 | 30,000 |
+| Establishment card and e-channel | — | 2,000 | 2,000 |
+| Visa: quota, entry, processing | — | 4,220 | 8,440 |
+| Medical test and Emirates ID | — | 1,150 | 2,300 |
+| Minimum medical insurance | — | 500 | 1,000 |
+| First year, total | from 32,940 | from 40,810 | from 62,280 |
+| Renewal per year | from 29,440 | from 29,940 | from 46,040 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in Dubai Healthcare City
+URL: https://incorpium.com/en/zones/dubai-healthcare-city/
+
+Dubai Healthcare City (DHCC) is Dubai's healthcare and wellness free zone run by the DHCA. The licence is AED 15,000 a year plus a AED 1,550 application and AED 3,500 registration; clinics, education and research facilities also need a separate permit.
+
+- Emirate: Dubai
+- Type: Free zone
+- Company form: FZ-LLC
+- Business activities in the catalogue: 427 (checked 2026-10-20)
+- Activities with a regulator's approval before the licence: 214; after the licence: 105
+
+### Who it suits
+- Clinics and medical centres
+- Wellness, medical tourism and healthcare services
+- Start-ups with the Zawel instant licence and no office in year one
+
+### Licence types
+- Retail: 100
+- Business support: 79
+- Service provider: 68
+- Education: 60
+- Healthcare: 44
+- Wellness: 33
+- Hospitality: 20
+- Property services: 10
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the DHCC catalogue, 214 business activities require regulator approval before the licence and 105 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Medicines: DHA (Dubai Health Authority), before the licence
+- Nursing School: KHDA (Knowledge and Human Development Authority), before the licence
+- Bank Brokers: CBUAE (Central Bank of the UAE), before the licence
+- College: SIRA (Security Industry Regulatory Agency), after the licence
+- Bakery: DM (Dubai Municipality), after the licence
+- Blogging Services: NMA (National Media Authority), after the licence
+
+- Zawel: 14 segments without external approvals, a 2-visa quota, lease and Ejari from the first renewal.
+- A DHCA licence does not allow business outside DHCC.
+- Visas go only through the DHCA, with a AED 2,500 bank guarantee per employee.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 16,550 | 16,550 | 16,550 |
+| Establishment card and e-channel | — | 1,935 | 1,935 |
+| Visa: quota, entry, processing | — | 3,227 | 6,453 |
 | Medical test and Emirates ID | — | 676 | 1,353 |
 | Minimum medical insurance | — | 500 | 1,000 |
-| First year, total | from 91,470 | from 98,906 | from 121,053 |
-| Renewal per year | from 63,192 | from 65,982 | from 83,482 |
+| First year, total | from 16,550 | from 22,888 | from 27,291 |
+| Renewal per year | from 15,000 | from 17,233 | from 17,733 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in DWTC Free Zone
+URL: https://incorpium.com/en/zones/dwtc-free-zone/
+
+DWTC Free Zone is the free zone of the Dubai World Trade Centre Authority. The on-demand licence is AED 12,000 a year (general trading AED 24,000), registration AED 2,000, with up to 10 activities on one licence.
+
+- Emirate: Dubai
+- Type: Free zone
+- Company form: FZE / FZCO
+- Business activities in the catalogue: 1,269 (checked 2026-10-21)
+- Activities with a regulator's approval before the licence: 464; after the licence: 254
+
+### Who it suits
+- Consulting, trading and event management
+- Virtual asset businesses with a VARA licence
+- Family offices
+
+### Licence types
+- Commercial: 660
+- Professional: 595
+- Virtual assets: 9
+- E-commerce: 1
+- Event management: 1
+- Family office (multi-family): 1
+- Family office (single family): 1
+- General trading: 1
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The visa quota costs AED 2,000 per visa, up to six: co-working of 5 hours a year gives 2 visas, a private office 6; leased space gives one visa per 7.4 sq m.
+
+### Regulator approvals
+In the DWTC catalogue, 464 business activities require regulator approval before the licence and 254 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Pharmacy: DHA (Dubai Health Authority), before the licence
+- Women Club: DSC (Dubai Sports Council), before the licence
+- Books Trading: NMA (National Media Authority), before the licence
+- Cinema: SIRA (Security Industry Regulatory Agency), after the licence
+- Roastery: DM (Dubai Municipality), after the licence
+- Birds Trading: MOCCAE (Ministry of Climate Change and Environment), after the licence
+
+- Minimum capital is AED 1,000; an investor visa needs AED 50,000 per partner.
+- DWTC does not sponsor dependants: the employee sponsors the family through GDRFA.
+- DET-licensed companies need a permit to operate in DWTC, AED 2,000 a year.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 14,020 | 14,020 | 14,020 |
+| Office or workspace | 525 | 525 | 525 |
+| Establishment card and e-channel | — | 2,300 | 2,300 |
+| Visa: quota, entry, processing | — | 5,000 | 10,000 |
+| Medical test and Emirates ID | — | 354 | 708 |
+| Minimum medical insurance | — | 500 | 1,000 |
+| First year, total | from 14,545 | from 22,699 | from 28,553 |
+| Renewal per year | from 12,545 | from 17,345 | from 19,845 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in Expo City Dubai
+URL: https://incorpium.com/en/zones/expo-city-dubai/
+
+Expo City Dubai Free Zone is run by the Expo City Dubai Authority, separately from Dubai South. Registration is AED 5,000 and the licence AED 10,000 to 30,000 a year; a licence is issued only with a lease in Expo City.
+
+- Emirate: Dubai
+- Type: Free zone
+- Company form: FZ-LLC
+- Business activities in the catalogue: 2,528 (checked 2026-10-22)
+- Activities with a regulator's approval before the licence: 1,658; after the licence: 467
+
+### Who it suits
+- Companies that need an office or a shop in Expo City
+- Holdings, logistics and e-commerce
+- Freelancers with a permit for more than 100 professions
+
+### Licence types
+- Service licence: 1,355
+- Industrial licence: 537
+- Commercial licence: 456
+- Freelance permit: 99
+- Logistics licence: 68
+- Holding licence: 13
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the Expo City Dubai catalogue, 1658 business activities require regulator approval before the licence and 467 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Circus: DM (Dubai Municipality), before the licence
+- Carpentry: MoIAT (Ministry of Industry and Advanced Technology), before the licence
+- Goldsmith: DECCA (Dubai Environment and Climate Change Authority), before the licence
+- Cinema: SIRA (Security Industry Regulatory Agency), after the licence
+- Zoo Park: MOCCAE (Ministry of Climate Change and Environment), after the licence
+- Helicopter Rental: GCAA (General Civil Aviation Authority), after the licence
+
+- Food and beverage, shisha and alcohol are restricted activities on a separate ECDA list.
+- The package sets the employee allocation; extra allocation is AED 2,500 per employee.
+- The Expo Multi package starts at AED 38,020 for 3 years.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 12,520 | 17,570 | 17,570 |
+| Visa: quota, entry, processing | — | 3,220 | 6,440 |
+| Minimum medical insurance | — | 500 | 1,000 |
+| First year, total | from 12,520 | from 21,290 | from 25,010 |
+| Renewal per year | from 12,520 | from 18,070 | from 18,570 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in Dubai Humanitarian (IHC)
+URL: https://incorpium.com/en/zones/dubai-humanitarian/
+
+Dubai Humanitarian (International Humanitarian City) is a zone only for humanitarian organisations and companies whose business is humanitarian-related. Licences are issued for 2 years: AED 17,000 for a commercial company and AED 10,000 for a non-profit organisation.
+
+- Emirate: Dubai
+- Type: Free zone
+- Company form: FZ-LLC / branch
+- Business activities in the catalogue: 55 (checked 2026-10-20)
+- Activities with a regulator's approval before the licence: 16; after the licence: 10
+
+### Who it suits
+- Branches of international and non-profit organisations and UN agencies
+- Suppliers and logistics for humanitarian projects
+- Companies with references from UN agencies or NGOs
+
+### Licence types
+- Humanitarian and commercial: 36
+- Commercial: 18
+- Humanitarian: 1
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the Dubai Humanitarian catalogue, 16 business activities require regulator approval before the licence and 10 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Car rental services: RTA (Roads and Transport Authority), before the licence
+- Auditing of Accounts: MoET (Ministry of Economy and Tourism), before the licence
+- Legal Consultancy: LAD (Government of Dubai Legal Affairs Department), before the licence
+- Pharmacy services: SIRA (Security Industry Regulatory Agency), after the licence
+- Cafeteria services: DM (Dubai Municipality), after the licence
+- Land Transport Agent: MoEI (Ministry of Energy and Infrastructure), after the licence
+
+- A lease in the zone is mandatory: offices at AED 807 per sq m for commercial companies and AED 482 for humanitarian ones, plus AED 96 utilities.
+- The office package includes 2 visas.
+- A registration committee reviews the application in two stages.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 32,064 | 32,064 | 32,064 |
+| Visa: quota, entry, processing | — | 3,000 | 6,000 |
+| Medical test and Emirates ID | — | 676 | 1,353 |
+| Minimum medical insurance | — | 500 | 1,000 |
+| First year, total | from 32,064 | from 36,240 | from 40,417 |
+| Renewal per year | from 32,064 | from 32,564 | from 33,064 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Opening a company on the Dubai mainland
+URL: https://incorpium.com/en/zones/dubai-mainland/
+
+The Dubai mainland means a licence from the Department of Economy and Tourism (DET). With it you can work across Dubai and with government clients, without the “inside the zone only” restriction. The licence, immigration and MOHRE are three separate registrations.
+
+- Emirate: Dubai
+- Type: Mainland
+- Company form: LLC
+- Business activities in the catalogue: 2,023 (checked 2026-10-13)
+- Activities with a regulator's approval before the licence: 1,204; after the licence: 809
+
+### Who it suits
+- Retail shops, restaurants and cafés
+- Construction, renovation and manufacturing
+- Companies that serve clients across Dubai and government clients
+- Professional services with a DET licence
+
+### Licence types
+- Professional: 1,127
+- Commercial: 516
+- Industrial: 380
+DET licences are professional, commercial or industrial. Foreign ownership restrictions are checked in the DET catalogue for each business activity.
+
+### Steps and timelines
+1. Legal form and activities. LLC, sole establishment or branch; check of DET codes and regulators.
+2. Name and initial approval. The name is reserved first, because the Ejari is issued in that name. DET initial approval includes a security check of the owners.
+3. Approvals before the licence. Municipality, health, police, civil defence and others, if the business activity requires them.
+4. Premises and Ejari. A business centre office is enough to start; a restaurant, shop, warehouse or factory needs real premises.
+5. MOA. Signing the memorandum; if the client is not in the UAE, with an online notary.
+6. Licence. Payment of the DET voucher and issue of the licence.
+7. Immigration and MOHRE. Establishment card and a file with the labour ministry, then visas.
+
+The timeline depends on approvals and premises. Name and initial approval usually take 1 working day; regulator approvals take from 1 to 30 working days. The consultant names the timelines for your business activity.
+
+### Do I need to come to the UAE?
+The memorandum can be signed with an online notary if you are not in the UAE. For the visa you need to come: medical test and biometrics.
+
+### Documents
+- Passport, and the visa and Emirates ID of the shareholder and manager, if any
+- Photo
+- For a corporate shareholder: articles and certificate of incorporation, legalised and translated into Arabic
+- For regulated activities: diplomas and proof of experience
+
+### Visas
+Employees need a MOHRE work permit; a shareholder gets a partner or investor visa. The employment contract is registered with MOHRE, and salaries are paid through WPS. The number of visas depends on the premises.
+
+### Regulator approvals
+In the Dubai mainland catalogue, 1204 business activities require regulator approval before the licence and 809 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Plumbing & Sanitary Contracting: DM (Dubai Municipality), before the licence
+- Snack Food Trading: DECCA (Dubai Environment and Climate Change Authority), before the licence
+- Medical, Surgical Articles & Requisites Trading: DHA (Dubai Health Authority), before the licence
+- Ladies Wears Tailoring & Embroidery: MoIAT (Ministry of Industry and Advanced Technology), after the licence
+- Imitation Jewellery Trading: SIRA (Security Industry Regulatory Agency), after the licence
+- Marketing Management: NMA (National Media Authority), after the licence
+
+- Advertising and signage need separate permits.
+- Renewal is often combined with changes: change of name, memorandum or shareholders.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 18,381 | 18,381 | 18,381 |
+| Office or workspace | 4,725 | 4,725 | 4,725 |
+| Establishment card and e-channel | — | 580 | 580 |
+| Visa: quota, entry, processing | — | 3,063 | 5,411 |
+| Medical test and Emirates ID | — | 1,136 | 2,272 |
+| Minimum medical insurance | — | 500 | 1,000 |
+| First year, total | from 23,106 | from 28,385 | from 32,369 |
+| Renewal per year | from 17,000 | from 17,500 | from 18,000 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in ADGM
+URL: https://incorpium.com/en/zones/adgm/
+
+ADGM (Abu Dhabi Global Market) is Abu Dhabi's international financial centre on Al Maryah and Al Reem islands, with English common law and its own courts. A non-financial Category B company pays USD 5,500 in the first year and USD 5,000 to renew; financial firms also need an FSRA permission.
+
+- Emirate: Abu Dhabi
+- Type: Free zone
+- Company form: Ltd
+- Business activities in the catalogue: 1,848 (checked 2026-11-11)
+- Activities with a regulator's approval before the licence: 160; after the licence: 324
+
+### Who it suits
+- Financial firms with an FSRA permission
+- Holdings and SPVs
+- Tech start-ups with a Tech Start Up licence and a Hub71 letter
+
+### Licence types
+- Non-financial (Category B): 1,384
+- Retail (Category C): 418
+- Financial (Category A): 46
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+The Registrar aims at about 10 business days for a complete application; financial firms first need FSRA in-principle approval, which takes months.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+Visa quota: a business-centre desk gives 2 visas, leased premises one visa per 8 sq m (shops and restaurants 6 sq m). Visas are filed on ACCESSADGM: first the establishment card, then the visa in about 7 business days.
+
+### Regulator approvals
+In the ADGM catalogue, 160 business activities require regulator approval before the licence and 324 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Managing Assets: FSRA (Financial Services Regulatory Authority (ADGM)), before the licence
+- Missiles Trade: MoD Licensing Authority (Ministry of Defence: Licensing Authority (National Platform for Licensing and Permitting Defense Companies, DISL)), before the licence
+- Short Messages Services: TDRA (Telecommunications and Digital Government Regulatory Authority), before the licence
+- Grocery: ADAFSA (Abu Dhabi Agriculture and Food Safety Authority), after the licence
+- Cinema: NMA (National Media Authority), after the licence
+- Birds Zoo: MOCCAE (Ministry of Climate Change and Environment), after the licence
+
+- A registered lease in ADGM is required: an office or a business-centre desk; there is no flexi-desk as in IFZA.
+- Every year: a confirmation statement (USD 100) and the data protection renewal (USD 300).
+- An SPV licence is USD 900 a year, with no office, through a registered service provider.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 21,300 | 21,300 | 21,300 |
+| Office or workspace | 13,800 | 13,800 | 13,800 |
+| Establishment card and e-channel | — | 5,325 | 5,325 |
+| Visa: quota, entry, processing | — | 3,237 | 6,475 |
+| Medical test and Emirates ID | — | 604 | 1,208 |
+| Minimum medical insurance | — | 600 | 1,200 |
+| First year, total | from 35,100 | from 44,866 | from 49,308 |
+| Renewal per year | from 33,632 | from 35,854 | from 36,454 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in KEZAD
+URL: https://incorpium.com/en/zones/kezad/
+
+KEZAD (Khalifa Economic Zones Abu Dhabi, AD Ports Group) is Abu Dhabi's industrial, logistics and trading zone. Start-up packages with a quota of 1 to 4 visas cost AED 9,450 to 14,550 a year including VAT; a new licence is AED 0 and the renewal after two years AED 5,000.
+
+- Emirate: Abu Dhabi
+- Type: Free zone
+- Company form: Ltd
+- Business activities in the catalogue: 828 (checked 2026-11-13)
+- Activities with a regulator's approval before the licence: 38; after the licence: 465
+
+### Who it suits
+- Manufacturing and warehousing
+- Logistics and trading
+- Start-ups with a workstation package and a visa quota
+
+### Licence types
+- Industrial: 391
+- Trading: 317
+- Service: 120
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the KEZAD catalogue, 38 business activities require regulator approval before the licence and 465 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Wholesale of Medical Gas Trading: EDE (Emirates Drug Establishment), before the licence
+- Wholesale of Veterinary Pharmacy: MOCCAE (Ministry of Climate Change and Environment), before the licence
+- Communications Engineering Consultancy: TDRA (Telecommunications and Digital Government Regulatory Authority), before the licence
+- Flour Mills: MoIAT (Ministry of Industry and Advanced Technology), after the licence
+- Ports Engineering Services: DMT (Department of Municipalities and Transport (Abu Dhabi)), after the licence
+- Fish and Seafood Canning: ADAFSA (Abu Dhabi Agriculture and Food Safety Authority), after the licence
+
+- Warehouses from 300 sq m at AED 550-600 per sq m a year (2025); land at AED 32-45 per sq m plus AED 3 maintenance.
+- The renewal application is due at least 3 months before the licence expires.
+- There are no fixed late-renewal fines: KEZAD decides case by case.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 9,450 | 9,450 | 11,150 |
+| Establishment card and e-channel | — | 2,286 | 2,286 |
+| Visa: quota, entry, processing | — | 3,398 | 6,796 |
+| Medical test and Emirates ID | — | 975 | 1,950 |
+| Minimum medical insurance | — | 600 | 1,200 |
+| First year, total | from 9,450 | from 16,709 | from 23,382 |
+| Renewal per year | from 5,000 | from 5,600 | from 6,200 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in Masdar City Free Zone
+URL: https://incorpium.com/en/zones/masdar-city-free-zone/
+
+Masdar City Free Zone is Abu Dhabi's free zone for life sciences, AI, smart mobility, energy, agri-tech and space. Packages run from AED 7,000 a year without a visa to AED 27,000 with a 3-visa quota, plus 5% VAT; audited accounts are mandatory.
+
+- Emirate: Abu Dhabi
+- Type: Free zone
+- Company form: FZ-LLC (Limited)
+- Business activities in the catalogue: 924 (checked 2026-10-28)
+- Activities with a regulator's approval before the licence: 174; after the licence: 266
+
+### Who it suits
+- AI, energy and smart mobility
+- Life sciences with DoH approval
+- Space with UAE Space Agency approval
+
+### Licence types
+- General: 674
+- Special: 140
+- Retail: 110
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the Masdar City catalogue, 174 business activities require regulator approval before the licence and 266 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Pharmacy: DoH (Department of Health - Abu Dhabi), before the licence
+- Space Consulting: UAE Space Agency (UAE Space Agency), before the licence
+- Telephone Accessories: TDRA (Telecommunications and Digital Government Regulatory Authority), before the licence
+- Consultancy: DMT (Department of Municipalities and Transport (Abu Dhabi)), after the licence
+- Meters: MoIAT (Ministry of Industry and Advanced Technology), after the licence
+- Sales Training: ACTVET (Abu Dhabi Centre for Technical and Vocational Education and Training), after the licence
+
+- An office solution is required and sets the visa eligibility: virtual desk AED 6,000 a year, flexi desk AED 10,000.
+- A 2-year visa is AED 3,050 plus AED 350 medical and AED 450 Emirates ID.
+- The renewal application is due at least 3 months before the licence expires.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 7,350 | 18,375 | 12,600 |
+| Establishment card and e-channel | — | — | 4,200 |
+| Visa: quota, entry, processing | — | — | 6,100 |
+| Medical test and Emirates ID | — | — | 1,600 |
+| Minimum medical insurance | — | 600 | 1,200 |
+| First year, total | from 7,350 | from 18,975 | from 25,700 |
+| Renewal per year | not published | not published | not published |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in twofour54
+URL: https://incorpium.com/en/zones/twofour54/
+
+twofour54 (Creative Zone Abu Dhabi, Yas Creative Hub) is a zone only for media, gaming and entertainment, licensed by the Creative Media Authority. The licence (AED 15,000 for 5 activities) and registration (AED 3,500) are waived for the first two years and the first renewal.
+
+- Emirate: Abu Dhabi
+- Type: Free zone
+- Company form: FZ-LLC
+- Business activities in the catalogue: 189 (checked 2026-10-20)
+- Activities with a regulator's approval before the licence: 0; after the licence: 25
+
+### Who it suits
+- Content production, advertising and PR
+- Gaming and e-sports
+- Media freelancers with a licence and a visa
+
+### Licence types
+- Freelancer: 119
+- Business: 70
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+The licence takes about 14 working days after the online application.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the twofour54 catalogue, 0 business activities require regulator approval before the licence and 25 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Animator: NMA (National Media Authority), after the licence
+- Media Research Services: DMT (Department of Municipalities and Transport (Abu Dhabi)), after the licence
+
+- An office in the zone comes with the licence: Co-Lab, Co-Create and other formats at Yas Creative Hub.
+- Visas, the establishment card, the medical test and Emirates ID are handled by tawasol.
+- Changes to the licence, manager and shareholders are notified within 10 business days; a new shareholder needs CMA approval.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Office or workspace | 21,000 | 21,000 | 21,000 |
+| Establishment card and e-channel | — | 3,680 | 3,680 |
+| Visa: quota, entry, processing | — | 2,960 | 5,430 |
+| Medical test and Emirates ID | — | 940 | 1,880 |
+| Minimum medical insurance | — | 600 | 1,200 |
+| First year, total | from 21,000 | from 29,180 | from 33,190 |
+| Renewal per year | from 32,510 | from 35,490 | from 36,090 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in ADAFZ
+URL: https://incorpium.com/en/zones/adafz/
+
+Abu Dhabi Airports Free Zone (ADAFZ) operates at Zayed International, Al Bateen and Tahnoun airports. Packages run from AED 6,000 a year without a visa to AED 16,000 with a 2-visa quota; activities follow the ADDED list.
+
+- Emirate: Abu Dhabi
+- Type: Free zone
+- Company form: LLC
+- Business activities in the catalogue: 0 (checked 2026-11-11)
+- Activities with a regulator's approval before the licence: 0; after the licence: 0
+
+### Who it suits
+- Trading and light manufacturing at the airport
+- Service companies with a smart or flexi desk package
+- Companies that want an ADDED dual licence for the Abu Dhabi mainland
+
+### Licence types
+The base has no ADAFZ catalogue yet: the zone follows the ADDED activity list. A trading licence covers up to 5 trading activities; general trading needs special approval.
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Registration and licensing usually take 14 to 21 business days; for packages the documents are reviewed in 48 hours.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the ADAFZ catalogue, 0 business activities require regulator approval before the licence and 0 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+
+- A licence comes only with a leased facility: smart desk, flexi desk, office, warehouse, hangar or land; one licence per facility.
+- Visa quota: one visa per 8 sq m of office or 16 sq m of warehouse.
+- External approvals, where needed, come before the licence.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 6,000 | 12,000 | 8,000 |
+| Establishment card and e-channel | — | — | 3,500 |
+| Visa: quota, entry, processing | — | — | 3,000 |
+| Medical test and Emirates ID | — | 604 | 1,208 |
+| Minimum medical insurance | — | 600 | 1,200 |
+| First year, total | from 6,000 | from 13,204 | from 16,908 |
+| Renewal per year | from 6,000 | from 12,600 | from 10,700 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Setting up an industrial company in ICAD
+URL: https://incorpium.com/en/zones/icad/
+
+ICAD (Industrial City of Abu Dhabi, Mussafah) is Abu Dhabi's industrial city, not a free zone: companies take an ADDED industrial or commercial licence and lease land from KEZAD at AED 32-38 per sq m a year plus AED 3 maintenance.
+
+- Emirate: Abu Dhabi
+- Type: Mainland
+- Company form: LLC
+- Business activities in the catalogue: 984 (checked 2026-11-11)
+- Activities with a regulator's approval before the licence: 50; after the licence: 935
+
+### Who it suits
+- Manufacturing on your own plot
+- Industrial projects that need MoIAT customs exemptions
+- Warehousing and logistics on KEZAD land
+
+### Licence types
+- Industrial: 967
+- Agriculture: 13
+- Services: 2
+- Craft: 1
+- Trading: 1
+
+### Steps and timelines
+1. Legal form and activities. LLC, sole establishment or branch; external approvals.
+2. Name and initial approval. Name reservation and security check of the owners.
+3. Approvals before the licence. If the business activity requires them.
+4. Premises. A registered lease agreement.
+5. MOA and licence. Signing the MOA and issue of the licence.
+6. Immigration and MOHRE. Establishment card, a file with the labour ministry (MOHRE), visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+Visas are federal, as on the mainland: ICP establishment card, MOHRE work permits, residence visa and Emirates ID, a medical test in Abu Dhabi and health insurance.
+
+### Regulator approvals
+In the ICAD catalogue, 50 business activities require regulator approval before the licence and 935 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Military Container Industry: MoD Licensing Authority (Ministry of Defence: Licensing Authority (National Platform for Licensing and Permitting Defense Companies, DISL)), before the licence
+- Pacemakers Manufacturing: EDE (Emirates Drug Establishment), before the licence
+- Blending of Biofuels.: DoE (Department of Energy (Abu Dhabi)), before the licence
+- Wood Drying: MoIAT (Ministry of Industry and Advanced Technology), after the licence
+- Vegetables Milling: ADAFSA (Abu Dhabi Agriculture and Food Safety Authority), after the licence
+- Posters Printing: NMA (National Media Authority), after the licence
+
+- The Industrial Leader (Rowad) licence is issued instantly, with no documents or lease, and is valid for up to 3 years before construction.
+- The construction stage needs a Tawtheeq plot lease, the production stage a completion or Civil Defence certificate.
+- The MoIAT registry (free) and production licence (inspection AED 100, renewal AED 500) give customs exemptions on machinery and raw materials.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 6,890 | 6,890 | 6,890 |
+| Establishment card and e-channel | — | 2,000 | 2,000 |
+| Visa: quota, entry, processing | — | 1,650 | 3,300 |
+| Medical test and Emirates ID | — | 450 | 900 |
+| Minimum medical insurance | — | 600 | 1,200 |
+| First year, total | from 6,890 | from 11,590 | from 14,290 |
+| Renewal per year | from 2,560 | from 4,160 | from 4,760 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation on the Abu Dhabi mainland
+URL: https://incorpium.com/en/zones/abu-dhabi-mainland/
+
+The Abu Dhabi mainland licenses companies through ADDED and ADRA on the TAMM portal. Government fees for a new LLC with six activities are AED 6,825 without regulators' fees; a sole establishment or branch pays AED 2,825.
+
+- Emirate: Abu Dhabi
+- Type: Mainland
+- Company form: LLC
+- Business activities in the catalogue: 4,152 (checked 2026-10-19)
+- Activities with a regulator's approval before the licence: 1,456; after the licence: 1,294
+
+### Who it suits
+- Companies working in the Abu Dhabi market
+- Trading from home with a Tajer Abu Dhabi licence
+- Qualified freelancers with a Freelancer licence
+
+### Licence types
+- Trading: 1,061
+- Services: 1,055
+- Industrial: 967
+- Other: 352
+- Craft: 195
+- Contracting: 168
+- Agriculture: 139
+- Professional: 106
+
+### Steps and timelines
+1. Legal form and activities. LLC, sole establishment or branch; external approvals.
+2. Name and initial approval. Name reservation and security check of the owners.
+3. Approvals before the licence. If the business activity requires them.
+4. Premises. A registered lease agreement.
+5. MOA and licence. Signing the MOA and issue of the licence.
+6. Immigration and MOHRE. Establishment card, a file with the labour ministry (MOHRE), visas.
+
+A licence without external approvals takes 24 hours per the ADRA FAQ and 5 working days per the TAMM service card.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+Visas are federal: ICP establishment card, e-channel, MOHRE work permit, entry or change of status, residence visa and Emirates ID; the medical test is at a DoH centre in Abu Dhabi.
+
+### Regulator approvals
+In the Abu Dhabi mainland catalogue, 1456 business activities require regulator approval before the licence and 1294 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Garden: ADAFSA (Abu Dhabi Agriculture and Food Safety Authority), before the licence
+- Birds Zoo: DMT (Department of Municipalities and Transport (Abu Dhabi)), before the licence
+- Cinema: NMA (National Media Authority), before the licence
+- Wood Drying: MoIAT (Ministry of Industry and Advanced Technology), after the licence
+- Music Training: ACTVET (Abu Dhabi Centre for Technical and Vocational Education and Training), after the licence
+- Cows Raising: MOCCAE (Ministry of Climate Change and Environment), after the licence
+
+- 1,174 activities can start without a lease for the first year; the lease is needed by the first renewal.
+- Most activities allow 100% foreign ownership of an LLC.
+- Renewing a commercial LLC costs about AED 2,560 a year plus regulators' fees and the lease.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 6,890 | 6,890 | 6,890 |
+| Establishment card and e-channel | — | 2,000 | 2,000 |
+| Visa: quota, entry, processing | — | 1,650 | 3,300 |
+| Medical test and Emirates ID | — | 450 | 900 |
+| Minimum medical insurance | — | 600 | 1,200 |
+| First year, total | from 6,890 | from 11,590 | from 14,290 |
+| Renewal per year | from 2,610 | from 4,210 | from 4,810 |
 
 The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
 
@@ -619,7 +1704,7 @@ In the SHAMS catalogue, 192 business activities require regulator approval befor
 - After registration the company keeps a UBO register with SHAMS and has an annual audit.
 - Social media advertising requires a separate permit from the National Media Authority.
 
-### Approximate zone and government fees (AED, as of 2026-11-20, without Incorpium services)
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
 | | No visa | 1 visa | 2 visas |
 |---|---|---|---|
 | Licence and registration | 6,885 | 8,485 | 10,085 |
@@ -694,7 +1779,7 @@ In the SPC Free Zone catalogue, 195 business activities require regulator approv
 - A surcharge applies to the sixth and each further group of activities.
 - For regulated activities the authority's fee is paid separately.
 
-### Approximate zone and government fees (AED, as of 2026-11-20, without Incorpium services)
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
 | | No visa | 1 visa | 2 visas |
 |---|---|---|---|
 | Licence and registration | 6,885 | 6,885 | 6,885 |
@@ -704,6 +1789,342 @@ In the SPC Free Zone catalogue, 195 business activities require regulator approv
 | Minimum medical insurance | — | 320 | 640 |
 | First year, total | from 6,885 | from 16,144 | from 22,483 |
 | Renewal per year | from 6,885 | from 8,805 | from 10,725 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in SAIF Zone
+URL: https://incorpium.com/en/zones/saif-zone/
+
+SAIF Zone (Sharjah Airport International Free Zone) is a free zone at Sharjah airport for warehousing, manufacturing and logistics. The licence is AED 7,500, 10,000 or 15,000 a year depending on the number of activities; minimum capital for an FZE or FZC is AED 150,000.
+
+- Emirate: Sharjah
+- Type: Free zone
+- Company form: FZE / FZC
+- Business activities in the catalogue: 0 (checked 2026-11-11)
+- Activities with a regulator's approval before the licence: 0; after the licence: 0
+
+### Who it suits
+- Warehousing and logistics
+- Manufacturing with the approval of the SAIF Health and Environment department
+- Trading with an office or warehouse in the zone
+
+### Licence types
+SAIF publishes no activity list: activities are named on the licence application. A trade licence covers up to 3 similar product lines; there are also service and industrial licences.
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the SAIF Zone catalogue, 0 business activities require regulator approval before the licence and 0 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+
+- All facilities are leased and the rent is paid yearly; offices include a visa quota.
+- An FZE or FZC cannot open a branch outside the zone; a branch company can, with the zone's NOC.
+- Residence visas run 3 years for investors and 2 years for employees.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 10,800 | 10,800 | 10,800 |
+| Visa: quota, entry, processing | — | 3,245 | 6,490 |
+| Medical test and Emirates ID | — | 1,125 | 2,250 |
+| Minimum medical insurance | — | 320 | 640 |
+| First year, total | from 10,800 | from 15,490 | from 20,180 |
+| Renewal per year | from 13,350 | from 13,670 | from 13,990 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in Hamriyah Free Zone
+URL: https://incorpium.com/en/zones/hamriyah-free-zone/
+
+Hamriyah Free Zone (HFZA) is Sharjah's port and industrial free zone. The Start-up package without an office and with one visa is AED 11,000; packages with a 10 sq m office start at AED 17,000 (HFZA price sheets of November 2026).
+
+- Emirate: Sharjah
+- Type: Free zone
+- Company form: FZE / FZC
+- Business activities in the catalogue: 1,085 (checked 2026-11-12)
+- Activities with a regulator's approval before the licence: 81; after the licence: 579
+
+### Who it suits
+- Manufacturing with a warehouse or plot
+- Marine business with a Sharjah Seaport Authority NOC
+- Trading and e-commerce
+
+### Licence types
+- Industrial: 609
+- Commercial: 357
+- Services: 108
+- Industrial (on hold): 11
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the Hamriyah Free Zone catalogue, 81 business activities require regulator approval before the licence and 579 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Logistics: SPCFZA (Sharjah Ports, Customs and Free Zones Authority), before the licence
+- Soap & Hair Care Products: SHA (Sharjah Health Authority), before the licence
+- Veterinary Pharmacy Trading: EDE (Emirates Drug Establishment), before the licence
+- Labeling: MoIAT (Ministry of Industry and Advanced Technology), after the licence
+- Internet Services: NMA (National Media Authority), after the licence
+- Animal & Birds Feed: MOCCAE (Ministry of Climate Change and Environment), after the licence
+
+- Pre-built warehouses from 200 to 600 sq m; land from 2,500 sq m on a renewable 25-year lease.
+- The licence is issued within an hour once the documents are complete.
+- HFZA publishes no activity list of its own: activities are written on the application.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 11,260 | 11,260 | 17,260 |
+| Establishment card and e-channel | — | 5,185 | 5,185 |
+| Visa: quota, entry, processing | — | 3,800 | 7,600 |
+| Minimum medical insurance | — | 320 | 640 |
+| First year, total | from 11,260 | from 20,565 | from 30,685 |
+| Renewal per year | from 11,260 | from 13,690 | from 20,010 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in SRTI Park
+URL: https://incorpium.com/en/zones/srtip/
+
+SRTI Park (Sharjah Research, Technology and Innovation Park) is Sharjah's technology free zone at University City. Packages include 5 activities and up to 5 shareholders; a dual free zone and mainland licence is available.
+
+- Emirate: Sharjah
+- Type: Free zone
+- Company form: FZE / FZC
+- Business activities in the catalogue: 1,155 (checked 2026-10-20)
+- Activities with a regulator's approval before the licence: 191; after the licence: 12
+
+### Who it suits
+- Technology and research companies
+- Start-ups with a co-working desk
+- Companies that need a dual licence
+
+### Licence types
+- Commercial: 760
+- Services: 377
+- Commercial and e-commerce: 8
+- Industrial: 8
+- Services and e-commerce: 2
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the SRTIP catalogue, 191 business activities require regulator approval before the licence and 12 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Advertisement: NMA (National Media Authority), before the licence
+- Air Cargo Agent: SDCA (Sharjah Department of Civil Aviation), before the licence
+- Seeds Trading: MOCCAE (Ministry of Climate Change and Environment), before the licence
+- Helicopter Rental: GCAA (General Civil Aviation Authority), after the licence
+
+- The visa quota depends on the facility: hi-tech office 4, Maktabi 5, an 18-32 sq m office 10, an Ecosystem office of 50-80 sq m 15.
+- With complete documents, licence, registration and move-in take about 5 working days.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 3,999 | 10,990 | 14,695 |
+| Medical test and Emirates ID | — | 250 | 500 |
+| Minimum medical insurance | — | 320 | 640 |
+| First year, total | from 3,999 | from 11,560 | from 15,835 |
+| Renewal per year | from 5,510 | from 14,310 | from 18,435 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in Sharjah Healthcare City
+URL: https://incorpium.com/en/zones/sharjah-healthcare-city/
+
+Sharjah Healthcare City (SHCC) is Sharjah's medical free zone under the Sharjah Health Authority. Registration is AED 5,000, a facility licence AED 12,000 plus an operating permit from AED 3,000 a year; hospitals pay AED 20,000 to 50,000.
+
+- Emirate: Sharjah
+- Type: Free zone
+- Company form: FZC
+- Business activities in the catalogue: 74 (checked 2026-11-11)
+- Activities with a regulator's approval before the licence: 60; after the licence: 0
+
+### Who it suits
+- Clinics, pharmacies and diagnostic centres
+- Hospitals and rehabilitation
+- Non-medical companies with up to 7 related activities
+
+### Licence types
+- Other activity: 13
+- Rehabilitation: 10
+- Clinic: 8
+- Pharmacy: 5
+- Diagnostic centre: 4
+- Hospital: 4
+- Long-term home care: 4
+- Centre: 3
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the Sharjah Healthcare City catalogue, 60 business activities require regulator approval before the licence and 0 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- IVF Center: SHA (Sharjah Health Authority), before the licence
+- General Clinic: Sharjah Civil Defence (Sharjah Civil Defence Authority), before the licence
+- University - Branch: SPEA (Sharjah Private Education Authority), before the licence
+
+- Three documents are needed: the company licence, the facility's yearly operating permit and a professional licence for each doctor, nurse and therapist.
+- Before a facility opens: design approval and a final inspection.
+- Owner visas run 3 years, employee visas 2 years.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 10,900 | 10,900 | 10,900 |
+| Office or workspace | 7,000 | 7,000 | 7,000 |
+| Establishment card and e-channel | — | 1,400 | 1,400 |
+| Visa: quota, entry, processing | — | 3,227 | 6,454 |
+| Medical test and Emirates ID | — | 250 | 500 |
+| Minimum medical insurance | — | 320 | 640 |
+| First year, total | from 17,900 | from 23,097 | from 26,894 |
+| Renewal per year | from 12,000 | from 12,320 | from 12,640 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation on the Sharjah mainland
+URL: https://incorpium.com/en/zones/sharjah-mainland/
+
+The Sharjah mainland is licensed by the Sharjah Economic Development Department (SEDD). The SEDD fee is 13% of the yearly rent for foreign partners (at least AED 2,200 for an LLC), plus the Chamber and 5% lease attestation. The instant licence costs AED 5,000 plus AED 500 to the Chamber, with no office in the first year.
+
+- Emirate: Sharjah
+- Type: Mainland
+- Company form: LLC
+- Business activities in the catalogue: 3,561 (checked 2026-10-20)
+- Activities with a regulator's approval before the licence: 3,369; after the licence: 65
+
+### Who it suits
+- Companies working in the Sharjah market
+- Office activities without approvals on an instant licence
+- Companies that need a shop or warehouse in Sharjah
+
+### Licence types
+- Needs an approving body: 2,204
+- No external approval: 942
+- Instant licence allowed: 415
+
+### Steps and timelines
+1. Legal form and activities. LLC, sole establishment or branch; external approvals.
+2. Name and initial approval. Name reservation and security check of the owners.
+3. Approvals before the licence. If the business activity requires them.
+4. Premises. A registered lease agreement.
+5. MOA and licence. Signing the MOA and issue of the licence.
+6. Immigration and MOHRE. Establishment card, a file with the labour ministry (MOHRE), visas.
+
+SEDD issues the licence in one working day once the file is complete; with approvals the set-up takes 5 to 7 working days.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the Sharjah mainland catalogue, 3369 business activities require regulator approval before the licence and 65 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Resort: Sharjah Civil Defence (Sharjah Civil Defence Authority), before the licence
+- Grocery: Sharjah Municipality (Sharjah City Municipality), before the licence
+- Flour Mills: MoIAT (Ministry of Industry and Advanced Technology), before the licence
+- Birds Zoo: MOCCAE (Ministry of Climate Change and Environment), after the licence
+- UAS leasing: GCAA (General Civil Aviation Authority), after the licence
+- Home of Handicapped: Ministry of Family (Ministry of Family), after the licence
+
+- 2,214 of 3,561 SEDD activities need an approving body.
+- The municipality attests the lease at 5% of the yearly rent, at least AED 500; the lease must run at least 3 more months.
+- An instant licence needs premises from year two.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 5,500 | 5,500 | 5,500 |
+| Establishment card and e-channel | — | 2,200 | 2,200 |
+| Visa: quota, entry, processing | — | 1,750 | 3,500 |
+| Medical test and Emirates ID | — | 604 | 1,208 |
+| Minimum medical insurance | — | 320 | 640 |
+| First year, total | from 5,500 | from 10,374 | from 13,048 |
+| Renewal per year | from 20,200 | from 21,720 | from 22,040 |
 
 The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
 
@@ -801,7 +2222,7 @@ An accountant prepares the statements for the financial year, a RAKEZ-approved a
 #### Can I open an offshore company in RAKEZ?
 Offshore companies in Ras Al Khaimah are registered not by RAKEZ but by RAK ICC, the registry of international business companies (IBC). IBC registration is 3,250 AED and renewal 3,950 AED a year, only through a registered agent. An IBC has no visas and no office; to work in the UAE you need a free zone company, for example in RAKEZ.
 
-### Approximate zone and government fees (AED, as of 2026-11-20, without Incorpium services)
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
 | | No visa | 1 visa | 2 visas |
 |---|---|---|---|
 | Licence and registration | 6,000 | 12,000 | 14,000 |
@@ -809,6 +2230,262 @@ Offshore companies in Ras Al Khaimah are registered not by RAKEZ but by RAK ICC,
 | Minimum medical insurance | — | 320 | 640 |
 | First year, total | from 6,000 | from 12,320 | from 18,640 |
 | Renewal per year | not published | not published | from 18,640 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in Innovation City (RAK DAO)
+URL: https://incorpium.com/en/zones/rak-dao/
+
+Innovation City (formerly RAK Digital Assets Oasis) is Ras Al Khaimah's technology free zone for AI, Web3, gaming, DAOs and virtual asset service providers. The Idea package is AED 6,600 without a visa; Seed, Startup and Growth cost AED 13,200 to 22,550 with one visa, and renew at the same price.
+
+- Emirate: Ras Al Khaimah
+- Type: Free zone
+- Company form: Ltd / CLS
+- Business activities in the catalogue: 1,396 (checked 2026-10-28)
+- Activities with a regulator's approval before the licence: 346; after the licence: 144
+
+### Who it suits
+- AI, Web3 and blockchain
+- Game studios (gambling is not licensed)
+- DAOs and virtual asset service providers
+
+### Licence types
+- Standard (any activities): 860
+- Custom: 417
+- Premium: 69
+- Standard or custom: 36
+- DAO: 14
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the Innovation City (RAK DAO) catalogue, 346 business activities require regulator approval before the licence and 144 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Buildings Maintenance: RAK Municipality (Ras Al Khaimah Municipality Department), before the licence
+- Exporting: Civil Defence (Civil Defence Authority (NCEMA)), before the licence
+- Sales Training: RAK DOK (Department of Knowledge - Ras Al Khaimah), before the licence
+- Importing: RAK Police (Ras Al Khaimah Police General Headquarters), after the licence
+- Cinema: NMA (National Media Authority), after the licence
+- Fodder Trading: MOCCAE (Ministry of Climate Change and Environment), after the licence
+
+- Packages include up to 10 standard activities; premium activities cost AED 2,399 to 18,899 a year each.
+- An extra visa is AED 4,400 including the medical test, Emirates ID and insurance.
+- Terms of 1, 2, 3, 4, 5 or 10 years at a discount.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 6,600 | 13,200 | 15,400 |
+| Visa: quota, entry, processing | — | — | 4,400 |
+| First year, total | from 6,600 | from 13,200 | from 19,800 |
+| Renewal per year | from 6,600 | from 13,200 | from 15,400 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in RAK Maritime City
+URL: https://incorpium.com/en/zones/rak-maritime-city/
+
+RAK Maritime City is the RAK Ports free zone at Saqr Port in Ras Al Khaimah for maritime, industrial and logistics companies. The first licence is issued only together with a plot lease, from 25,000 sq m.
+
+- Emirate: Ras Al Khaimah
+- Type: Free zone
+- Company form: FZE / FZC
+- Business activities in the catalogue: 19 (checked 2026-11-12)
+- Activities with a regulator's approval before the licence: 0; after the licence: 0
+
+### Who it suits
+- Maritime business with a berth
+- Manufacturing and assembly
+- Port-side logistics and warehousing
+
+### Licence types
+- Commercial licence: 5
+- Industrial licence: 4
+- Trading licence: 4
+- Services licence: 3
+- Consulting and services licence: 1
+- General trading licence: 1
+- Professional or academic licence: 1
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the RAK Maritime City catalogue, 0 business activities require regulator approval before the licence and 0 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+
+- Plots from 25,000 sq m; a plot with its own 100 m berth needs about 40,000 sq m.
+- Licences are valid only inside RAK Maritime City; finished goods are sold in the UAE through a local distributor or agent.
+- RAK Chamber membership is AED 1,400 a year.
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Offshore company in RAK ICC
+URL: https://incorpium.com/en/zones/rak-icc/
+
+RAK ICC (RAK International Corporate Centre) is Ras Al Khaimah's offshore registry for international business companies (IBCs) and foundations. An IBC is a holding, asset-owning and international trading vehicle, not a licence to do business in the UAE: it has no office and no residence visas.
+
+- Emirate: Ras Al Khaimah
+- Type: Offshore
+- Company form: Ltd / IBC
+- Business activities in the catalogue: 21 (checked 2026-11-12)
+- Activities with a regulator's approval before the licence: 0; after the licence: 1
+
+### Who it suits
+- A holding for shares in UAE and foreign companies
+- Asset ownership and international trading without UAE operations
+- Foundations: AED 1,500 to register and AED 750 a year
+
+### Licence types
+- IT activities: 13
+- General activities: 8
+
+### Steps and timelines
+1. Agent. Choose a RAK ICC registered agent, who files and certifies the documents.
+2. Documents and checks. Passports and addresses of the shareholders and directors, details of the beneficial owners.
+3. Incorporation. About 2 working days after the documents are filed.
+4. Renewal. Every year under the RAK ICC fee schedule, through the same agent.
+
+About 2 working days after the documents are filed; same-day processing costs AED 1,250 if applied for before noon.
+
+### Do I need to come to the UAE?
+The registered agent handles the incorporation and signs and certifies the documents. An IBC has no residence visa, so no medical test or Emirates ID is needed.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+An IBC gets no residence visas: visas come only through a subsidiary licensed by RAK DED or RAKEZ.
+
+### Regulator approvals
+In the RAK ICC catalogue, 0 business activities require regulator approval before the licence and 1 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Online Gaming Services: NMA (National Media Authority), after the licence
+
+- Incorporation only through a RAK ICC registered agent.
+- Visas need a separate company licensed by RAK DED or RAKEZ.
+- After a month of delay the renewal fee rises by 10-50%; after 6 months the company is struck off.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa |
+|---|---|
+| Licence and registration | 3,250 |
+| First year, total | from 3,250 |
+| Renewal per year | from 3,950 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation on the Ras Al Khaimah mainland
+URL: https://incorpium.com/en/zones/rak-mainland/
+
+The Ras Al Khaimah mainland is licensed by the RAK Department of Economic Development (DED). The yearly DED fee depends on the activity category, from AED 400 to 10,000; the municipality attests the lease at 5% of the yearly rent, at least AED 500.
+
+- Emirate: Ras Al Khaimah
+- Type: Mainland
+- Company form: LLC
+- Business activities in the catalogue: 3,711 (checked 2026-10-19)
+- Activities with a regulator's approval before the licence: 2,108; after the licence: 81
+
+### Who it suits
+- Companies working in the Ras Al Khaimah market
+- Simple activities without approvals on an instant licence with no office in year one
+- Residents of the emirate with a Fursa home licence at AED 1,500 a year
+
+### Licence types
+- Trading, sale and repair services: 986
+- Manufacturing: 952
+- Consulting services: 204
+- Building contracting and maintenance: 158
+- Repair and maintenance: 138
+- Education and training: 103
+- Transport, storage and logistics: 103
+- Medical and veterinary services: 98
+
+### Steps and timelines
+1. Legal form and activities. LLC, sole establishment or branch; external approvals.
+2. Name and initial approval. Name reservation and security check of the owners.
+3. Approvals before the licence. If the business activity requires them.
+4. Premises. A registered lease agreement.
+5. MOA and licence. Signing the MOA and issue of the licence.
+6. Immigration and MOHRE. Establishment card, a file with the labour ministry (MOHRE), visas.
+
+DED decides on a new licence within 3 working days of the documents and approvals.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the Ras Al Khaimah mainland catalogue, 2108 business activities require regulator approval before the licence and 81 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Wood Drying: MoIAT (Ministry of Industry and Advanced Technology), before the licence
+- Sand Washing: EPDA (Environment Protection and Development Authority - Ras Al Khaimah), before the licence
+- Importing: Civil Defence (Civil Defence Authority (NCEMA)), before the licence
+- Birds Zoo: MOCCAE (Ministry of Climate Change and Environment), after the licence
+- UAS leasing: GCAA (General Civil Aviation Authority), after the licence
+- Home of Handicapped: Ministry of Family (Ministry of Family), after the licence
+
+- All activities of one licence come from one of DED's 33 groups; an activity from another group costs AED 1,000.
+- RAK Chamber membership is mandatory; the Chamber calculator gave AED 1,800 for an LLC with a professional activity.
+- A signboard with the trade name on the facade is mandatory.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 15,000 | 15,000 | 15,000 |
+| Office or workspace | 10,500 | 10,500 | 10,500 |
+| Establishment card and e-channel | — | 2,200 | 2,200 |
+| Visa: quota, entry, processing | — | 1,750 | 3,500 |
+| Medical test and Emirates ID | — | 604 | 1,208 |
+| Minimum medical insurance | — | 320 | 640 |
+| First year, total | from 25,500 | from 30,374 | from 33,048 |
+| Renewal per year | from 24,900 | from 26,420 | from 26,740 |
 
 The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
 
@@ -877,7 +2554,7 @@ In the Ajman Free Zone catalogue, 540 business activities require regulator appr
 #### What is Ajman Free Zone?
 Ajman Free Zone (AFZ) is the government free zone of the emirate of Ajman next to the port, operating since 1988. It is run by the Free Zones Authority of Ajman (set up in 2021, it also runs Ajman Media City Free Zone). It registers FZE and FZC companies and branches with a commercial, industrial, service, e-commerce or freelance licence, and the company can sponsor residence visas. The AFZ catalogue has 1,811 business activities.
 
-### Approximate zone and government fees (AED, as of 2026-11-20, without Incorpium services)
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
 | | No visa | 1 visa | 2 visas |
 |---|---|---|---|
 | Licence and registration | 5,565 | 13,141 | 17,181 |
@@ -887,7 +2564,622 @@ Ajman Free Zone (AFZ) is the government free zone of the emirate of Ajman next t
 
 The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
 
-## The cheapest free zones in the UAE: Free zones by first-year fees (AED, first year, as of 20 November 2026, without Incorpium services)
+## Company formation in Ajman Media City
+URL: https://incorpium.com/en/zones/ajman-media-city/
+
+Ajman Media City Free Zone is a Free Zones Authority of Ajman zone for media, consulting and professional services. Eleven packages by the number of visas run from Business Club at AED 4,999 without a visa to Titan at AED 62,000 with 10 visas; co-working comes with every package.
+
+- Emirate: Ajman
+- Type: Free zone
+- Company form: FZE / FZC
+- Business activities in the catalogue: 340 (checked 2026-10-28)
+- Activities with a regulator's approval before the licence: 37; after the licence: 79
+
+### Who it suits
+- Media, consulting and professional services
+- Freelancers with a licence from AED 6,150 and the right to one visa
+- Companies that need up to 10 activities and up to 10 shareholders
+
+### Licence types
+- Services: 130
+- Freelancer: 121
+- Commercial: 87
+- E-commerce: 2
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the Ajman Media City catalogue, 37 business activities require regulator approval before the licence and 79 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Warehousing and storage: Civil Defence (Civil Defence Authority (NCEMA)), before the licence
+- Portal: TDRA (Telecommunications and Digital Government Regulatory Authority), before the licence
+- Electrical and Electronic Devices: MOE (Ministry of Education), before the licence
+- Printing: NMA (National Media Authority), after the licence
+- Cinema Films Production: MoIAT (Ministry of Industry and Advanced Technology), after the licence
+- Wholesale of Fodder Trading - Import & Export: MOCCAE (Ministry of Climate Change and Environment), after the licence
+
+- Renewal is cheaper than set-up: Visionary is AED 12,999 in the first year and AED 8,999 to renew.
+- The renewal covers the licence, co-working, utilities, the establishment card and e-channel.
+- Not published: single visas outside packages, amendments, letters, cancellation and late-renewal fines.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 4,999 | 12,999 | 17,999 |
+| Minimum medical insurance | — | 320 | 640 |
+| First year, total | from 4,999 | from 13,319 | from 18,639 |
+| Renewal per year | from 4,999 | from 9,319 | from 11,639 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in Ajman NuVentures
+URL: https://incorpium.com/en/zones/ajman-nuventures/
+
+Ajman NuVentures Centre Free Zone (ANCFZ) is an Ajman free zone with all-inclusive packages: Starter at AED 4,888 a year without a visa, AED 10,800 with one visa and AED 52,200 with 10 visas. Set-up is fully remote.
+
+- Emirate: Ajman
+- Type: Free zone
+- Company form: FZE / FZC
+- Business activities in the catalogue: 847 (checked 2026-10-19)
+- Activities with a regulator's approval before the licence: 84; after the licence: 47
+
+### Who it suits
+- Entrepreneurs who want a fast remote start
+- Blockchain, AI, crypto and gaming
+- Companies with several shareholders: the number is unlimited
+
+### Licence types
+- Commercial: 481
+- Services: 279
+- Others: 75
+- Blockchain, AI, crypto, gaming: 12
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+The licence takes about 2 hours, the visa 24 to 48 hours.
+
+### Do I need to come to the UAE?
+Set-up is fully remote; the visa needs one visit for biometrics and the medical test.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the Ajman NuVentures catalogue, 84 business activities require regulator approval before the licence and 47 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Medical Gas Trading: Civil Defence (Civil Defence Authority (NCEMA)), before the licence
+- Tar & Asphalt Trading: Petroleum Products Committee (Committee for Regulating the Trading of Petroleum Products – Ajman), before the licence
+- Art Production: MOC (Ministry of Culture), before the licence
+- Advertising: NMA (National Media Authority), after the licence
+- Furniture Upholstery: MoIAT (Ministry of Industry and Advanced Technology), after the licence
+- Fodder Trading: MOCCAE (Ministry of Climate Change and Environment), after the licence
+
+- Health insurance is mandatory for the visa and is not included in any package.
+- 2- to 5-year terms come at a lower yearly rate.
+- Monthly payroll reports are mandatory: the fine for missing them is AED 50,000.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 4,888 | 10,800 | 16,200 |
+| Minimum medical insurance | — | 320 | 640 |
+| First year, total | from 4,888 | from 11,120 | from 16,840 |
+| Renewal per year | from 4,888 | from 10,220 | from 14,590 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation on the Ajman mainland
+URL: https://incorpium.com/en/zones/ajman-mainland/
+
+The Ajman mainland is licensed by the Ajman Department of Economic Development (DED). The DED calculator gives AED 5,800 a year for a one-owner LLC in consulting or e-commerce, including AED 2,500 Chamber membership; the municipality attests the lease at 5% of the yearly rent, at least AED 500.
+
+- Emirate: Ajman
+- Type: Mainland
+- Company form: LLC
+- Business activities in the catalogue: 3,542 (checked 2026-10-19)
+- Activities with a regulator's approval before the licence: 2,284; after the licence: 77
+
+### Who it suits
+- E-commerce with a licence that needs no premises
+- Consulting and general trading without other authorities' approvals
+- Companies working in the Ajman market
+
+### Licence types
+- Professional licence: 1,508
+- Commercial (trade) licence: 1,108
+- Industrial licence: 926
+
+### Steps and timelines
+1. Legal form and activities. LLC, sole establishment or branch; external approvals.
+2. Name and initial approval. Name reservation and security check of the owners.
+3. Approvals before the licence. If the business activity requires them.
+4. Premises. A registered lease agreement.
+5. MOA and licence. Signing the MOA and issue of the licence.
+6. Immigration and MOHRE. Establishment card, a file with the labour ministry (MOHRE), visas.
+
+The licence is issued online in about 10 minutes once the approvals, the ICP security approval and the attested lease are in place.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the Ajman mainland catalogue, 2284 business activities require regulator approval before the licence and 77 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Wood Drying: MoIAT (Ministry of Industry and Advanced Technology), before the licence
+- Museum: Ajman Municipality (Municipality and Planning Department – Ajman), before the licence
+- Gold Filter: Civil Defence (Civil Defence Authority (NCEMA)), before the licence
+- Birds Zoo: MOCCAE (Ministry of Climate Change and Environment), after the licence
+- Helicopters Renting: GCAA (General Civil Aviation Authority), after the licence
+- Home of Handicapped: Ministry of Family (Ministry of Family), after the licence
+
+- 2,146 of 3,542 DED activities need another authority's approval before the licence.
+- General trading and investment pay AED 15,000 at issue and AED 3,000 at renewal.
+- A licence can be frozen for up to 3 years for AED 2,000 if there are no employees and the visas are cancelled.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 5,800 | 5,800 | 5,800 |
+| Office or workspace | 5,500 | 5,500 | 5,500 |
+| Establishment card and e-channel | — | 2,200 | 2,200 |
+| Visa: quota, entry, processing | — | 1,750 | 3,500 |
+| Medical test and Emirates ID | — | 604 | 1,208 |
+| Minimum medical insurance | — | 320 | 640 |
+| First year, total | from 11,300 | from 16,174 | from 18,848 |
+| Renewal per year | from 11,300 | from 12,820 | from 13,140 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in Fujairah Free Zone
+URL: https://incorpium.com/en/zones/fujairah-free-zone/
+
+Fujairah Free Zone (FFZA) is a port-side trading and industrial free zone next to the Port of Fujairah, about 4 million sq m. It offers virtual offices, flexi desks, trading offices, warehouses, land and offshore companies.
+
+- Emirate: Fujairah
+- Type: Free zone
+- Company form: FZE / FZC
+- Business activities in the catalogue: 54 (checked 2026-11-11)
+- Activities with a regulator's approval before the licence: 16; after the licence: 0
+
+### Who it suits
+- Petroleum trading with an office in the zone and a deposit
+- Port-side warehousing and manufacturing
+- Trading companies with a flexi desk and an investor visa
+
+### Licence types
+- Marine licence: 13
+- Trading licence: 6
+- Consultancy licence: 5
+- Investment licence: 5
+- Manufacturing licence: 5
+- Petroleum licence: 5
+- Chemical licence: 4
+- Holding licence: 4
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the Fujairah Free Zone catalogue, 16 business activities require regulator approval before the licence and 0 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Bunkering: Fujairah Ports Authority (Fujairah Ports Authority (Port of Fujairah)), before the licence
+- Bunkering - Bunker Trading: Department of Industry and Economy (Department of Industry and Economy - Government of Fujairah), before the licence
+- Chemical - Storage: Civil Defence (Civil Defence Authority (NCEMA)), before the licence
+
+- The licence is issued within an hour once the contract terms are agreed and the first year is paid.
+- Some activities need prior approval of the authorities; the first step is the shareholders' security approval.
+- A flexi desk gives the right to one investor visa.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 21,015 | 24,015 | 11,065 |
+| Office or workspace | 1,365 | 1,920 | 25,070 |
+| Establishment card and e-channel | — | 2,250 | 2,250 |
+| Visa: quota, entry, processing | — | 3,444 | 6,888 |
+| Minimum medical insurance | — | 320 | 640 |
+| First year, total | from 22,380 | from 31,949 | from 45,913 |
+| Renewal per year | from 15,010 | from 21,095 | from 30,515 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in Creative City Fujairah
+URL: https://incorpium.com/en/zones/creative-city-fujairah/
+
+Creative City (Fujairah Creative City — Media Free Zone) is Fujairah's media free zone. Packages as of October 2026: Media at AED 3,999 without a visa, Elite at AED 9,999 with one visa, Elite+ at AED 18,500 with two; each with a flexi desk, up to 10 shareholders and 10 activities.
+
+- Emirate: Fujairah
+- Type: Free zone
+- Company form: FZE / FZ LLE / FZ LLC
+- Business activities in the catalogue: 904 (checked 2026-10-20)
+- Activities with a regulator's approval before the licence: 84; after the licence: 151
+
+### Who it suits
+- Media, content and influencers with an NMA licence
+- Freelancers and small businesses with remote set-up
+- Consulting and services for clients in any country
+
+### Licence types
+- Wholesale and retail trade; repair of motor vehicles and motorcycles: 310
+- Professional, scientific and technical: 113
+- Commercial: 85
+- Information and communication: 81
+- Administrative and support services: 60
+- Education: 56
+- Arts, entertainment and recreation: 50
+- Services: 49
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+Set-up is fully remote: application and payment, approval in 2-3 working days, signing and the licence in 1-2 working days. The visa needs a visit.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the Creative City catalogue, 84 business activities require regulator approval before the licence and 151 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Cinema Films Production: Civil Defence (Civil Defence Authority (NCEMA)), before the licence
+- Bowling Club: MoS (Ministry of Sports), before the licence
+- Trading Agencies: MOFA (Ministry of Foreign Affairs), before the licence
+- Cinema: NMA (National Media Authority), after the licence
+- Custom Tailoring: MoIAT (Ministry of Industry and Advanced Technology), after the licence
+- Gold and Jewellery Repairing: MoET (Ministry of Economy and Tourism), after the licence
+
+- No minimum capital and no mandatory yearly audit; audited accounts where the Corporate Tax law requires them.
+- Paid content and media also need the federal National Media Authority licence.
+- Since July 2026 education licences need the approval of the Ministry of Higher Education.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 3,999 | 9,999 | 18,500 |
+| Medical test and Emirates ID | — | 250 | 500 |
+| Minimum medical insurance | — | 320 | 640 |
+| First year, total | from 3,999 | from 10,569 | from 19,640 |
+| Renewal per year | not published | not published | not published |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company in Fujairah Oil Industry Zone (FOIZ)
+URL: https://incorpium.com/en/zones/foiz/
+
+FOIZ (Fujairah Oil Industry Zone) is the zone at the Port of Fujairah for oil storage terminals and refining. Land is allocated through a request for proposal (RFP) to the port: the project, area, products and volumes, vessel sizes.
+
+- Emirate: Fujairah
+- Type: Free zone
+- Company form: not stated
+- Business activities in the catalogue: 11 (checked 2026-11-11)
+- Activities with a regulator's approval before the licence: 3; after the licence: 0
+
+### Who it suits
+- Petroleum storage terminals
+- Refining
+- Bunkering
+
+### Licence types
+- Petroleum licence: 5
+- Chemical licence: 4
+- Bunkering licence: 2
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the FOIZ catalogue, 3 business activities require regulator approval before the licence and 0 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Bunkering: Department of Industry and Economy (Department of Industry and Economy - Government of Fujairah), before the licence
+- Bunkering - Bunker Trading: Fujairah Ports Authority (Fujairah Ports Authority (Port of Fujairah)), before the licence
+- Chemical - Storage: Civil Defence (Civil Defence Authority (NCEMA)), before the licence
+
+- FOIZ publishes no licence, lease or service tariff.
+- Plots are large: one storage company leased 450,000 sq m in 2020.
+- Traders without a terminal usually take a Fujairah Free Zone or mainland licence.
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation on the Fujairah mainland
+URL: https://incorpium.com/en/zones/fujairah-mainland/
+
+The Fujairah mainland is licensed by Fujairah Municipality through the Rukhsati system, and in the Dibba area by Dibba Municipality. The trade name costs AED 100 a year in Arabic or AED 2,000 in English, lease attestation 2%, and the MOA 0.5% of the capital, at most AED 15,000.
+
+- Emirate: Fujairah
+- Type: Mainland
+- Company form: LLC
+- Business activities in the catalogue: 3,836 (checked 2026-10-19)
+- Activities with a regulator's approval before the licence: 1,968; after the licence: 80
+
+### Who it suits
+- Companies working in the Fujairah market
+- Businesses with their own premises in the emirate
+- Manufacturing and trading with an office or warehouse
+
+### Licence types
+- Blue A (meaning not published): 2,929
+- Yellow category A: 263
+- Yellow category C: 191
+- Red category C: 151
+- Yellow category B: 128
+- Red category A: 102
+- Green category C: 36
+- Red category B: 22
+
+### Steps and timelines
+1. Legal form and activities. LLC, sole establishment or branch; external approvals.
+2. Name and initial approval. Name reservation and security check of the owners.
+3. Approvals before the licence. If the business activity requires them.
+4. Premises. A registered lease agreement.
+5. MOA and licence. Signing the MOA and issue of the licence.
+6. Immigration and MOHRE. Establishment card, a file with the labour ministry (MOHRE), visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the Fujairah mainland catalogue, 1968 business activities require regulator approval before the licence and 80 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Wood Drying: MoIAT (Ministry of Industry and Advanced Technology), before the licence
+- Cows Raising: Fujairah Environment Authority (Fujairah Environment Authority), before the licence
+- Reinsurance: Civil Defence (Civil Defence Authority (NCEMA)), before the licence
+- Birds Zoo: MOCCAE (Ministry of Climate Change and Environment), after the licence
+- UAS leasing: GCAA (General Civil Aviation Authority), after the licence
+- Home of Handicapped: Ministry of Family (Ministry of Family), after the licence
+
+- A registered lease, a Civil Defence certificate and a CCTV certificate are needed before the licence and at each renewal; there is no flexi desk or virtual office.
+- A foreign-owned sole establishment or branch needs a local service agent who is a Fujairah national.
+- Fujairah Chamber membership is mandatory; the Chamber does not publish its rates.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 13,100 | 13,100 | 13,100 |
+| Office or workspace | 20,000 | 20,000 | 20,000 |
+| Establishment card and e-channel | — | 2,200 | 2,200 |
+| Visa: quota, entry, processing | — | 1,750 | 3,500 |
+| Medical test and Emirates ID | — | 604 | 1,208 |
+| Minimum medical insurance | — | 320 | 640 |
+| First year, total | from 33,100 | from 37,974 | from 40,648 |
+| Renewal per year | from 33,100 | from 34,620 | from 34,940 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation in UAQ Free Trade Zone
+URL: https://incorpium.com/en/zones/uaq-free-trade-zone/
+
+UAQ Free Trade Zone is the free zone of Umm Al Quwain. The UAQ LYTE package is AED 5,500 a year without a visa and UAQ START AED 12,500 with one visa, both with a co-working workstation.
+
+- Emirate: Umm Al Quwain
+- Type: Free zone
+- Company form: FZE / FZC
+- Business activities in the catalogue: 116 (checked 2026-11-11)
+- Activities with a regulator's approval before the licence: 9; after the licence: 13
+
+### Who it suits
+- Entrepreneurs who want an affordable licence with a visa
+- Freelancers with a permit and a 2-year visa
+- Trading companies selling outside the UAE
+
+### Licence types
+- Service licence: 33
+- Freelance permit: 20
+- General trading licence: 17
+- Commercial licence: 15
+- Industrial licence: 13
+- Premium commercial licence: 8
+- Premium service licence: 7
+- Category not stated (new activities): 3
+
+### Steps and timelines
+1. Package and activities. Licence type, number of visas, office or flexi-desk; check of regulator approvals.
+2. Name. Name check and reservation under the zone's rules.
+3. Application and screening. Shareholder and manager documents, security check.
+4. Signing. Constitutional documents and the lease or flexi-desk agreement.
+5. Licence. Electronic licence and company documents.
+6. Establishment card and visas. Establishment card, then visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+Set-up is remote with no visit to the zone; share transfers are verified by video call. The visa needs a visit for the medical test and Emirates ID biometrics.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the UAQ Free Trade Zone catalogue, 9 business activities require regulator approval before the licence and 13 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Garments: Civil Defence (Civil Defence Authority (NCEMA)), before the licence
+- Investment Consultants: CBUAE (Central Bank of the UAE), before the licence
+- Medical, Surgical Equipment and Instruments: EDE (Emirates Drug Establishment), before the licence
+- Photographer: NMA (National Media Authority), after the licence
+- Rubber products: MoIAT (Ministry of Industry and Advanced Technology), after the licence
+
+- The licence covers business inside the zone and outside the UAE; in the UAE goods are sold through mainland distributors.
+- Every licence needs a lease in the zone; every package includes a co-working workstation.
+- The zone states it is a designated zone for VAT under Cabinet Decision 54/2023; Corporate Tax still applies.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 5,500 | 12,500 | 17,500 |
+| Medical test and Emirates ID | — | — | 1,208 |
+| Minimum medical insurance | — | — | 640 |
+| First year, total | from 5,500 | from 12,500 | from 19,348 |
+| Renewal per year | from 5,500 | from 12,500 | from 18,140 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## Company formation on the Umm Al Quwain mainland
+URL: https://incorpium.com/en/zones/uaq-mainland/
+
+The Umm Al Quwain mainland is licensed by the UAQ Department of Economic Development (DED). Real premises are required: the lease is attested at 2% of the rent plus AED 40, and a signboard and registration in the security surveillance system are mandatory.
+
+- Emirate: Umm Al Quwain
+- Type: Mainland
+- Company form: LLC
+- Business activities in the catalogue: 3,846 (checked 2026-11-11)
+- Activities with a regulator's approval before the licence: 919; after the licence: 1,293
+
+### Who it suits
+- Companies working in the Umm Al Quwain market
+- Manufacturing and warehousing on UAQ Industrial City land leased for up to 20 years
+- Shops and services with their own premises
+
+### Licence types
+
+### Steps and timelines
+1. Legal form and activities. LLC, sole establishment or branch; external approvals.
+2. Name and initial approval. Name reservation and security check of the owners.
+3. Approvals before the licence. If the business activity requires them.
+4. Premises. A registered lease agreement.
+5. MOA and licence. Signing the MOA and issue of the licence.
+6. Immigration and MOHRE. Establishment card, a file with the labour ministry (MOHRE), visas.
+
+Timelines depend on the business activity and approvals. The consultant names them for your case.
+
+### Do I need to come to the UAE?
+In many zones registration can be completed online. For a residence visa you need to come: a medical test and biometrics for the Emirates ID.
+
+### Documents
+- Passport of each shareholder and manager
+- Photo
+- For UAE residents: visa and Emirates ID
+- For a corporate shareholder: constitutional documents, legalised
+
+### Visas
+The number of visas depends on the package and premises.
+
+### Regulator approvals
+In the Umm Al Quwain mainland catalogue, 919 business activities require regulator approval before the licence and 1293 after it. Below are examples from the catalogue; for your business activity the consultant names the authority, the stage and the timelines.
+- Steel Rebar: Civil Defence (Civil Defence Authority (NCEMA)), before the licence
+- Pharmacy: MOHAP (Ministry of Health and Prevention), before the licence
+- Golf Club: MoS (Ministry of Sports), before the licence
+- Wood Drying: MoIAT (Ministry of Industry and Advanced Technology), after the licence
+- Cinema: NMA (National Media Authority), after the licence
+- Birds Zoo: MOCCAE (Ministry of Climate Change and Environment), after the licence
+
+- DED UAQ publishes no licence fee table; Chamber membership is mandatory and its fee is not published.
+- Beneficial owner and partner registers are filed with DED within 60 days of licensing, changes within 15 days.
+- There is no flexi desk on the Umm Al Quwain mainland.
+
+### Approximate zone and government fees (AED, as of 2026-12-01, without Incorpium services)
+| | No visa | 1 visa | 2 visas |
+|---|---|---|---|
+| Licence and registration | 10,040 | 10,040 | 10,040 |
+| Office or workspace | 6,120 | 6,120 | 6,120 |
+| Establishment card and e-channel | — | 2,200 | 2,200 |
+| Visa: quota, entry, processing | — | 1,750 | 3,500 |
+| Medical test and Emirates ID | — | 604 | 1,208 |
+| Minimum medical insurance | — | 320 | 640 |
+| First year, total | from 16,160 | from 21,034 | from 23,708 |
+| Renewal per year | from 15,160 | from 16,680 | from 17,000 |
+
+The cost depends on the business activity, number of visas and office. Incorpium's own AI consultant calculates it in the chat line by line, with the first year and renewal shown separately, using the current Incorpium database.
+
+## The cheapest free zones in the UAE: Free zones by first-year fees (AED, first year, as of 1 December 2026, without Incorpium services)
 URL: https://incorpium.com/en/free-zones/cheapest/
 
 | # | Zone | Emirate | No visa | 1 visa | 2 visas | Renewal |
@@ -917,7 +3209,7 @@ URL: https://incorpium.com/en/free-zones/cheapest/
 | 23 | Dubai Silicon Oasis | Dubai | 23,000* | 27,740* | 32,480* | not published |
 | 24 | twofour54 | Abu Dhabi | 21,000 | 29,180 | 33,190 | 35,490 |
 | 25 | Fujairah Free Zone | Fujairah | 22,380* | 31,949* | 45,913* | 21,095 |
-| 26 | IHC | Dubai | 32,064 | 36,240 | 40,417 | 32,564 |
+| 26 | Dubai Humanitarian | Dubai | 32,064 | 36,240 | 40,417 | 32,564 |
 | 27 | Dubai CommerCity | Dubai | 30,800 | 36,353 | 39,846 | 28,360 |
 | 28 | DMCC | Dubai | 35,484 | 40,293 | 50,425 | 38,590 |
 | 29 | DDA (TECOM) | Dubai | 32,940 | 40,810 | 62,280 | 29,940 |
@@ -926,7 +3218,7 @@ URL: https://incorpium.com/en/free-zones/cheapest/
 | 32 | JAFZA | Dubai | 43,800 | 50,129* | no full price list | 41,475 |
 | 33 | DIFC | Dubai | 91,470* | 98,906* | 121,053* | 65,982 |
 
-## The cheapest free zones in the UAE: Mainlands on the same basis (AED, first year, as of 20 November 2026, without Incorpium services)
+## The cheapest free zones in the UAE: Mainlands on the same basis (AED, first year, as of 1 December 2026, without Incorpium services)
 URL: https://incorpium.com/en/free-zones/cheapest/
 
 | # | Zone | Emirate | No visa | 1 visa | 2 visas | Renewal |
@@ -966,7 +3258,7 @@ URL: https://incorpium.com/en/zones/
 | DHCC | Dubai | Free zone | 427 | 22,888* | 17,233 |
 | DWTC | Dubai | Free zone | 1269 | 22,699 | 17,345 |
 | Expo City Dubai | Dubai | Free zone | 2528 | 21,290 | 18,070 |
-| IHC | Dubai | Free zone | 55 | 36,240 | 32,564 |
+| Dubai Humanitarian | Dubai | Free zone | 55 | 36,240 | 32,564 |
 | Dubai mainland | Dubai | Mainland | 2023 | 28,385* | 17,500 |
 | ADGM | Abu Dhabi | Free zone | 1848 | 44,866 | 35,854 |
 | KEZAD | Abu Dhabi | Free zone | 828 | 16,709* | 5,600 |
@@ -1079,6 +3371,166 @@ With one visa the first year is cheaper in Ajman Free Zone: from 13,461 AED agai
 ### Ajman Free Zone
 - Timelines: The application is submitted online. The establishment card takes about 3 working days, and each visa step about 8 hours. The zone does not publish the overall timeline for the licence; the consultant will give it from our data.
 - Do I need to come to the UAE? The application is submitted online through the AFZ portal. For the visa you need to come: medical test and biometrics.
+
+## How much it costs to open a company in Dubai and the UAE in 2026
+URL: https://incorpium.com/en/guides/company-setup-cost/
+
+First year and renewal with one visa, approximately in AED, from the Incorpium knowledge base as of 1 December 2026. Only jurisdictions with a full price list, without Incorpium services.
+
+| Emirate | Jurisdictions with a full price list | First year, from | First year, up to | Renewal, from |
+|---|---|---|---|---|
+| Dubai (Dubai South) | 15 | 20,154 | 98,906* | 16,450 |
+| Abu Dhabi (Abu Dhabi mainland) | 7 | 11,590* | 44,866 | 4,160 |
+| Sharjah (Sharjah mainland) | 7 | 10,374* | 23,097 | 8,805 |
+| Ras Al Khaimah (RAKEZ) | 3 | 12,320* | 30,374* | 13,200 |
+| Ajman (Ajman NuVentures) | 4 | 11,120 | 16,174* | 9,319 |
+| Fujairah (Creative City) | 3 | 10,569 | 37,974* | 21,095 |
+| Umm Al Quwain (UAQ Free Trade Zone) | 2 | 12,500 | 21,034* | 12,500 |
+
+## How much a UAE residence visa through your own company costs
+URL: https://incorpium.com/en/guides/residence-visa-cost/
+
+First year without a visa and with one visa; the difference is the cost of the first visa, and the second visa is the difference between two visas and one. Approximately in AED from the Incorpium knowledge base as of 1 December 2026, without Incorpium services. Click a column heading to sort.
+
+| Zone | No visa | 1 visa | First visa, +AED | Second visa, +AED |
+|---|---|---|---|---|
+| DAFZ | 41,880 | 45,763 | 3,883* | 3,883* |
+| Dubai Humanitarian | 32,064 | 36,240 | 4,176 | 4,177 |
+| SAIF Zone | 10,800 | 15,490 | 4,690* | 4,690* |
+| Abu Dhabi mainland | 6,890 | 11,590 | 4,700* | 2,700* |
+| ICAD | 6,890 | 11,590 | 4,700* | 2,700* |
+| Dubai Silicon Oasis | 23,000 | 27,740 | 4,740* | 4,740* |
+| DMCC | 35,484 | 40,293 | 4,809 | 10,132 |
+| Ajman mainland | 11,300 | 16,174 | 4,874* | 2,674* |
+| Fujairah mainland | 33,100 | 37,974 | 4,874* | 2,674* |
+| Ras Al Khaimah mainland | 25,500 | 30,374 | 4,874* | 2,674* |
+| Sharjah mainland | 5,500 | 10,374 | 4,874* | 2,674* |
+| Umm Al Quwain mainland | 16,160 | 21,034 | 4,874* | 2,674* |
+| Sharjah Healthcare City | 17,900 | 23,097 | 5,197 | 3,797 |
+| Dubai mainland | 23,106 | 28,385 | 5,279* | 3,984* |
+| Dubai CommerCity | 30,800 | 36,353 | 5,553 | 3,493 |
+| Ajman NuVentures | 4,888 | 11,120 | 6,232 | 5,720 |
+| RAKEZ | 6,000 | 12,320 | 6,320* | 6,320* |
+| JAFZA | 43,800 | 50,129 | 6,329* | — |
+| DHCC | 16,550 | 22,888 | 6,338* | 4,403* |
+| Creative City | 3,999 | 10,569 | 6,570 | 9,071 |
+| Innovation City (RAK DAO) | 6,600 | 13,200 | 6,600* | 6,600* |
+| UAQ Free Trade Zone | 5,500 | 12,500 | 7,000 | 6,848* |
+| ADAFZ | 6,000 | 13,204 | 7,204* | 3,704* |
+| KEZAD | 9,450 | 16,709 | 7,259* | 6,673* |
+| DIFC | 91,470 | 98,906 | 7,436* | 22,147* |
+| SRTIP | 3,999 | 11,560 | 7,561 | 4,275 |
+| Dubai South | 12,500 | 20,154 | 7,654 | 11,239 |
+| DDA (TECOM) | 32,940 | 40,810 | 7,870 | 21,470 |
+| Ajman Free Zone | 5,565 | 13,461 | 7,896 | 4,360 |
+| DWTC | 14,545 | 22,699 | 8,154 | 5,854 |
+| twofour54 | 21,000 | 29,180 | 8,180 | 4,010 |
+| Ajman Media City | 4,999 | 13,319 | 8,320 | 5,320 |
+| Expo City Dubai | 12,520 | 21,290 | 8,770 | 3,720 |
+| SHAMS | 6,885 | 16,120 | 9,235 | 6,315 |
+| SPC Free Zone | 6,885 | 16,144 | 9,259 | 6,339 |
+| Hamriyah Free Zone | 11,260 | 20,565 | 9,305 | 10,120 |
+| IFZA | 12,900 | 22,336 | 9,436 | 7,436 |
+| Fujairah Free Zone | 22,380 | 31,949 | 9,569* | 13,964* |
+| ADGM | 35,100 | 44,866 | 9,766 | 4,442 |
+| Meydan Free Zone | 12,520 | 22,620 | 10,100 | 8,100 |
+| Masdar City | 7,350 | 18,975 | 11,625 | 6,725 |
+
+## Mainland or free zone: which to choose in the UAE
+URL: https://incorpium.com/en/guides/mainland-or-free-zone/
+
+| | Free zone | Mainland |
+|---|---|---|
+| Who issues the licence | The zone authority: IFZA, DMCC, RAKEZ and others. | The emirate's economic department: DET in Dubai, ADDED in Abu Dhabi, SEDD in Sharjah; in Fujairah the municipality. |
+| Where the company may work | Inside the zone and outside the UAE. In the UAE market goods are sold through a mainland distributor and services through a local agent; goods leaving the zone into the UAE pay customs duty. | In its emirate; in another emirate through a branch. |
+| Free zone company on the Dubai mainland | A branch or a DET permit for specific activities under Dubai Executive Council Resolution 11/2025: for 6 months, non-regulated activities in the first phase; mainland income is taxed at 9%. | No permit needed. |
+| Office | Many zones include a flexi-desk or co-working in the package; in JAFZA, ADGM and DAFZ a lease is mandatory. | A registered lease is required: Ejari in Dubai, Tawtheeq in Abu Dhabi. Instant licences in Dubai, Sharjah and Ras Al Khaimah give a first year without an office. |
+| Visas | Issued through the zone; the quota follows the package or the office area. | The immigration establishment card, a MOHRE work permit, then the residence visa. |
+| Approvals before the licence | 29.3% of activities in free zone catalogues. | 52.0% of activities in mainland catalogues. |
+| Corporate Tax | 9% on profit above AED 375,000; a qualifying free zone person pays 0% on qualifying income if it meets the conditions. | 9% on profit above AED 375,000. |
+| VAT | 5%, the same AED 375,000 registration threshold; designated zones have special rules for goods. | 5%, registration mandatory from AED 375,000 of taxable supplies in 12 months. |
+| First year with one visa | From AED 10,569, median AED 21,290. | From AED 10,374*, median AED 18,604. |
+
+## Corporate Tax and VAT for a UAE company
+URL: https://incorpium.com/en/guides/corporate-tax-vat/
+
+### Corporate Tax: the essentials
+- Rate: 0% on taxable income up to AED 375,000 and 9% above; large multinational groups pay at least 15%.
+- Who pays: Every UAE company, including free zone companies and companies without profit. A natural person only when the business turnover exceeds AED 1,000,000 a year; wages and personal investments are not taxed.
+- Registration: On EmaraTax within 3 months of the licence date, free of charge. The late registration fine is AED 10,000; it is waived if the first return is filed within 7 months after the first tax period.
+- Return and payment: Within 9 months after the end of the financial year; a nil return is still due. Late filing costs AED 500 a month.
+- Records: Books and records are kept for 7 years.
+- Small business relief: With revenue up to AED 3,000,000 in the current and every previous period, the company may elect to be treated as having no taxable income; the return is still filed. It applies to periods ending by 31 December 2026 and not to qualifying free zone persons.
+
+### 0% for a free zone company
+- Adequate substance in the zone
+- Qualifying income, with only a small share of non-qualifying revenue (de minimis)
+- The company has not elected the standard rate
+- Transfer pricing rules are followed
+- Audited financial statements
+If a condition is not met, the 9% rate applies from the start of that tax period. Income from mainland customers and individuals is often not qualifying — check your activity before relying on 0%. The Incorpium knowledge base names DMCC and DSO, for example, as qualified free zones for Corporate Tax.
+
+### VAT
+- Rate: 5%; prices are shown including VAT and tax invoices carry the TRN.
+- Mandatory registration: When taxable supplies and imports in the last 12 months exceed AED 375,000, or are expected to in the next 30 days.
+- Voluntary registration: From AED 187,500 of supplies or expenses.
+- Return: Usually quarterly; file and pay by the 28th day after the period ends.
+- Deregistration: Within 20 business days after taxable supplies stop or fall below the voluntary threshold.
+- Export of services: Services to a client with no residence in a GCC VAT state who is outside the UAE are zero-rated under the conditions of the law. A client counts as outside the UAE if present less than 30 days and not in connection with the service.
+- E-invoicing: Businesses with revenue of AED 50,000,000 or more move to e-invoicing from 1 January 2027, others from 1 July 2027; sales only to consumers are excluded for now.
+
+### FTA penalties (AED)
+- Corporate Tax: late registration (waived if the first return is filed within the grace period): 10,000
+- Corporate Tax: late return, per month (first 12 months / from the 13th month): 500 / 1,000
+- Corporate Tax: details not updated with the FTA: 1,000 / 5,000
+- Corporate Tax: required records not kept: 10,000 / 20,000
+- VAT: late registration: 10,000
+- VAT: late return: 1,000 / 2,000
+- VAT: prices not shown including VAT: 5,000
+- VAT: tax invoice or credit note not issued on time, per case: 2,500
+
+## UAE company licence renewal and late-renewal fines
+URL: https://incorpium.com/en/guides/licence-renewal-fines/
+
+| Jurisdiction | Renewal a year, AED | Late-renewal fine | Source |
+|---|---|---|---|
+| IFZA | 17,600 | After the grace period AED 1,000, then another AED 1,000 for every month | Source: IFZA Schedule of Fees v8, 20 October 2026 |
+| DMCC | 38,590 | Up to 30 days no penalty, 31-60 days AED 2,500, 61-90 days AED 5,000; after 90 days the licence is terminated | Source: dmcc.ae/members/support/schedule-charges, 19 October 2026 |
+| Meydan Free Zone | 17,050 | After a 30-day grace period AED 500 once; establishment card AED 250 a month | Source: Meydan Free Zone official Price List, 20 October 2026 |
+| DAFZ | not published | The late-renewal penalty is waived under the DIEZ 2026 measures; no end date announced | Source: Dubai Media Office, 12 November 2026 |
+| JAFZA | 41,475 | JAFZA publishes no late-renewal amount; the renewal needs a lease and audited accounts | Source: Jebel Ali Free Zone Rules 2023, 19 October 2026 |
+| Dubai South | 16,450 | AED 500 late renewal fee and an AED 500 fine for every month | Source: Dubai South Free Zone Tariff 2025, 19 October 2026 |
+| Dubai CommerCity | 28,360 | The late-renewal penalty is waived under the DIEZ 2026 measures; no end date announced | Source: Dubai Media Office, 12 November 2026 |
+| Dubai Silicon Oasis | not published | The late-renewal penalty is waived under the DIEZ 2026 measures; no end date announced | Source: Dubai Media Office, 12 November 2026 |
+| DDA (TECOM) | 29,940 | 31-60 days AED 2,500, 61-90 days AED 5,000, over 90 days AED 10,000 | Source: DDA Decision No. 1 of 2021 concerning Licence Categories, 20 October 2026 |
+| DHCC | 17,233 | 30-day grace period, then AED 500 a month | Source: DHCA Service Price List, effective 01.09.2026, 20 October 2026 |
+| DWTC | 17,345 | No fine for 30 days after expiry, then AED 1,000 a month, at most AED 3,500 | Source: DWTC Authority Rules and Regulations V15, Appendix 1 Tariff Schedule, 20 October 2026 |
+| Expo City Dubai | 18,070 | Days 31-59 AED 1,500, days 60-89 AED 3,000, from day 90 AED 6,000 | Source: Expo City Dubai Authority Services: Fees and Service Charges List, 20 October 2026 |
+| Dubai Humanitarian | 32,564 | AED 1,000 for a commercial company, AED 500 for a humanitarian one for each of three notices, then suspension and termination | Source: Dubai Humanitarian Authority, Annex 3 List of Fines and Penalties, 11 November 2026 |
+| Dubai mainland | 17,500 | AED 200 for every month of delay | Source: Dubai Executive Council Resolution 13/2011 Schedule 2, 14 October 2026 |
+| ADGM | 35,854 | No fine for a month after expiry, then USD 150 (about AED 551) a month for up to 3 months; after that a contravention fined up to USD 250,000 | Source: ADGM Commercial Licensing Regulations, 20 October 2026 |
+| KEZAD | 5,600 | No fixed amounts: KEZAD decides case by case | Source: the zone's reply to an enquiry |
+| Masdar City | not published | The zone publishes no fine; the renewal application is due 3 months ahead | Source: Masdar City Free Zone Business Licensing and Company Registration Regulations 2026 |
+| twofour54 | 35,490 | The zone publishes no late-renewal amount; the application is due at least 2 months before expiry | Source: CMA Licensing Regulations 2016, Companies Regulations 2016, Compliance Procedures 2016 |
+| ICAD | 4,160 | More than a month late: AED 200 a month, at most AED 4,000 | Source: Abu Dhabi Official Gazette 2018 edition 2, 21 October 2026 |
+| Abu Dhabi mainland | 4,210 | More than a month late: AED 200 a month, at most AED 4,000 | Source: Abu Dhabi Official Gazette 2018 edition 2, 21 October 2026 |
+| SHAMS | 8,805 | 30-day grace period, then AED 200 a month until renewal or cancellation | Source: shamsfz.ae/terms-and-conditions/, 11 November 2026 |
+| SPC Free Zone | 8,805 | AED 200 a month according to an agency in the zone; SPC publishes no amount | Source: sijil.ae/en/zones/spc-fz, 21 October 2026 (secondary source) |
+| Sharjah Healthcare City | 12,320 | 30-day grace period, then AED 250 a week; operating with an expired licence AED 1,800, repeat AED 3,600 | Source: Sharjah Executive Council Resolution 32/2021 replacing the tables of EC 17/2019 on Sharjah Healthcare City fees, 20 October 2026 |
+| Sharjah mainland | 21,720 | AED 200 a month; after 2 months further fines of AED 1,000, 2,000 and 3,000; after 5 years without renewal the licence is cancelled | Source: sedd.ae service cards, 20 October 2026 |
+| RAKEZ | not published | AED 50 a day from expiry; not renewed within 6 months, the company is struck off | Source: RAKEZ Violation Codes, issue 04 of 28.05.2024, 11 November 2026 |
+| RAK Maritime City | — | AED 2,500 a month for an expired licence under the zone's latest published tariff | Source: RAK Maritime City Free Zone Authority Tariff, issue 01.12.2017 rev. 30.01.2018, Administration Service Charges, 11 November 2026 |
+| RAK ICC | — | A month's grace, then the renewal fee rises by 10%, 15%, 25% and 50%; after 6 months the company is struck off | Source: RAK ICC Fee Schedule 2026, in force 01.01.2026, 19 October 2026 |
+| Ras Al Khaimah mainland | 26,420 | Licence fee / 12 for each month plus AED 10 a month, a AED 500 fine (repeat AED 1,000); after 180 days the owner cannot get a new licence | Source: Executive Council Resolution 6/2026, 19 October 2026 |
+| Ajman Free Zone | 13,461 | A month's grace after expiry; the zone publishes no fine | Source: afz.gov.ae/en/help-and-support/faqs.html |
+| Ajman Media City | 9,319 | The zone publishes no late-renewal fines | Source: amc.gov.ae package pages |
+| Ajman NuVentures | 10,220 | A month's grace, then a AED 250 fine | Source: ancfz.ae/wp-content/uploads/2025/09/ANCFZ_Violations_Fines_V1.pdf, 11 November 2026 |
+| Ajman mainland | 12,820 | No fine for a month after expiry, then AED 250 once and AED 200 for every month; possible closure after 6 months, cancellation after 3 years | Source: Emiri Resolution 13/2015, 19 October 2026 |
+| Fujairah Free Zone | 21,095 | AED 1,000 a month | Source: FFZA Operational Manual, 11 November 2026 |
+| Creative City | not published | AED 50 a month, at most AED 500; plus up to AED 1,200 for an establishment card expired over 28 days | Source: CCFZ Rules and Regulations June 2025, 20 October 2026 |
+| Fujairah mainland | 34,620 | The municipality publishes no late-renewal amount; the licence is renewed for a year or several years at once | Source: Fujairah Municipality licensing conditions and Rukhsati guides 2026 |
+| UAQ Free Trade Zone | 12,500 | The fine follows the zone tariff, which is not published; after 6 months the licence is no longer renewed | Source: UAQ Free Trade Zone Rules and Regulations, 1st edition |
+| Umm Al Quwain mainland | 16,680 | The licence runs a year from payment and is renewed together with the Chamber membership; the fine is not published | Source: DED UAQ guide 'Issuing a licence of a limited liability company' |
 
 ## Medical fitness centres in Dubai: the visa medical test
 URL: https://incorpium.com/en/medicalmap/
